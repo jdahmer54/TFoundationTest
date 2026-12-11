@@ -1,0 +1,8 @@
+unique_name: HoursToFilled_sum
+object_type: metric
+label: HoursToFilled
+calculation_method: sum
+column: HoursToFilled
+dataset: fact_position_Dataset
+format: '0'
+unrelated_dimensions_handling: repeat

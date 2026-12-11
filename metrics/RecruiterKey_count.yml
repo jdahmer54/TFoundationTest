@@ -1,0 +1,8 @@
+unique_name: RecruiterKey_count
+object_type: metric
+label: RecruiterKey
+calculation_method: count non-null
+column: RecruiterKey
+dataset: fact_position_Dataset
+format: '0'
+unrelated_dimensions_handling: repeat

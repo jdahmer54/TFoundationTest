@@ -1,0 +1,7 @@
+unique_name: GrossPayPerPaycheck_sum
+object_type: metric
+label: GrossPayPerPaycheck
+calculation_method: sum
+column: GrossPayPerPaycheck
+dataset: fact_assignment_booked_Dataset
+unrelated_dimensions_handling: repeat

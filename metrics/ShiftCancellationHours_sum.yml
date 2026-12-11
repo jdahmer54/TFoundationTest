@@ -1,0 +1,8 @@
+unique_name: ShiftCancellationHours_sum
+object_type: metric
+label: ShiftCancellationHours
+calculation_method: sum
+column: ShiftCancellationHours
+dataset: fact_timesheet_Dataset
+format: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+unrelated_dimensions_handling: repeat

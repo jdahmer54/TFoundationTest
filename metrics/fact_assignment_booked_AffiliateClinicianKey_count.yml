@@ -1,0 +1,8 @@
+unique_name: fact_assignment_booked_AffiliateClinicianKey_count
+object_type: metric
+label: AffiliateClinicianKey
+calculation_method: count non-null
+column: AffiliateClinicianKey
+dataset: fact_assignment_booked_Dataset
+format: '0'
+unrelated_dimensions_handling: repeat
