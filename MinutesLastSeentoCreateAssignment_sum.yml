@@ -1,0 +1,7 @@
+unique_name: MinutesLastSeentoCreateAssignment_sum
+object_type: metric
+label: MinutesLastSeentoCreateAssignment
+calculation_method: sum
+column: MinutesLastSeentoCreateAssignment
+dataset: fact_lead_source_submission_attribution_Dataset
+unrelated_dimensions_handling: repeat

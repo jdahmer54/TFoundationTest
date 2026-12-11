@@ -1,0 +1,9 @@
+unique_name: PresentToOffer_sum
+object_type: metric
+label: PresentToOffer
+calculation_method: sum
+column: PresentToOffer
+dataset: fact_assignment_Dataset
+format: '0'
+is_hidden: true
+unrelated_dimensions_handling: repeat

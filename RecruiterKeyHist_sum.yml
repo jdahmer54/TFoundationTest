@@ -1,0 +1,8 @@
+unique_name: RecruiterKeyHist_sum
+object_type: metric
+label: RecruiterKeyHist
+calculation_method: sum
+column: RecruiterKeyHist
+dataset: fact_position_Dataset
+format: '0'
+unrelated_dimensions_handling: repeat

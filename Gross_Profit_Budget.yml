@@ -1,0 +1,16 @@
+unique_name: Gross_Profit_Budget
+object_type: metric
+label: Gross Profit (Budget)
+description: >-
+  Gross Profit (Budget) is calculated by subtracting Expenses from Revenue. This
+  metric includes assignments that were "in-flight" during the selected time
+  frame, meaning their start and end dates intersected with the specified
+  period. For these assignments, Revenue and Expenses are totaled for the
+  selected time period. Assignments in Deal Status of 'Cancelled' and 'Back-Out'
+  are excluded.|Data for this metric is sourced from Pulse.
+calculation_method: sum
+column: GrossProfitPerDay
+dataset: fact_assignment_day_Dataset
+folder: Budget
+format: \$#,0;(\$#,0);\$#,0
+unrelated_dimensions_handling: repeat

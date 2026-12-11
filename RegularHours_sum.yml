@@ -1,0 +1,7 @@
+unique_name: RegularHours_sum
+object_type: metric
+label: RegularHours
+calculation_method: sum
+column: RegularHours
+dataset: fact_assignment_booked_Dataset
+unrelated_dimensions_handling: repeat

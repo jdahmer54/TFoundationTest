@@ -1,0 +1,8 @@
+unique_name: QuickStartBusinessDays_sum
+object_type: metric
+label: QuickStartBusinessDays
+calculation_method: sum
+column: QuickStartBusinessDays
+dataset: fact_assignment_Dataset
+format: '0'
+unrelated_dimensions_handling: repeat

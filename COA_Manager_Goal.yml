@@ -1,0 +1,9 @@
+unique_name: COA_Manager_Goal
+object_type: metric
+label: COA Manager Goal
+calculation_method: sum
+column: GoalValue
+dataset: fact_manager_goal_Dataset
+folder: Goals
+format: '#,0'
+unrelated_dimensions_handling: repeat

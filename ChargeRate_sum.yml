@@ -1,0 +1,7 @@
+unique_name: ChargeRate_sum
+object_type: metric
+label: ChargeRate
+calculation_method: sum
+column: ChargeRate
+dataset: fact_assignment_booked_Dataset
+unrelated_dimensions_handling: repeat

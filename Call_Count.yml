@@ -1,0 +1,13 @@
+unique_name: Call_Count
+object_type: metric
+label: Call Count
+description: >-
+  Total number of incoming and outgoing phone calls a recruiter received or made
+  during a specified time period.|Data for this metric is sourced from Ring
+  Central.
+calculation_method: sum
+column: ActivityCount
+dataset: fact_activity_daily_summary_Dataset
+folder: Activities
+format: '#,0'
+unrelated_dimensions_handling: repeat

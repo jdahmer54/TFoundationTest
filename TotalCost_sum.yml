@@ -1,0 +1,7 @@
+unique_name: TotalCost_sum
+object_type: metric
+label: TotalCost
+calculation_method: sum
+column: TotalCost
+dataset: fact_lead_source_submission_attribution_Dataset
+unrelated_dimensions_handling: repeat

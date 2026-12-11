@@ -1,0 +1,8 @@
+unique_name: fact_lead_source_submission_attribution_ClinicianUnifiedLeadKey
+object_type: metric
+label: ClinicianUnifiedLeadKey
+calculation_method: count non-null
+column: ClinicianUnifiedLeadKey
+dataset: fact_lead_source_submission_attribution_Dataset
+format: '0'
+unrelated_dimensions_handling: repeat
