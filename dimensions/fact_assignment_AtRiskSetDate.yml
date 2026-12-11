@@ -1,0 +1,17 @@
+unique_name: fact_assignment_AtRiskSetDate
+object_type: dimension
+label: AtRiskSetDate
+hierarchies:
+  - unique_name: fact_assignment_AtRiskSetDate_Hierarchy
+    label: AtRiskSetDate Hierarchy
+    folder: fact_assignment
+    levels:
+      - unique_name: AtRiskSetDate
+is_degenerate: true
+level_attributes:
+  - unique_name: AtRiskSetDate
+    label: AtRiskSetDate
+    dataset: fact_assignment_Dataset
+    key_columns:
+      - AtRiskSetDate
+    name_column: AtRiskSetDate

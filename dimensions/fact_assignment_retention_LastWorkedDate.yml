@@ -1,0 +1,25 @@
+unique_name: fact_assignment_retention_LastWorkedDate
+object_type: dimension
+label: LastWorkedDate
+hierarchies:
+  - unique_name: fact_assignment_retention_LastWorkedDate_Hierarchy
+    label: LastWorkedDate Hierarchy
+    folder: fact_assignment_retention
+    is_hidden: true
+    levels:
+      - unique_name: LastWorkedDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: LastWorkedDate
+    label: LastWorkedDate
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_assignment_retention_Dataset
+        key_columns:
+          - LastWorkedDate
+        name_column: LastWorkedDate
+      - dataset: fact_assignment_Dataset
+        key_columns:
+          - LastWorkedDate
+        name_column: LastWorkedDate

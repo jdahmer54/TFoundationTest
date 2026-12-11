@@ -1,0 +1,20 @@
+unique_name: fact_assignment_retention_NextAssignmentStartDate
+object_type: dimension
+label: NextAssignmentStartDate
+hierarchies:
+  - unique_name: fact_assignment_retention_NextAssignmentStartDate_Hierarchy
+    label: NextAssignmentStartDate Hierarchy
+    folder: fact_assignment_retention
+    is_hidden: true
+    levels:
+      - unique_name: NextAssignmentStartDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: NextAssignmentStartDate
+    label: NextAssignmentStartDate
+    dataset: fact_assignment_retention_Dataset
+    is_hidden: true
+    key_columns:
+      - NextAssignmentStartDate
+    name_column: NextAssignmentStartDate

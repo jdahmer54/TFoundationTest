@@ -1,0 +1,20 @@
+unique_name: fact_performance_evaluation_BehaviorRatingName
+object_type: dimension
+label: BehaviorRatingName
+hierarchies:
+  - unique_name: fact_performance_evaluation_BehaviorRatingName_Hierarchy
+    label: BehaviorRatingName Hierarchy
+    folder: fact_performance_evaluation
+    is_hidden: true
+    levels:
+      - unique_name: BehaviorRatingName
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: BehaviorRatingName
+    label: BehaviorRatingName
+    dataset: fact_performance_evaluation_Dataset
+    is_hidden: true
+    key_columns:
+      - BehaviorRatingName
+    name_column: BehaviorRatingName

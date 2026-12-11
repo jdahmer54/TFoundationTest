@@ -1,0 +1,25 @@
+unique_name: fact_assignment_day_PlacementSpecialistID
+object_type: dimension
+label: PlacementSpecialistID
+hierarchies:
+  - unique_name: fact_assignment_day_PlacementSpecialistID_Hierarchy
+    label: PlacementSpecialistID Hierarchy
+    folder: fact_assignment_day
+    is_hidden: true
+    levels:
+      - unique_name: PlacementSpecialistID
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: PlacementSpecialistID
+    label: PlacementSpecialistID
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_assignment_day_Dataset
+        key_columns:
+          - PlacementSpecialistID
+        name_column: PlacementSpecialistID
+      - dataset: fact_assignment_Dataset
+        key_columns:
+          - PlacementSpecialistID
+        name_column: PlacementSpecialistID

@@ -1,0 +1,95 @@
+unique_name: Clinician_Lead
+object_type: dimension
+label: Clinician Lead
+hierarchies:
+  - unique_name: Clinician_Lead_Hierarchy
+    label: Clinician Lead
+    levels:
+      - unique_name: LeadKey
+        secondary_attributes:
+          - unique_name: Is_Local_Lead
+            label: Is Local Lead
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - Is Local Lead
+            name_column: Is Local Lead
+          - unique_name: Create_On
+            label: Create On
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - Create On
+            name_column: Create On
+          - unique_name: Clinician_Lead_Modified_On
+            label: Modified On
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - Modified On
+            name_column: Modified On
+          - unique_name: Clinician_Lead_LoadDateTime
+            label: LoadDateTime
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - LoadDateTime
+            name_column: LoadDateTime
+          - unique_name: Clinician_Lead_UpdateDateTime
+            label: UpdateDateTime
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - UpdateDateTime
+            name_column: UpdateDateTime
+          - unique_name: Clinician_Lead_KeyHash
+            label: KeyHash
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - KeyHash
+            name_column: KeyHash
+          - unique_name: Attribution_Source
+            label: Attribution Source
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - Attribution Source
+            name_column: Attribution Source
+          - unique_name: Clinician_Unified_Lead_Key
+            label: Clinician Unified Lead Key
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - Clinician Unified Lead Key
+            name_column: Clinician Unified Lead Key
+          - unique_name: UTM_Source
+            label: UTM Source
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - UTM Source
+            name_column: UTM Source
+          - unique_name: UTM_Medium
+            label: UTM Medium
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - UTM Medium
+            name_column: UTM Medium
+          - unique_name: UTM_Campaign
+            label: UTM Campaign
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - UTM Campaign
+            name_column: UTM Campaign
+          - unique_name: UTM_Content
+            label: UTM Content
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - UTM Content
+            name_column: UTM Content
+          - unique_name: Lead_Status
+            label: Lead Status
+            dataset: Clinician_Lead_Dataset
+            key_columns:
+              - Lead Status
+            name_column: Lead Status
+level_attributes:
+  - unique_name: LeadKey
+    label: LeadKey
+    dataset: Clinician_Lead_Dataset
+    key_columns:
+      - LeadKey
+    name_column: LeadKey
+type: standard

@@ -1,0 +1,67 @@
+unique_name: Job_History
+object_type: dimension
+label: Job History
+hierarchies:
+  - unique_name: Job_History_Hierarchy
+    label: Job History
+    levels:
+      - unique_name: JobKeyHist
+        secondary_attributes:
+          - unique_name: JobStatus
+            label: JobStatus
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - JobStatus
+            name_column: JobStatus
+          - unique_name: HotJob
+            label: HotJob
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - HotJob
+            name_column: HotJob
+          - unique_name: VMSSpecialJob
+            label: VMSSpecialJob
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - VMSSpecialJob
+            name_column: VMSSpecialJob
+          - unique_name: Growth
+            label: Growth
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - Growth
+            name_column: Growth
+          - unique_name: WinterNeeds
+            label: WinterNeeds
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - WinterNeeds
+            name_column: WinterNeeds
+          - unique_name: TheGreatEight
+            label: TheGreatEight
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - TheGreatEight
+            name_column: TheGreatEight
+          - unique_name: ExcludeCommission
+            label: ExcludeCommission
+            dataset: Job_History_Dataset
+            is_hidden: true
+            key_columns:
+              - ExcludeCommission
+            name_column: ExcludeCommission
+level_attributes:
+  - unique_name: JobKeyHist
+    label: JobKeyHist
+    dataset: Job_History_Dataset
+    is_hidden: true
+    key_columns:
+      - JobKeyHist
+    name_column: JobKeyHist
+type: standard

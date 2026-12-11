@@ -1,0 +1,25 @@
+unique_name: fact_activity_daily_summary_ActivityType
+object_type: dimension
+label: ActivityType
+hierarchies:
+  - unique_name: fact_activity_daily_summary_ActivityType_Hierarchy
+    label: ActivityType Hierarchy
+    folder: fact_activity_daily_summary
+    is_hidden: true
+    levels:
+      - unique_name: ActivityType
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ActivityType
+    label: ActivityType
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_activity_daily_summary_Dataset
+        key_columns:
+          - ActivityType
+        name_column: ActivityType
+      - dataset: fact_activity_Dataset
+        key_columns:
+          - ActivityType
+        name_column: ActivityType

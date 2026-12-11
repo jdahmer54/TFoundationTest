@@ -1,0 +1,73 @@
+unique_name: Time_Entry
+object_type: dimension
+label: Time Entry
+hierarchies:
+  - unique_name: Time_Entry_Hierarchy
+    label: Time Entry
+    levels:
+      - unique_name: TimeEntryKey
+        secondary_attributes:
+          - unique_name: Time_Entry_ID
+            label: Time Entry ID
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Time Entry ID
+            name_column: Time Entry ID
+          - unique_name: Entry_Date
+            label: Entry Date
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Entry Date
+            name_column: Entry Date
+          - unique_name: Lunch_In
+            label: Lunch In
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Lunch In
+            name_column: Lunch In
+          - unique_name: Lunch_Out
+            label: Lunch Out
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Lunch Out
+            name_column: Lunch Out
+          - unique_name: Shift_Type
+            label: Shift Type
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Shift Type
+            name_column: Shift Type
+          - unique_name: Time_In
+            label: Time In
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Time In
+            name_column: Time In
+          - unique_name: Time_Out
+            label: Time Out
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Time Out
+            name_column: Time Out
+          - unique_name: Timesheet_ID
+            label: Timesheet ID
+            dataset: Time_Entry_Dataset
+            key_columns:
+              - Timesheet ID
+            name_column: Timesheet ID
+          - unique_name: Total_Hours
+            label: Total Hours
+            dataset: Time_Entry_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Total Hours
+            name_column: Total Hours
+level_attributes:
+  - unique_name: TimeEntryKey
+    label: TimeEntryKey
+    dataset: Time_Entry_Dataset
+    is_hidden: true
+    key_columns:
+      - TimeEntryKey
+    name_column: TimeEntryKey
+type: standard

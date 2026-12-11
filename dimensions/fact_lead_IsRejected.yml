@@ -1,0 +1,20 @@
+unique_name: fact_lead_IsRejected
+object_type: dimension
+label: IsRejected
+hierarchies:
+  - unique_name: fact_lead_IsRejected_Hierarchy
+    label: IsRejected Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: IsRejected
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: IsRejected
+    label: IsRejected
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - IsRejected
+    name_column: IsRejected

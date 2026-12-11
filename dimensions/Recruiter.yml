@@ -1,0 +1,102 @@
+unique_name: Recruiter
+object_type: dimension
+label: Recruiter
+hierarchies:
+  - unique_name: Recruiter_Hierarchy
+    label: Recruiter
+    levels:
+      - unique_name: RecruiterKeyHist
+        secondary_attributes:
+          - unique_name: Recruiter_ID
+            label: Recruiter ID
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Recruiter ID
+            name_column: Recruiter ID
+          - unique_name: Recruiter_Active
+            label: Active
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Active
+            name_column: Active
+          - unique_name: Current_Recruiter_Tenure_Months
+            label: Current Recruiter Tenure Months
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Current Recruiter Tenure Months
+            name_column: Current Recruiter Tenure Months
+          - unique_name: FPA_Tenure_Bin
+            label: FPA Tenure Bin
+            dataset: Recruiter_Dataset
+            key_columns:
+              - FPA Tenure Bin
+            name_column: FPA Tenure Bin
+          - unique_name: Lead_Assignment_Area
+            label: Lead Assignment Area
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Lead Assignment Area
+            name_column: Lead Assignment Area
+          - unique_name: Recruiter_Manager
+            label: Manager
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Manager
+            name_column: Manager
+          - unique_name: Recruiter_Recruiter
+            label: Recruiter
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Recruiter
+            name_column: Recruiter
+          - unique_name: Recruiter_Tenure_Bin
+            label: Recruiter Tenure Bin
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Recruiter Tenure Bin
+            name_column: Recruiter Tenure Bin
+          - unique_name: Recruiter_Site
+            label: Site
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Site
+            name_column: Site
+          - unique_name: Team_Name
+            label: Team Name
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Team Name
+            name_column: Team Name
+          - unique_name: Team_Owner
+            label: Team Owner
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Team Owner
+            name_column: Team Owner
+          - unique_name: Recruiter_Title
+            label: Title
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Title
+            name_column: Title
+          - unique_name: Division
+            label: Division
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Division
+            name_column: Division
+          - unique_name: Performs_Recruiting_Role
+            label: Performs Recruiting Role
+            dataset: Recruiter_Dataset
+            key_columns:
+              - Performs Recruiting Role
+            name_column: Performs Recruiting Role
+level_attributes:
+  - unique_name: RecruiterKeyHist
+    label: RecruiterKeyHist
+    dataset: Recruiter_Dataset
+    is_hidden: true
+    key_columns:
+      - RecruiterKeyHist
+    name_column: RecruiterKeyHist
+type: standard

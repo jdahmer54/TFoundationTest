@@ -1,0 +1,20 @@
+unique_name: fact_recruiter_clinician_interaction_FirstInteractionTime
+object_type: dimension
+label: FirstInteractionTime
+hierarchies:
+  - unique_name: fact_recruiter_clinician_interaction_FirstInteractionTime_Hiera
+    label: FirstInteractionTime Hierarchy
+    folder: fact_recruiter_clinician_interaction
+    is_hidden: true
+    levels:
+      - unique_name: FirstInteractionTime
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: FirstInteractionTime
+    label: FirstInteractionTime
+    dataset: fact_recruiter_clinician_interaction_Dataset
+    is_hidden: true
+    key_columns:
+      - FirstInteractionTime
+    name_column: FirstInteractionTime

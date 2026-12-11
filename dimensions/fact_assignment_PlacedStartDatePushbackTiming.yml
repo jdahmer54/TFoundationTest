@@ -1,0 +1,17 @@
+unique_name: fact_assignment_PlacedStartDatePushbackTiming
+object_type: dimension
+label: PlacedStartDatePushbackTiming
+hierarchies:
+  - unique_name: fact_assignment_PlacedStartDatePushbackTiming_Hierarchy
+    label: PlacedStartDatePushbackTiming Hierarchy
+    folder: fact_assignment
+    levels:
+      - unique_name: PlacedStartDatePushbackTiming
+is_degenerate: true
+level_attributes:
+  - unique_name: PlacedStartDatePushbackTiming
+    label: PlacedStartDatePushbackTiming
+    dataset: fact_assignment_Dataset
+    key_columns:
+      - PlacedStartDatePushbackTiming
+    name_column: PlacedStartDatePushbackTiming

@@ -1,0 +1,17 @@
+unique_name: fact_assignment_AtRisk
+object_type: dimension
+label: AtRisk
+hierarchies:
+  - unique_name: fact_assignment_AtRisk_Hierarchy
+    label: AtRisk Hierarchy
+    folder: fact_assignment
+    levels:
+      - unique_name: AtRisk
+is_degenerate: true
+level_attributes:
+  - unique_name: AtRisk
+    label: AtRisk
+    dataset: fact_assignment_Dataset
+    key_columns:
+      - AtRisk
+    name_column: AtRisk

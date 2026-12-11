@@ -1,0 +1,20 @@
+unique_name: fact_performance_evaluation_HygieneRatingName
+object_type: dimension
+label: HygieneRatingName
+hierarchies:
+  - unique_name: fact_performance_evaluation_HygieneRatingName_Hierarchy
+    label: HygieneRatingName Hierarchy
+    folder: fact_performance_evaluation
+    is_hidden: true
+    levels:
+      - unique_name: HygieneRatingName
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: HygieneRatingName
+    label: HygieneRatingName
+    dataset: fact_performance_evaluation_Dataset
+    is_hidden: true
+    key_columns:
+      - HygieneRatingName
+    name_column: HygieneRatingName

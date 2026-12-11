@@ -1,0 +1,20 @@
+unique_name: fact_manager_goal_LastDayofMonth
+object_type: dimension
+label: LastDayofMonth
+hierarchies:
+  - unique_name: fact_manager_goal_LastDayofMonth_Hierarchy
+    label: LastDayofMonth Hierarchy
+    folder: fact_manager_goal
+    is_hidden: true
+    levels:
+      - unique_name: LastDayofMonth
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: LastDayofMonth
+    label: LastDayofMonth
+    dataset: fact_manager_goal_Dataset
+    is_hidden: true
+    key_columns:
+      - LastDayofMonth
+    name_column: LastDayofMonth

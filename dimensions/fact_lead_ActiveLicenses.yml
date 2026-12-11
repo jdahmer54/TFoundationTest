@@ -1,0 +1,20 @@
+unique_name: fact_lead_ActiveLicenses
+object_type: dimension
+label: ActiveLicenses
+hierarchies:
+  - unique_name: fact_lead_ActiveLicenses_Hierarchy
+    label: ActiveLicenses Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: ActiveLicenses
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ActiveLicenses
+    label: ActiveLicenses
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - ActiveLicenses
+    name_column: ActiveLicenses

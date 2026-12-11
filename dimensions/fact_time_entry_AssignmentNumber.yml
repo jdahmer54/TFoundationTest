@@ -1,0 +1,34 @@
+unique_name: fact_time_entry_AssignmentNumber
+object_type: dimension
+label: AssignmentNumber
+hierarchies:
+  - unique_name: fact_time_entry_AssignmentNumber_Hierarchy
+    label: AssignmentNumber Hierarchy
+    folder: fact_time_entry
+    levels:
+      - unique_name: AssignmentNumber
+is_degenerate: true
+level_attributes:
+  - unique_name: AssignmentNumber
+    label: AssignmentNumber
+    shared_degenerate_columns:
+      - dataset: fact_time_entry_Dataset
+        key_columns:
+          - AssignmentNumber
+        name_column: AssignmentNumber
+      - dataset: fact_assignment_day_Dataset
+        key_columns:
+          - AssignmentNumber
+        name_column: AssignmentNumber
+      - dataset: fact_assignment_booked_Dataset
+        key_columns:
+          - AssignmentNumber
+        name_column: AssignmentNumber
+      - dataset: fact_timesheet_Dataset
+        key_columns:
+          - AssignmentNumber
+        name_column: AssignmentNumber
+      - dataset: fact_performance_evaluation_Dataset
+        key_columns:
+          - AssignmentNumber
+        name_column: AssignmentNumber

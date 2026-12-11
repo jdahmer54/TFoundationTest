@@ -1,0 +1,17 @@
+unique_name: fact_assignment_booked_BookedType
+object_type: dimension
+label: BookedType
+hierarchies:
+  - unique_name: fact_assignment_booked_BookedType_Hierarchy
+    label: BookedType Hierarchy
+    folder: fact_assignment_booked
+    levels:
+      - unique_name: BookedType
+is_degenerate: true
+level_attributes:
+  - unique_name: BookedType
+    label: BookedType
+    dataset: fact_assignment_booked_Dataset
+    key_columns:
+      - BookedType
+    name_column: BookedType

@@ -1,0 +1,17 @@
+unique_name: fact_position_InterviewedOn
+object_type: dimension
+label: InterviewedOn
+hierarchies:
+  - unique_name: fact_position_InterviewedOn_Hierarchy
+    label: InterviewedOn Hierarchy
+    folder: fact_position
+    levels:
+      - unique_name: InterviewedOn
+is_degenerate: true
+level_attributes:
+  - unique_name: InterviewedOn
+    label: InterviewedOn
+    dataset: fact_position_Dataset
+    key_columns:
+      - InterviewedOn
+    name_column: InterviewedOn

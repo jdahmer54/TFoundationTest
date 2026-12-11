@@ -1,0 +1,54 @@
+unique_name: Affiliate
+object_type: dimension
+label: Affiliate
+hierarchies:
+  - unique_name: Affiliate_Hierarchy
+    label: Affiliate
+    levels:
+      - unique_name: AffiliateAccountKey
+        secondary_attributes:
+          - unique_name: Affiliate_Account_ID
+            label: Affiliate Account ID
+            dataset: Affiliate_Dataset
+            key_columns:
+              - Affiliate Account ID
+            name_column: Affiliate Account ID
+          - unique_name: Affiliate_Name
+            label: Affiliate Name
+            dataset: Affiliate_Dataset
+            key_columns:
+              - Affiliate Name
+            name_column: Affiliate Name
+          - unique_name: Affiliate_Name_Level_1
+            label: Affiliate Name Level 1
+            dataset: Affiliate_Dataset
+            key_columns:
+              - Affiliate Name Level 1
+            name_column: Affiliate Name Level 1
+          - unique_name: Affiliate_Name_Level_2
+            label: Affiliate Name Level 2
+            dataset: Affiliate_Dataset
+            key_columns:
+              - Affiliate Name Level 2
+            name_column: Affiliate Name Level 2
+          - unique_name: MSP_Coordinator
+            label: MSP Coordinator
+            dataset: Affiliate_Dataset
+            key_columns:
+              - MSP Coordinator
+            name_column: MSP Coordinator
+          - unique_name: Clinician_Vendor
+            label: Clinician Vendor
+            dataset: Affiliate_Dataset
+            key_columns:
+              - Clinician Vendor
+            name_column: Clinician Vendor
+level_attributes:
+  - unique_name: AffiliateAccountKey
+    label: AffiliateAccountKey
+    dataset: Affiliate_Dataset
+    is_hidden: true
+    key_columns:
+      - AffiliateAccountKey
+    name_column: AffiliateAccountKey
+type: standard

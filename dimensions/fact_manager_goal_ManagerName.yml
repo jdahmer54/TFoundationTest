@@ -1,0 +1,20 @@
+unique_name: fact_manager_goal_ManagerName
+object_type: dimension
+label: ManagerName
+hierarchies:
+  - unique_name: fact_manager_goal_ManagerName_Hierarchy
+    label: ManagerName Hierarchy
+    folder: fact_manager_goal
+    is_hidden: true
+    levels:
+      - unique_name: ManagerName
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ManagerName
+    label: ManagerName
+    dataset: fact_manager_goal_Dataset
+    is_hidden: true
+    key_columns:
+      - ManagerName
+    name_column: ManagerName

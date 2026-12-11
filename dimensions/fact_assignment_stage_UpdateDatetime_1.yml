@@ -1,0 +1,65 @@
+unique_name: fact_assignment_stage_UpdateDatetime_1
+object_type: dimension
+label: UpdateDatetime
+hierarchies:
+  - unique_name: fact_assignment_stage_UpdateDatetime_1_Hierarchy
+    label: UpdateDatetime Hierarchy
+    folder: fact_assignment_stage
+    is_hidden: true
+    levels:
+      - unique_name: fact_assignment_stage_UpdateDatetime
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: fact_assignment_stage_UpdateDatetime
+    label: fact_assignment_stage_UpdateDatetime
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_assignment_stage_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_job_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_assignment_retention_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_activity_daily_summary_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_recruiter_clinician_interaction_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_activity_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_assignment_day_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_assignment_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_job_position_day_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_manager_goal_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_performance_evaluation_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime
+      - dataset: fact_assignment_extension_stage_flow_Dataset
+        key_columns:
+          - UpdateDatetime
+        name_column: UpdateDatetime

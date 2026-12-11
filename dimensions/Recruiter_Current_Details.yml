@@ -1,0 +1,102 @@
+unique_name: Recruiter_Current_Details
+object_type: dimension
+label: Recruiter Current Details
+hierarchies:
+  - unique_name: Recruiter_Current_Details_Hierarchy
+    label: Recruiter Current Details
+    levels:
+      - unique_name: RecruiterKey
+        secondary_attributes:
+          - unique_name: Recruiter_Current_Details_Recruiter_ID
+            label: Recruiter ID
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Recruiter ID
+            name_column: Recruiter ID
+          - unique_name: Currently_Active
+            label: Currently Active
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Currently Active
+            name_column: Currently Active
+          - unique_name: Recruiter_Current_Details_Current_Recruiter_Tenure_Months
+            label: Current Recruiter Tenure Months
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Recruiter Tenure Months
+            name_column: Current Recruiter Tenure Months
+          - unique_name: Recruiter_Current_Details_FPA_Tenure_Bin
+            label: FPA Tenure Bin
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - FPA Tenure Bin
+            name_column: FPA Tenure Bin
+          - unique_name: Current_Lead_Assignment_Area
+            label: Current Lead Assignment Area
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Lead Assignment Area
+            name_column: Current Lead Assignment Area
+          - unique_name: Current_Division
+            label: Current Division
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Division
+            name_column: Current Division
+          - unique_name: Current_Manager
+            label: Current Manager
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Manager
+            name_column: Current Manager
+          - unique_name: Recruiter_Current_Details_Recruiter
+            label: Recruiter
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Recruiter
+            name_column: Recruiter
+          - unique_name: Recruiter_Current_Details_Recruiter_Tenure_Bin
+            label: Recruiter Tenure Bin
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Recruiter Tenure Bin
+            name_column: Recruiter Tenure Bin
+          - unique_name: Current_Site
+            label: Current Site
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Site
+            name_column: Current Site
+          - unique_name: Current_Team_Name
+            label: Current Team Name
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Team Name
+            name_column: Current Team Name
+          - unique_name: Current_Team_Owner
+            label: Current Team Owner
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Team Owner
+            name_column: Current Team Owner
+          - unique_name: Current_Title
+            label: Current Title
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Current Title
+            name_column: Current Title
+          - unique_name: Currently_Performs_Recruiting_Role
+            label: Currently Performs Recruiting Role
+            dataset: Recruiter_Current_Details_Dataset
+            key_columns:
+              - Currently Performs Recruiting Role
+            name_column: Currently Performs Recruiting Role
+level_attributes:
+  - unique_name: RecruiterKey
+    label: RecruiterKey
+    dataset: Recruiter_Current_Details_Dataset
+    is_hidden: true
+    key_columns:
+      - RecruiterKey
+    name_column: RecruiterKey
+type: standard

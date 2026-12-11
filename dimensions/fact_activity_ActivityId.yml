@@ -1,0 +1,20 @@
+unique_name: fact_activity_ActivityId
+object_type: dimension
+label: ActivityId
+hierarchies:
+  - unique_name: fact_activity_ActivityId_Hierarchy
+    label: ActivityId Hierarchy
+    folder: fact_activity
+    is_hidden: true
+    levels:
+      - unique_name: ActivityId
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ActivityId
+    label: ActivityId
+    dataset: fact_activity_Dataset
+    is_hidden: true
+    key_columns:
+      - ActivityId
+    name_column: ActivityId

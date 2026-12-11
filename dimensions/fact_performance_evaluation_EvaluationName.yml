@@ -1,0 +1,20 @@
+unique_name: fact_performance_evaluation_EvaluationName
+object_type: dimension
+label: EvaluationName
+hierarchies:
+  - unique_name: fact_performance_evaluation_EvaluationName_Hierarchy
+    label: EvaluationName Hierarchy
+    folder: fact_performance_evaluation
+    is_hidden: true
+    levels:
+      - unique_name: EvaluationName
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: EvaluationName
+    label: EvaluationName
+    dataset: fact_performance_evaluation_Dataset
+    is_hidden: true
+    key_columns:
+      - EvaluationName
+    name_column: EvaluationName

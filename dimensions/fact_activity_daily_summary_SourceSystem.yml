@@ -1,0 +1,20 @@
+unique_name: fact_activity_daily_summary_SourceSystem
+object_type: dimension
+label: SourceSystem
+hierarchies:
+  - unique_name: fact_activity_daily_summary_SourceSystem_Hierarchy
+    label: SourceSystem Hierarchy
+    folder: fact_activity_daily_summary
+    is_hidden: true
+    levels:
+      - unique_name: SourceSystem
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: SourceSystem
+    label: SourceSystem
+    dataset: fact_activity_daily_summary_Dataset
+    is_hidden: true
+    key_columns:
+      - SourceSystem
+    name_column: SourceSystem

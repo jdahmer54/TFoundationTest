@@ -1,0 +1,17 @@
+unique_name: fact_assignment_extension_stage_flow_AffiliateEffectiveYesDate
+object_type: dimension
+label: AffiliateEffectiveYesDate
+hierarchies:
+  - unique_name: fact_assignment_extension_stage_flow_AffiliateEffectiveYesDate_
+    label: AffiliateEffectiveYesDate Hierarchy
+    folder: fact_assignment_extension_stage_flow
+    levels:
+      - unique_name: AffiliateEffectiveYesDate
+is_degenerate: true
+level_attributes:
+  - unique_name: AffiliateEffectiveYesDate
+    label: AffiliateEffectiveYesDate
+    dataset: fact_assignment_extension_stage_flow_Dataset
+    key_columns:
+      - AffiliateEffectiveYesDate
+    name_column: AffiliateEffectiveYesDate

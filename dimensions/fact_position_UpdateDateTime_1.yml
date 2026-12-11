@@ -1,0 +1,50 @@
+unique_name: fact_position_UpdateDateTime_1
+object_type: dimension
+label: UpdateDateTime
+hierarchies:
+  - unique_name: fact_position_UpdateDateTime_1_Hierarchy
+    label: UpdateDateTime Hierarchy
+    folder: fact_position
+    levels:
+      - unique_name: fact_position_UpdateDateTime
+is_degenerate: true
+level_attributes:
+  - unique_name: fact_position_UpdateDateTime
+    label: fact_position_UpdateDateTime
+    shared_degenerate_columns:
+      - dataset: fact_position_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_time_entry_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_assignment_booked_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_lead_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_timesheet_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_assignment_project_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_lead_source_attribution_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_cancelled_entry_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime
+      - dataset: fact_lead_source_submission_attribution_Dataset
+        key_columns:
+          - UpdateDateTime
+        name_column: UpdateDateTime

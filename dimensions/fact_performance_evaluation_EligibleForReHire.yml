@@ -1,0 +1,20 @@
+unique_name: fact_performance_evaluation_EligibleForReHire
+object_type: dimension
+label: EligibleForReHire
+hierarchies:
+  - unique_name: fact_performance_evaluation_EligibleForReHire_Hierarchy
+    label: EligibleForReHire Hierarchy
+    folder: fact_performance_evaluation
+    is_hidden: true
+    levels:
+      - unique_name: EligibleForReHire
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: EligibleForReHire
+    label: EligibleForReHire
+    dataset: fact_performance_evaluation_Dataset
+    is_hidden: true
+    key_columns:
+      - EligibleForReHire
+    name_column: EligibleForReHire

@@ -1,0 +1,17 @@
+unique_name: fact_assignment_extension_stage_flow_ClientEffectiveRequestDate
+object_type: dimension
+label: ClientEffectiveRequestDate
+hierarchies:
+  - unique_name: fact_assignment_extension_stage_flow_ClientEffectiveRequestDat1
+    label: ClientEffectiveRequestDate Hierarchy
+    folder: fact_assignment_extension_stage_flow
+    levels:
+      - unique_name: ClientEffectiveRequestDate
+is_degenerate: true
+level_attributes:
+  - unique_name: ClientEffectiveRequestDate
+    label: ClientEffectiveRequestDate
+    dataset: fact_assignment_extension_stage_flow_Dataset
+    key_columns:
+      - ClientEffectiveRequestDate
+    name_column: ClientEffectiveRequestDate

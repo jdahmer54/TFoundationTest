@@ -1,0 +1,20 @@
+unique_name: fact_lead_TravelerStatus
+object_type: dimension
+label: TravelerStatus
+hierarchies:
+  - unique_name: fact_lead_TravelerStatus_Hierarchy
+    label: TravelerStatus Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: TravelerStatus
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: TravelerStatus
+    label: TravelerStatus
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - TravelerStatus
+    name_column: TravelerStatus

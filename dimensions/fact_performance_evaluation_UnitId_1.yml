@@ -1,0 +1,20 @@
+unique_name: fact_performance_evaluation_UnitId_1
+object_type: dimension
+label: UnitId
+hierarchies:
+  - unique_name: fact_performance_evaluation_UnitId_1_Hierarchy
+    label: UnitId Hierarchy
+    folder: fact_performance_evaluation
+    is_hidden: true
+    levels:
+      - unique_name: fact_performance_evaluation_UnitId
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: fact_performance_evaluation_UnitId
+    label: fact_performance_evaluation_UnitId
+    dataset: fact_performance_evaluation_Dataset
+    is_hidden: true
+    key_columns:
+      - UnitId
+    name_column: UnitId

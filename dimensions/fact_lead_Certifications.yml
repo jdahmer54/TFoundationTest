@@ -1,0 +1,20 @@
+unique_name: fact_lead_Certifications
+object_type: dimension
+label: Certifications
+hierarchies:
+  - unique_name: fact_lead_Certifications_Hierarchy
+    label: Certifications Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: Certifications
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: Certifications
+    label: Certifications
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - Certifications
+    name_column: Certifications

@@ -1,0 +1,25 @@
+unique_name: fact_assignment_retention_TerminatedDate
+object_type: dimension
+label: TerminatedDate
+hierarchies:
+  - unique_name: fact_assignment_retention_TerminatedDate_Hierarchy
+    label: TerminatedDate Hierarchy
+    folder: fact_assignment_retention
+    is_hidden: true
+    levels:
+      - unique_name: TerminatedDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: TerminatedDate
+    label: TerminatedDate
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_assignment_retention_Dataset
+        key_columns:
+          - TerminatedDate
+        name_column: TerminatedDate
+      - dataset: fact_timesheet_Dataset
+        key_columns:
+          - TerminatedDate
+        name_column: TerminatedDate
