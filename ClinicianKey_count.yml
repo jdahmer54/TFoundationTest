@@ -1,8 +1,0 @@
-unique_name: ClinicianKey_count
-object_type: metric
-label: ClinicianKey
-calculation_method: count non-null
-column: ClinicianKey
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

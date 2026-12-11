@@ -1,8 +1,0 @@
-unique_name: AssignmentKey_count
-object_type: metric
-label: AssignmentKey
-calculation_method: count non-null
-column: AssignmentKey
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

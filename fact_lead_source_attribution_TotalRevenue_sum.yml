@@ -1,8 +1,0 @@
-unique_name: fact_lead_source_attribution_TotalRevenue_sum
-object_type: metric
-label: TotalRevenue
-calculation_method: sum
-column: TotalRevenue
-dataset: fact_lead_source_attribution_Dataset
-is_hidden: true
-unrelated_dimensions_handling: repeat

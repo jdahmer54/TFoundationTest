@@ -1,7 +1,0 @@
-unique_name: JobBillRateActual_sum
-object_type: metric
-label: JobBillRateActual
-calculation_method: sum
-column: JobBillRateActual
-dataset: fact_job_position_day_Dataset
-unrelated_dimensions_handling: repeat

@@ -1,8 +1,0 @@
-unique_name: HoursToOffered_sum
-object_type: metric
-label: HoursToOffered
-calculation_method: sum
-column: HoursToOffered
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

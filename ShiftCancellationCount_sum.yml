@@ -1,8 +1,0 @@
-unique_name: ShiftCancellationCount_sum
-object_type: metric
-label: ShiftCancellationCount
-calculation_method: sum
-column: ShiftCancellationCount
-dataset: fact_timesheet_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

@@ -1,8 +1,0 @@
-unique_name: BusinessDaysReadyToStart_sum
-object_type: metric
-label: BusinessDaysReadyToStart
-calculation_method: sum
-column: BusinessDaysReadyToStart
-dataset: fact_assignment_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

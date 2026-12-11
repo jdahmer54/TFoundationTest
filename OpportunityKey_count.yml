@@ -1,8 +1,0 @@
-unique_name: OpportunityKey_count
-object_type: metric
-label: OpportunityKey
-calculation_method: count non-null
-column: OpportunityKey
-dataset: fact_assignment_stage_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

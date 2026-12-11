@@ -1,8 +1,0 @@
-unique_name: SourceSystemCode_count
-object_type: metric
-label: SourceSystemCode
-calculation_method: count non-null
-column: SourceSystemCode
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

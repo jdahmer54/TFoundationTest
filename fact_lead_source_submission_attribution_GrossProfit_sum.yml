@@ -1,7 +1,0 @@
-unique_name: fact_lead_source_submission_attribution_GrossProfit_sum
-object_type: metric
-label: GrossProfit
-calculation_method: sum
-column: GrossProfit
-dataset: fact_lead_source_submission_attribution_Dataset
-unrelated_dimensions_handling: repeat

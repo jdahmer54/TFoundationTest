@@ -1,7 +1,0 @@
-unique_name: TakeHomePayPerPaycheck_sum
-object_type: metric
-label: TakeHomePayPerPaycheck
-calculation_method: sum
-column: TakeHomePayPerPaycheck
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

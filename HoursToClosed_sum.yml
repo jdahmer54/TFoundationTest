@@ -1,8 +1,0 @@
-unique_name: HoursToClosed_sum
-object_type: metric
-label: HoursToClosed
-calculation_method: sum
-column: HoursToClosed
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

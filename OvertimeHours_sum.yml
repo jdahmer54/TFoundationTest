@@ -1,7 +1,0 @@
-unique_name: OvertimeHours_sum
-object_type: metric
-label: OvertimeHours
-calculation_method: sum
-column: OvertimeHours
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

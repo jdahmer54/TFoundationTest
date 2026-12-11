@@ -1,8 +1,0 @@
-unique_name: fact_assignment_booked_RecruiterKey_count
-object_type: metric
-label: RecruiterKey
-calculation_method: count non-null
-column: RecruiterKey
-dataset: fact_assignment_booked_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

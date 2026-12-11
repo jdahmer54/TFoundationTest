@@ -1,7 +1,0 @@
-unique_name: BillRateCWO_sum
-object_type: metric
-label: BillRateCWO
-calculation_method: sum
-column: BillRateCWO
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

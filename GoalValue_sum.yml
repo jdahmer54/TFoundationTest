@@ -1,8 +1,0 @@
-unique_name: GoalValue_sum
-object_type: metric
-label: GoalValue
-calculation_method: sum
-column: GoalValue
-dataset: fact_manager_goal_Dataset
-format: \$#,0.###############;(\$#,0.###############);\$#,0.###############
-unrelated_dimensions_handling: repeat

@@ -1,8 +1,0 @@
-unique_name: MinutesLastSeenToPlacedAssignment_sum
-object_type: metric
-label: MinutesLastSeenToPlacedAssignment
-calculation_method: sum
-column: MinutesLastSeenToPlacedAssignment
-dataset: fact_lead_source_attribution_Dataset
-is_hidden: true
-unrelated_dimensions_handling: repeat

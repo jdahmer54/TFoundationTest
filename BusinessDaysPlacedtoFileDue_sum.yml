@@ -1,8 +1,0 @@
-unique_name: BusinessDaysPlacedtoFileDue_sum
-object_type: metric
-label: BusinessDaysPlacedtoFileDue
-calculation_method: sum
-column: BusinessDaysPlacedtoFileDue
-dataset: fact_assignment_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

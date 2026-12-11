@@ -1,8 +1,0 @@
-unique_name: BookedMultiplier_sum
-object_type: metric
-label: BookedMultiplier
-calculation_method: sum
-column: BookedMultiplier
-dataset: fact_assignment_booked_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

@@ -1,8 +1,0 @@
-unique_name: HoursToFirstDealSubmitted_sum
-object_type: metric
-label: HoursToFirstDealSubmitted
-calculation_method: sum
-column: HoursToFirstDealSubmitted
-dataset: fact_job_Dataset
-is_hidden: true
-unrelated_dimensions_handling: repeat

@@ -1,7 +1,0 @@
-unique_name: TotalRevenue_sum
-object_type: metric
-label: TotalRevenue
-calculation_method: sum
-column: TotalRevenue
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

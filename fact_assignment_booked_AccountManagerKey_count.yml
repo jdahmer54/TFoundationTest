@@ -1,8 +1,0 @@
-unique_name: fact_assignment_booked_AccountManagerKey_count
-object_type: metric
-label: AccountManagerKey
-calculation_method: count non-null
-column: AccountManagerKey
-dataset: fact_assignment_booked_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

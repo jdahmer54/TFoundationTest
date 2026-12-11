@@ -1,8 +1,0 @@
-unique_name: AffiliateAccountKey_count
-object_type: metric
-label: AffiliateAccountKey
-calculation_method: count non-null
-column: AffiliateAccountKey
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

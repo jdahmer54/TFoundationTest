@@ -1,8 +1,0 @@
-unique_name: fact_position_OpportunityKeyHist_sum
-object_type: metric
-label: OpportunityKeyHist
-calculation_method: sum
-column: OpportunityKeyHist
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

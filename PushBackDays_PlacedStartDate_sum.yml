@@ -1,9 +1,0 @@
-unique_name: PushBackDays_PlacedStartDate_sum
-object_type: metric
-label: PushBackDays_PlacedStartDate
-calculation_method: sum
-column: PushBackDays_PlacedStartDate
-dataset: fact_assignment_Dataset
-format: '0'
-is_hidden: true
-unrelated_dimensions_handling: repeat

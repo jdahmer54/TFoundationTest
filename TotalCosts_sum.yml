@@ -1,7 +1,0 @@
-unique_name: TotalCosts_sum
-object_type: metric
-label: TotalCosts
-calculation_method: sum
-column: TotalCosts
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

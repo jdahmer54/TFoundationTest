@@ -1,8 +1,0 @@
-unique_name: AffiliateClinicianKey_count
-object_type: metric
-label: AffiliateClinicianKey
-calculation_method: count non-null
-column: AffiliateClinicianKey
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

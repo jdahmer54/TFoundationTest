@@ -1,8 +1,0 @@
-unique_name: HoursToInterviewed_sum
-object_type: metric
-label: HoursToInterviewed
-calculation_method: sum
-column: HoursToInterviewed
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

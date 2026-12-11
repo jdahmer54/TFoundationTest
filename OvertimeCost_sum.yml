@@ -1,7 +1,0 @@
-unique_name: OvertimeCost_sum
-object_type: metric
-label: OvertimeCost
-calculation_method: sum
-column: OvertimeCost
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

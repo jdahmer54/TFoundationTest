@@ -1,8 +1,0 @@
-unique_name: LengthofAssignment_sum
-object_type: metric
-label: LengthofAssignment
-calculation_method: sum
-column: LengthofAssignment
-dataset: fact_assignment_booked_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

@@ -1,7 +1,0 @@
-unique_name: BillRateActual_sum
-object_type: metric
-label: BillRateActual
-calculation_method: sum
-column: BillRateActual
-dataset: fact_job_Dataset
-unrelated_dimensions_handling: repeat

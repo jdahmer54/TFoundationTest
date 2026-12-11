@@ -1,7 +1,0 @@
-unique_name: GrossProfit_sum
-object_type: metric
-label: GrossProfit
-calculation_method: sum
-column: GrossProfit
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

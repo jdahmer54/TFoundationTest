@@ -1,7 +1,0 @@
-unique_name: OrientationCost_sum
-object_type: metric
-label: OrientationCost
-calculation_method: sum
-column: OrientationCost
-dataset: fact_assignment_booked_Dataset
-unrelated_dimensions_handling: repeat

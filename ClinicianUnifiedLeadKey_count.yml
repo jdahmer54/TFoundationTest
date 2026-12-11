@@ -1,8 +1,0 @@
-unique_name: ClinicianUnifiedLeadKey_count
-object_type: metric
-label: ClinicianUnifiedLeadKey
-calculation_method: count non-null
-column: ClinicianUnifiedLeadKey
-dataset: fact_lead_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

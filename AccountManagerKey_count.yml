@@ -1,8 +1,0 @@
-unique_name: AccountManagerKey_count
-object_type: metric
-label: AccountManagerKey
-calculation_method: count non-null
-column: AccountManagerKey
-dataset: fact_position_Dataset
-format: '0'
-unrelated_dimensions_handling: repeat

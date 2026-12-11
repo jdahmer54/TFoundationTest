@@ -1,9 +1,0 @@
-unique_name: Canceled_Hours
-object_type: metric
-label: Canceled Hours
-calculation_method: sum
-column: Hours
-dataset: fact_cancelled_entry_Dataset
-folder: Assignment\Cancels
-format: '#,0.00'
-unrelated_dimensions_handling: repeat
