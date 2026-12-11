@@ -1,0 +1,63 @@
+unique_name: Clinician_Dataset
+object_type: dataset
+label: Clinician
+columns:
+  - name: ClinicianKey
+    data_type: long
+  - name: Clinician ID
+    data_type: string
+  - name: Acute Filter
+    data_type: string
+  - name: Availability Date
+    data_type: datetime
+  - name: Clinician Type
+    data_type: string
+  - name: Days Since Last Touched
+    data_type: long
+  - name: Days Until Birthday
+    data_type: long
+  - name: Days Until Work Anniversary
+    data_type: long
+  - name: Full Name
+    data_type: string
+  - name: Is In Call Guidelines
+    data_type: string
+  - name: Lead Source
+    data_type: string
+  - name: NP Invite
+    data_type: string
+  - name: Primary Skill
+    data_type: string
+  - name: Quality Status
+    data_type: string
+  - name: Recruiter Name
+    data_type: string
+  - name: Status
+    data_type: string
+  - name: Title
+    data_type: string
+  - name: Upcoming Birthday Date
+    data_type: datetime
+  - name: Upcoming Work Anniversary Date
+    data_type: datetime
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Days Until Available
+    data_type: long
+  - name: Clinician Division
+    data_type: string
+  - name: Clinician Sub Division
+    data_type: string
+  - name: Job Match Email Opt In
+    data_type: string
+  - name: Contact Stage
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Clinician
