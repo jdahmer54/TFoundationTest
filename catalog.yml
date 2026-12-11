@@ -1,0 +1,6 @@
+version: '1.11'
+unique_name: ACE_Traveling_Foundation_Catalog
+object_type: catalog
+label: ACE - Traveling Foundation
+aggressive_agg_promotion: false
+build_speculative_aggs: false
