@@ -1,0 +1,9 @@
+unique_name: Lead_Revenue_Placed
+object_type: metric_calc
+label: Lead Revenue Placed
+expression: >-
+  CALCULATE(SUM([fact_lead_source_attribution_TotalRevenue_sum]),
+  fact_lead_source_attribution_LeadLastSeenDate[LeadLastSeenDate] <> BLANK(),
+  USERELATIONSHIP("fact_lead_source_attribution_Dataset_AssignmentPlacedDate_Calen"))
+folder: Leads
+format: \$#,0;(\$#,0);\$#,0

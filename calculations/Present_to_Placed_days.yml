@@ -1,0 +1,11 @@
+unique_name: Present_to_Placed_days
+object_type: metric_calc
+label: Present to Placed (days)
+description: >-
+  Average number of days it took an assignment to move from Deal Status of
+  'Presented' to 'Placed'.|Data for this metric is sourced from Pulse.
+expression: >-
+  CALCULATE(AVERAGE([PresentToPlaced_sum]) / 86400, Assignment[Cutover_Flag] =
+  FALSE, Assignment[Rollover_Flag] = FALSE)
+folder: Assignment\Activity Turnaround
+format: '#,0.0'

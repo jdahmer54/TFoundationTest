@@ -1,0 +1,31 @@
+unique_name: CWO_Bill_Rate_Placed
+object_type: metric_calc
+label: CWO Bill Rate (Placed)
+description: >-
+  The average hourly rate that was listed on the Client Work Order (CWO). The
+  CWO is created for every assignment and is reviewed and signed by the client
+  signifying the client's agreement with the terms of the assignment. Rebates
+  are not subtracted from the CWO Bill Rate. Assignments in Deal Status of
+  'Cancelled' and 'Back-Out' are excluded.|Data for this metric is sourced from
+  Pulse.
+expression: |-
+  0 /* TODO[unsupported]: 
+  VAR _bookeddeals = 
+  TREATAS(
+      CALCULATETABLE(
+          DISTINCT(fact_assignment_booked[AssignmentKey])
+          , NOT Assignment[Current Assignment Stage] IN {"Cancelled", "Back-Out"},
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()
+      ), Assignment[AssignmentKey]
+  )
+  RETURN
+  CALCULATE(
+      AVERAGE(
+          fact_assignment[BillRateCWO]
+      ), REMOVEFILTERS('Calendar'), _bookeddeals,
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()
+  ) */
+folder: Budget
+format: \$#,0.00;(\$#,0.00);\$#,0.00

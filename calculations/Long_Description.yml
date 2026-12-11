@@ -1,0 +1,9 @@
+unique_name: Long_Description
+object_type: metric_calc
+label: Long Description
+expression: >-
+  0 /* TODO[unsupported]:
+  IF(DISTINCTCOUNT(Descriptions_Description[Description]) = 1,
+  REPLACE(VALUES(Descriptions_Description[Description]), FIND("|",
+  VALUES(Descriptions_Description[Description]), 1,
+  LEN(VALUES(Descriptions_Description[Description])) + 2) - 1, 1, "")) */

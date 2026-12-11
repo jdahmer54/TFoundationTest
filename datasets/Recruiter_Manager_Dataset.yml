@@ -1,0 +1,23 @@
+unique_name: Recruiter_Manager_Dataset
+object_type: dataset
+label: Recruiter Manager
+columns:
+  - name: ManagerKey
+    data_type: long
+  - name: Manager ID
+    data_type: string
+  - name: Active
+    data_type: string
+  - name: Manager Name
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Recruiter Manager

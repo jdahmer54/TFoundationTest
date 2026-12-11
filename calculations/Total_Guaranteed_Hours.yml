@@ -1,0 +1,11 @@
+unique_name: Total_Guaranteed_Hours
+object_type: metric_calc
+label: Total Guaranteed Hours
+description: >-
+  The total number of hours a clinician is expected to have on their
+  timecard.|Data for this metric is sourced from BOPiT Time Entry and Pulse.
+expression: >-
+  SUMX(fact_timesheet, RELATED(Assignment[Regular_Hours]) +
+  RELATED(Assignment[Overtime_Hours]))
+folder: Timecards
+format: '#,0.00'

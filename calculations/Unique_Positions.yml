@@ -1,0 +1,17 @@
+unique_name: Unique_Positions
+object_type: metric_calc
+label: Unique Positions
+description: >-
+  Distinct count of open, active, and valid positions across the selected time
+  period. After further investigating the job position data, the analytics team
+  found some issues that needed to be resolved to get a more accurate
+  "opportunity" count. This includes, but is not limited to, resolving issues
+  for Fyre Jobs/Bullhorn VMS, private jobs, and jobs opened in error.|Data for
+  this metric is sourced from Pulse.
+expression: >-
+  0 /* TODO[unsupported]:
+  CALCULATE(COUNTROWS(VALUES(fact_job_position_day_JobPositionKey_1[fact_job_position_day_JobPositionKey])),
+  Position[Overall_Validity] = "Valid", Position_History[JobPositionStatus] =
+  "Active") */
+folder: Position
+format: '#,0'

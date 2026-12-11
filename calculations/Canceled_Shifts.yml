@@ -1,0 +1,6 @@
+unique_name: Canceled_Shifts
+object_type: metric_calc
+label: Canceled Shifts
+expression: COUNTROWS(fact_cancelled_entry)
+folder: Assignment\Cancels
+format: '#,0'

@@ -1,0 +1,17 @@
+unique_name: Fill_Rate
+object_type: metric_calc
+label: Fill Rate
+description: >-
+  Count of assignments (excluding extensions) in a Deal Status of 'Placed'
+  divided by the total number of valid, unique open positions.|Data for this
+  metric is sourced from Pulse.
+expression: >-
+  VAR Placements = CALCULATE([Stage_Count], Assignment_Stage[Stage_Name] =
+  "Placed", Assignment[Retention_Type] <> "Extension")
+
+  VAR OpenPositions = CALCULATE([Unique_Positions], Job_History[JobStatus] =
+  "Open")
+
+  RETURN DIVIDE(Placements, OpenPositions)
+folder: Position
+format: 0.0%;-0.0%;0.0%

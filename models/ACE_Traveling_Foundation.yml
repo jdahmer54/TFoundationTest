@@ -1,0 +1,2353 @@
+unique_name: ACE_Traveling_Foundation
+object_type: model
+label: ACE_Traveling_Foundation
+dimensions:
+  - fact_assignment_stage_AssignmentKey_1
+  - fact_assignment_stage_AssignmentId
+  - fact_assignment_stage_AssignmentStageDateTime
+  - fact_assignment_stage_ClinicianKey_1
+  - fact_assignment_stage_LoadDatetime_1
+  - fact_assignment_stage_UpdateDatetime_1
+  - fact_assignment_stage_KeyHash_1
+  - fact_assignment_stage_IsOpportunityImplemented
+  - fact_job_JobClosedDate
+  - fact_job_FirstDealDraftDate
+  - fact_job_FirstDealSubmittedDate
+  - fact_job_FirstDealOfferedDate
+  - fact_job_FirstDealPlacedDate
+  - fact_job_FirstDealWorkingTravelerDate
+  - fact_job_JobID_1
+  - fact_job_AccountID
+  - fact_job_AccountManagerID
+  - fact_job_UnitID
+  - fact_assignment_retention_AssignmentID_1
+  - fact_assignment_retention_AssignmentCreateDate
+  - fact_assignment_retention_EndDate
+  - fact_assignment_retention_LastWorkedDate
+  - fact_assignment_retention_StartDate
+  - fact_assignment_retention_TerminatedDate
+  - fact_assignment_retention_NextAssignmentStartDate
+  - fact_assignment_retention_NextAssignmentPlacedDate
+  - fact_position_LoadDateTime_1
+  - fact_position_UpdateDateTime_1
+  - fact_position_SubmittedOn
+  - fact_position_PresentedOn
+  - fact_position_InterviewedOn
+  - fact_position_OfferedOn
+  - fact_time_entry_TimeEntryId
+  - fact_time_entry_AffiliateAccountID
+  - fact_time_entry_AffiliateClinicianID
+  - fact_time_entry_AssignmentNumber
+  - fact_time_entry_ClinicianID
+  - fact_time_entry_OwnerID
+  - fact_time_entry_RecruiterID
+  - fact_time_entry_TimesheetID
+  - fact_time_entry_PayCycleDate
+  - fact_time_entry_CRCValue
+  - fact_time_entry_ManagerID
+  - fact_activity_daily_summary_ActivityDirection
+  - fact_activity_daily_summary_ActivityType
+  - fact_activity_daily_summary_SourceSystem
+  - fact_recruiter_clinician_interaction_AssociationDateTime
+  - fact_recruiter_clinician_interaction_FirstInteractionTime
+  - fact_recruiter_clinician_interaction_FirstInteractionType
+  - fact_activity_ActivityId
+  - fact_activity_ActivityDatetime
+  - fact_assignment_day_PlacementSpecialistID
+  - fact_assignment_booked_BookedType
+  - fact_assignment_booked_MonthEndDate
+  - fact_assignment_GuaranteedHours
+  - fact_assignment_PlacedStartDate
+  - fact_assignment_AtRiskSetDate
+  - fact_assignment_AtRisk
+  - fact_assignment_AtRiskCloseDate
+  - fact_assignment_IsSubmittedWithinBusinessHours
+  - fact_assignment_PlacedHospitalFileDueDate
+  - fact_assignment_QuickStartFlag
+  - fact_assignment_PlacedStartDatePushbackTiming
+  - fact_job_position_day_JobPositionKey_1
+  - fact_job_position_day_JobPositionID
+  - fact_lead_JobKey_1
+  - fact_lead_ActiveLicenses
+  - fact_lead_CallGuidelinesDate
+  - fact_lead_Certifications
+  - fact_lead_CreateDateTime
+  - fact_lead_DesiredLocations
+  - fact_lead_DoNotUse
+  - fact_lead_IsInCallGuidelines
+  - fact_lead_IsInvalidEmailPhone
+  - fact_lead_IsNewLead
+  - fact_lead_IsRejected
+  - fact_lead_LeadQueueType
+  - fact_lead_LeadQueueTypeID
+  - fact_lead_ModifiedDateTime
+  - fact_lead_JobCareType
+  - fact_lead_Specialty
+  - fact_lead_SpecialtyID
+  - fact_lead_Title_1
+  - fact_lead_TravelerStatus
+  - fact_assignment_project_ProjectCategoryId
+  - fact_assignment_project_CostCenter
+  - fact_assignment_project_InvoiceNumber
+  - fact_assignment_project_TransGUID
+  - fact_assignment_project_TransID
+  - fact_assignment_project_ProposalNumber
+  - Descriptions_Table
+  - Descriptions_Name_1
+  - Descriptions_Description
+  - fact_lead_source_attribution_LeadLastSeenDate
+  - fact_lead_source_attribution_LeadSourceName
+  - fact_manager_goal_ManagerName
+  - fact_manager_goal_ClinicianFocus
+  - fact_manager_goal_ClinicianSubset
+  - fact_manager_goal_GoalMonth
+  - fact_manager_goal_LastDayofMonth
+  - fact_cancelled_entry_CancellationEntryID
+  - fact_cancelled_entry_CancellationPolicyID
+  - fact_performance_evaluation_PerformanceEvaluationID
+  - fact_performance_evaluation_EvaluationName
+  - fact_performance_evaluation_ProblemSolvingRatingName
+  - fact_performance_evaluation_ReliabilityRatingName
+  - fact_performance_evaluation_TimeManagementRatingName
+  - fact_performance_evaluation_NursingDiagnoseRatingName
+  - fact_performance_evaluation_OverallQualityRatingName
+  - fact_performance_evaluation_PlanOfCareRatingName
+  - fact_performance_evaluation_DocumentationRatingName
+  - fact_performance_evaluation_HygieneRatingName
+  - fact_performance_evaluation_MedicationRatingName
+  - fact_performance_evaluation_ClinicianSkillRatingName
+  - fact_performance_evaluation_ComplianceRatingName
+  - fact_performance_evaluation_CommunicationSkillRatingName
+  - fact_performance_evaluation_ModifiedOn
+  - fact_performance_evaluation_EvaluationStatus
+  - fact_performance_evaluation_BehaviorRatingName
+  - fact_performance_evaluation_EvaluatorID
+  - fact_performance_evaluation_UnitId_1
+  - fact_performance_evaluation_EligibleForReHire
+  - fact_performance_evaluation_DataSource
+  - fact_lead_source_submission_attribution_JobNumber
+  - fact_lead_source_submission_attribution_LeadLastSeenJobID
+  - fact_lead_source_submission_attribution_LeadSourceId
+  - fact_assignment_extension_stage_flow_AssignmentType
+  - fact_assignment_extension_stage_flow_ClinicianExtensionPreferen
+  - fact_assignment_extension_stage_flow_ClientExtensionPreference
+  - fact_assignment_extension_stage_flow_AffiliateExtensionPreferen
+  - fact_assignment_extension_stage_flow_ClinicianExtensionPrefere2
+  - fact_assignment_extension_stage_flow_ClientExtensionPreferenceM
+  - fact_assignment_extension_stage_flow_AffiliateExtensionPrefere2
+  - fact_assignment_extension_stage_flow_ChildAssignmentID
+  - fact_assignment_extension_stage_flow_InteractionType
+  - fact_assignment_extension_stage_flow_BusinessInitiatedBy
+  - fact_assignment_extension_stage_flow_BusinessFlow
+  - fact_assignment_extension_stage_flow_ClientEffectiveRequestDate
+  - fact_assignment_extension_stage_flow_ClientEffectiveYesDate
+  - fact_assignment_extension_stage_flow_ClinicianEffectiveRequestD
+  - fact_assignment_extension_stage_flow_ClinicianEffectiveYesDate
+  - fact_assignment_extension_stage_flow_AffiliateEffectiveRequestD
+  - fact_assignment_extension_stage_flow_AffiliateEffectiveYesDate
+  - fact_assignment_extension_stage_flow_AffiliateNoDate
+  - fact_assignment_extension_stage_flow_ClientNoDate
+  - fact_assignment_extension_stage_flow_ClinicianNoDate
+  - fact_assignment_extension_stage_flow_OfferedDate
+  - fact_assignment_extension_stage_flow_DaysClinicianYesToClientRe
+  - fact_assignment_extension_stage_flow_DaysClinicianYesToOffered_
+  - fact_assignment_extension_stage_flow_DaysClientRequestToOffered
+  - fact_assignment_extension_stage_flow_DaysClientRequestToClinici
+  - fact_assignment_extension_stage_flow_DaysClientRequestToOffere2
+  - fact_assignment_extension_stage_flow_DaysClinicianYesToOffered2
+  - fact_assignment_extension_stage_flow_DaysAffiliateYesToClientRe
+  - fact_assignment_extension_stage_flow_DaysAffiliateYesToOffered_
+  - fact_assignment_extension_stage_flow_DaysClientRequestToOffere4
+  - fact_assignment_extension_stage_flow_DaysClientRequestToAffilia
+  - fact_assignment_extension_stage_flow_DaysClientRequestToOffere6
+  - fact_assignment_extension_stage_flow_DaysAffiliateYesToOffered2
+  - fact_assignment_extension_stage_flow_EffectiveFirstNoDate
+  - fact_assignment_extension_stage_flow_EffectiveFirstNoBy
+metrics:
+  - unique_name: OpportunityKey_count
+  - unique_name: OpportunityKeyHist_sum
+  - unique_name: HoursToFirstDealSubmitted_sum
+  - unique_name: BillRateActual_sum
+  - unique_name: DaysToRetained_sum
+  - unique_name: AccountManagerKey_count
+  - unique_name: AffiliateAccountKey_count
+  - unique_name: AffiliateClinicianKey_count
+  - unique_name: AssignmentKey_count
+  - unique_name: AssignmentStageKey_count
+  - unique_name: BusChannelKey_count
+  - unique_name: ClinicianKey_count
+  - unique_name: RecruiterKey_count
+  - unique_name: RecruiterKeyHist_sum
+  - unique_name: HoursToClosed_sum
+  - unique_name: HoursToFilled_sum
+  - unique_name: SourceSystemCode_count
+  - unique_name: fact_position_OpportunityKey_count
+  - unique_name: fact_position_OpportunityKeyHist_sum
+  - unique_name: HoursToSubmitted_sum
+  - unique_name: HoursToPresented_sum
+  - unique_name: HoursToInterviewed_sum
+  - unique_name: HoursToOffered_sum
+  - unique_name: ActivityDuration_sum
+  - unique_name: fact_assignment_booked_AccountManagerKey_count
+  - unique_name: fact_assignment_booked_AffiliateClinicianKey_count
+  - unique_name: fact_assignment_booked_RecruiterKey_count
+  - unique_name: BookedMultiplier_sum
+  - unique_name: BillRate_sum
+  - unique_name: CallRate_sum
+  - unique_name: ChargeRate_sum
+  - unique_name: GrossPayPerPaycheck_sum
+  - unique_name: GrossProfit_sum
+  - unique_name: GrossProfitMargin_sum
+  - unique_name: LengthofAssignment_sum
+  - unique_name: OrientationCost_sum
+  - unique_name: OrientationHours_sum
+  - unique_name: OvertimeCost_sum
+  - unique_name: OvertimeHours_sum
+  - unique_name: OvertimeRate_sum
+  - unique_name: RegularHours_sum
+  - unique_name: TakeHomePayPerPaycheck_sum
+  - unique_name: TotalCosts_sum
+  - unique_name: TotalHours_sum
+  - unique_name: TotalRevenue_sum
+  - unique_name: BillRateCWO_sum
+  - unique_name: AdjustedLengthofAssignment_sum
+  - unique_name: fact_assignment_BillRateCWO_sum
+  - unique_name: SubmitToPresent_sum
+  - unique_name: InterviewToOffer_sum
+  - unique_name: OfferedToAccepted_sum
+  - unique_name: OfferedToPlaced_sum
+  - unique_name: PresentToOffer_sum
+  - unique_name: PresentToPlaced_sum
+  - unique_name: DaysReadyToStart_sum
+  - unique_name: DaysPlacedtoFileDue_sum
+  - unique_name: PushBackDays_PlacedStartDate_sum
+  - unique_name: PushBackDays_OriginalStartDate_sum
+  - unique_name: BusinessDaysReadyToStart_sum
+  - unique_name: PushBackBusinessDays_PlacedStartDate_sum
+  - unique_name: PushBackBusinessDays_OriginalStartDate_sum
+  - unique_name: QuickStartBusinessDays_sum
+  - unique_name: BusinessDaysPlacedtoFileDue_sum
+  - unique_name: DaysAtRisk_sum
+  - unique_name: JobBillRateActual_sum
+  - unique_name: ClinicianUnifiedLeadKey_count
+  - unique_name: Call_Count
+    folder: Activities
+  - unique_name: Gross_Profit_Budget
+    folder: Budget
+  - unique_name: Revenue_Budget
+    folder: Budget
+  - unique_name: Total_Actual_Hours
+    folder: Timecards
+  - unique_name: COA_Manager_Goal
+    folder: Goals
+  - unique_name: Canceled_Hours
+    folder: Assignment\Cancels
+  - unique_name: ShiftCancellationCount_sum
+  - unique_name: ShiftCancellationHours_sum
+  - unique_name: fact_lead_source_attribution_TotalRevenue_sum
+  - unique_name: MinutesLastSeenToPlacedAssignment_sum
+  - unique_name: fact_lead_source_attribution_ClinicianUnifiedLeadKey_count
+  - unique_name: GoalValue_sum
+  - unique_name: fact_lead_source_submission_attribution_AccountManagerKey_count
+  - unique_name: fact_lead_source_submission_attribution_GrossProfit_sum
+  - unique_name: fact_lead_source_submission_attribution_TotalRevenue_sum
+  - unique_name: TotalCost_sum
+  - unique_name: MinutesLastSeentoCreateAssignment_sum
+  - unique_name: fact_lead_source_submission_attribution_MinutesLastSeenToPlaced
+  - unique_name: fact_lead_source_submission_attribution_ClinicianUnifiedLeadKey
+  - unique_name: Offer_to_Accepted_days
+    folder: Assignment\Activity Turnaround
+  - unique_name: Offer_to_Placed_days
+    folder: Assignment\Activity Turnaround
+  - unique_name: Present_to_Offer_days
+    folder: Assignment\Activity Turnaround
+  - unique_name: Present_to_Placed_days
+    folder: Assignment\Activity Turnaround
+  - unique_name: Submit_to_Present_hours
+    folder: Assignment\Activity Turnaround
+  - unique_name: Interview_to_Offer
+    folder: Assignment\Conversion
+  - unique_name: Offer_to_Placed
+    folder: Assignment\Conversion
+  - unique_name: Present_to_Interview
+    folder: Assignment\Conversion
+  - unique_name: Present_to_Offer
+    folder: Assignment\Conversion
+  - unique_name: Submit_to_Placed
+    folder: Assignment\Conversion
+  - unique_name: Submit_to_Present
+    folder: Assignment\Conversion
+  - unique_name: Net_Placements
+    folder: Assignment
+  - unique_name: Net_Weeks_Booked
+    folder: Assignment
+  - unique_name: Stage_Count
+    folder: Assignment
+  - unique_name: Working_Assignment_Count
+    folder: Assignment
+  - unique_name: Bill_Rate_Placed
+    folder: Budget
+  - unique_name: Gross_Margin_Placed
+    folder: Budget
+  - unique_name: Gross_Profit_Placed
+    folder: Budget
+  - unique_name: Gross_Profit_per_Placement_Placed
+    folder: Budget
+  - unique_name: Revenue_Placed
+    folder: Budget
+  - unique_name: Booked_Clinician_on_Assignment
+    folder: Clinician
+  - unique_name: Actual_Clinician_on_Assignment
+    folder: Clinician
+  - unique_name: Clinicians_by_Stage
+    folder: Clinician
+  - unique_name: Retention_pct
+    folder: Clinician
+  - unique_name: All_Leads
+    folder: Leads
+  - unique_name: New_Leads
+    folder: Leads
+  - unique_name: Fill_Rate
+    folder: Position
+  - unique_name: Job_to_First_Submit_days
+    folder: Position
+  - unique_name: New_Positions
+    folder: Position
+  - unique_name: Positions_Daily_Average
+    folder: Position
+  - unique_name: Time_to_Fill_days
+    folder: Position
+  - unique_name: Unique_Positions
+    folder: Position
+  - unique_name: CWO_Bill_Rate_Placed
+    folder: Budget
+  - unique_name: Gross_Margin_Budget
+    folder: Budget
+  - unique_name: Call_Time_minutes
+    folder: Activities
+  - unique_name: Total_Guaranteed_Hours
+    folder: Timecards
+  - unique_name: Infill_Rate_Placed
+    folder: Assignment\Internal Fill Rate
+  - unique_name: Existing_Leads
+    folder: Leads
+  - unique_name: Job_Impressions
+    folder: Leads
+  - unique_name: Total_Inquiries
+    folder: Leads
+  - unique_name: Days_Since_Last_Seen
+    folder: Leads
+  - unique_name: Days_Since_Last_Seen_Median
+    folder: Leads
+  - unique_name: Days_Since_Last_Seen_Placed
+    folder: Leads
+  - unique_name: Days_Since_Last_Seen_Placed_Median
+    folder: Leads
+  - unique_name: Lead_Placement_Placed
+    folder: Leads
+  - unique_name: Lead_Placement_Recent_Touch
+    folder: Leads
+  - unique_name: Lead_Revenue_Placed
+    folder: Leads
+  - unique_name: Lead_Revenue_Recent_Touch
+    folder: Leads
+  - unique_name: Lead_Measures
+    folder: Leads
+  - unique_name: Present_to_Placed
+    folder: Assignment\Conversion
+  - unique_name: Canceled_Shifts
+    folder: Assignment\Cancels
+  - unique_name: Days_to_File_Due
+    folder: Assignment\Onboarding
+  - unique_name: Business_Days_Start_Pushed_Placed
+    folder: Assignment\Onboarding\Business Days
+  - unique_name: Placements_Not_Cancelled
+    folder: Assignment\Internal Fill Rate
+  - unique_name: Infill_Rate_Booked
+    folder: Assignment\Internal Fill Rate
+  - unique_name: Infill_Rate_Acutal
+    folder: Assignment\Internal Fill Rate
+  - unique_name: Business_Days_Start_Pushed_Original_Start
+    folder: Assignment\Onboarding\Business Days
+  - unique_name: MSP_Placements_Internal_Placed
+    folder: Assignment\Internal Fill Rate
+  - unique_name: MSP_Placements_Placed
+    folder: Assignment\Internal Fill Rate
+  - unique_name: Business_Days_to_File_Due
+    folder: Assignment\Onboarding\Business Days
+  - unique_name: Days_Start_Pushed_Original_Start
+    folder: Assignment\Onboarding
+  - unique_name: Days_Start_Pushed_Placed
+    folder: Assignment\Onboarding
+  - unique_name: Days_Ready_to_Start
+    folder: Assignment\Onboarding
+  - unique_name: Business_Days_Ready_to_Start
+    folder: Assignment\Onboarding\Business Days
+  - unique_name: Offered_Extension_to_Placed
+    folder: Assignment\Conversion
+  - unique_name: Interview_to_Offer_days
+    folder: Assignment\Activity Turnaround
+  - unique_name: Long_Description
+  - unique_name: Short_Description
+partitions: []
+perspectives: []
+relationships:
+  - unique_name: fact_activity_Dataset_AccountKey_Account
+    from:
+      dataset: fact_activity_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_activity_Dataset_ActivityDate_Calendar
+    from:
+      dataset: fact_activity_Dataset
+      join_columns:
+        - ActivityDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_activity_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_activity_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_activity_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_activity_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_activity_daily_summary_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_activity_daily_summary_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_activity_daily_summary_Dataset_ActivityDate_Calendar
+    from:
+      dataset: fact_activity_daily_summary_Dataset
+      join_columns:
+        - ActivityDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_Dataset_AccountManagerKeyHist_Account_Manager
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_assignment_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_Dataset_AssignmentStageKey_Assignment_Stage
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - AssignmentStageKey
+    to:
+      dimension: Assignment_Stage
+      level: AssignmentStageKey
+  - unique_name: fact_assignment_Dataset_AssignmentCreateDate_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - AssignmentCreateDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_EndDate_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - EndDate
+    role_play: End {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_StartDate_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - StartDate
+    role_play: Start {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_assignment_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_booked_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_booked_Dataset_AccountManagerKeyHist_Account_Ma
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_booked_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_assignment_booked_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_booked_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_booked_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_booked_Dataset_EventDate_Calendar
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - EventDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_booked_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_assignment_booked_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_booked_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_day_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_day_Dataset_AccountManagerKeyHist_Account_Manag
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_day_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_assignment_day_Dataset_AssignmentDate_Calendar
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - AssignmentDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_day_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_day_Dataset_AssignmentStageKey_Assignment_Stage
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - AssignmentStageKey
+    to:
+      dimension: Assignment_Stage
+      level: AssignmentStageKey
+  - unique_name: fact_assignment_day_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_day_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_day_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_assignment_day_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_day_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_retention_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_retention_Dataset_AccountManagerKeyHist_Event_A
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - AccountManagerKeyHist_Event
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_retention_Dataset_AccountManagerKeyHist_Month_A
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - AccountManagerKeyHist_Month
+    role_play: AccountManagerKeyHist_Month {0}
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_retention_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_assignment_retention_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_retention_Dataset_AssignmentStageKey_Assignment
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - AssignmentStageKey
+    to:
+      dimension: Assignment_Stage
+      level: AssignmentStageKey
+  - unique_name: fact_assignment_retention_Dataset_BusChannelkey_Business_Channe
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - BusChannelkey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_retention_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_retention_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_assignment_retention_Dataset_RecruiterKeyHist_Event_Recrui
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - RecruiterKeyHist_Event
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_retention_Dataset_RecruiterKeyHist_Month_Recrui
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - RecruiterKeyHist_Month
+    role_play: RecruiterKeyHist_Month {0}
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_retention_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_retention_Dataset_NextAssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - NextAssignmentKey
+    role_play: NextAssignmentKey {0}
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_stage_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_stage_Dataset_AccountManagerKeyHist_Account_Man
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_stage_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_assignment_stage_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_stage_Dataset_AssignmentStageKey_Assignment_Sta
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - AssignmentStageKey
+    to:
+      dimension: Assignment_Stage
+      level: AssignmentStageKey
+  - unique_name: fact_assignment_stage_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_stage_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_stage_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_assignment_stage_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_stage_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_job_Dataset_AccountKey_Account
+    from:
+      dataset: fact_job_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_job_Dataset_AccountManagerKeyHist_Account_Manager
+    from:
+      dataset: fact_job_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_job_Dataset_JobCreatedDate_Calendar
+    from:
+      dataset: fact_job_Dataset
+      join_columns:
+        - JobCreatedDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_job_Dataset_JobKey_Job
+    from:
+      dataset: fact_job_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_job_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_job_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_job_position_day_Dataset_AccountKey_Account
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_job_position_day_Dataset_AccountManagerKeyHist_Account_Man
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_job_position_day_Dataset_JobKeyHist_Job_History
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - JobKeyHist
+    to:
+      dimension: Job_History
+      level: JobKeyHist
+  - unique_name: fact_job_position_day_Dataset_JobPositionDate_Calendar
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - JobPositionDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_job_position_day_Dataset_JobKey_Job
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_job_position_day_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_job_position_day_Dataset_JobPositionKey_Position
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - JobPositionKey
+    to:
+      dimension: Position
+      level: JobPositionKey
+  - unique_name: fact_job_position_day_Dataset_JobPositionKeyHist_Position_Histo
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - JobPositionKeyHist
+    to:
+      dimension: Position_History
+      level: JobPositionKeyHist
+  - unique_name: fact_lead_Dataset_AccountKey_Account
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_lead_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_lead_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_lead_Dataset_CreatedDate_Calendar
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - CreatedDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_Dataset_FirstPlacedDate_Calendar
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - FirstPlacedDate
+    role_play: FirstPlaced {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_Dataset_FirstPresentedDate_Calendar
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - FirstPresentedDate
+    role_play: FirstPresented {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_Dataset_JobKey_Job
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_lead_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_lead_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_lead_Dataset_RecruiterKeyHist_FirstDeal_Recruiter
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - RecruiterKeyHist_FirstDeal
+    role_play: RecruiterKeyHist_FirstDeal {0}
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_position_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_position_Dataset_AccountKey_Account
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_position_Dataset_AccountManagerKeyHist_Account_Manager
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_position_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_position_Dataset_CreatedDate_Calendar
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - CreatedDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_position_Dataset_ClosedDate_Calendar
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - ClosedDate
+    role_play: Closed {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_position_Dataset_FilledDate_Calendar
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - FilledDate
+    is_active: false
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_position_Dataset_JobKey_Job
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_position_Dataset_JobPositionKey_Position
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - JobPositionKey
+    to:
+      dimension: Position
+      level: JobPositionKey
+  - unique_name: fact_position_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_position_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_recruiter_clinician_interaction_Dataset_AssociationDateKey
+    from:
+      dataset: fact_recruiter_clinician_interaction_Dataset
+      join_columns:
+        - AssociationDateKey
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_recruiter_clinician_interaction_Dataset_ClinicianKey_Clini
+    from:
+      dataset: fact_recruiter_clinician_interaction_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_recruiter_clinician_interaction_Dataset_RecruiterKeyHist_R
+    from:
+      dataset: fact_recruiter_clinician_interaction_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_time_entry_Dataset_AccountKey_Account
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_time_entry_Dataset_AccountManagerKeyHist_Account_Manager
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_time_entry_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_time_entry_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_time_entry_Dataset_AssignmentStageKey_Assignment_Stage
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - AssignmentStageKey
+    to:
+      dimension: Assignment_Stage
+      level: AssignmentStageKey
+  - unique_name: fact_time_entry_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_time_entry_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_time_entry_Dataset_EntryDate_Calendar
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - EntryDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_time_entry_Dataset_JobKey_Job
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_time_entry_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_time_entry_Dataset_TimeEntryKey_Time_Entry
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - TimeEntryKey
+    to:
+      dimension: Time_Entry
+      level: TimeEntryKey
+  - unique_name: fact_time_entry_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_stage_Dataset_DateKey_Calendar
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - DateKey
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_retention_Dataset_DerivedAssignmentEndDate_Cale
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - DerivedAssignmentEndDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_timesheet_Dataset_AccountKey_Account
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_timesheet_Dataset_AccountManagerKeyHist_Account_Manager
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_timesheet_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_timesheet_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_timesheet_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_timesheet_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_timesheet_Dataset_JobKey_Job
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_timesheet_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_timesheet_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_timesheet_Dataset_PayCycleDate_Calendar
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - PayCycleDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_project_Dataset_ProjectCategoryKey_Project_Cate
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - ProjectCategoryKey
+    to:
+      dimension: Project_Category
+      level: CategoryKey
+  - unique_name: fact_assignment_project_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_project_Dataset_AccountManagerKeyHist_Account_M
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_project_Dataset_AffiliateAccountKey_Affiliate
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - AffiliateAccountKey
+    to:
+      dimension: Affiliate
+      level: AffiliateAccountKey
+  - unique_name: fact_assignment_project_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_project_Dataset_BusChannelKey_Business_Channel
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_project_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_project_Dataset_DateKey_Calendar
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - DateKey
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_project_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_assignment_project_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_project_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_assignment_booked_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_assignment_day_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_assignment_project_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_assignment_retention_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_assignment_stage_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_job_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_job_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_job_position_day_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_job_position_day_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_lead_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_position_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_time_entry_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_timesheet_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_activity_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_activity_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_lead_source_attribution_Dataset_BusChannelKey_Business_Cha
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_lead_source_attribution_Dataset_AccountManagerKeyHist_Acco
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_lead_source_attribution_Dataset_AccountKey_Account
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_lead_source_attribution_Dataset_LeadLastSeenDate_Calendar
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - LeadLastSeenDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_source_attribution_Dataset_LeadSourceId_Lead_Source_D
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - LeadSourceId
+    to:
+      dimension: Lead_Source_Dimension
+      level: Lead_Source_ID
+  - unique_name: fact_lead_source_attribution_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_lead_source_attribution_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_lead_Dataset_LeadSourceKey_Lead_Source_Dimension
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - LeadSourceKey
+    to:
+      dimension: Lead_Source_Dimension
+      level: LeadSourceKey
+  - unique_name: fact_lead_source_attribution_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_lead_source_attribution_Dataset_JobKey_Job
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_lead_source_attribution_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_lead_source_attribution_Dataset_AssignmentPlacedDate_Calen
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - AssignmentPlacedDate
+    is_active: false
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_manager_goal_Dataset_FirstDayofMonth_Calendar
+    from:
+      dataset: fact_manager_goal_Dataset
+      join_columns:
+        - FirstDayofMonth
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_manager_goal_Dataset_ManagerKey_Recruiter_Manager_Dimensio
+    from:
+      dataset: fact_manager_goal_Dataset
+      join_columns:
+        - ManagerKey
+    to:
+      dimension: Recruiter_Manager_Dimension
+      level: ManagerKey
+  - unique_name: fact_assignment_day_Dataset_ManagerKey_Recruiter_Manager_Dimens
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - ManagerKey
+    to:
+      dimension: Recruiter_Manager_Dimension
+      level: ManagerKey
+  - unique_name: fact_time_entry_Dataset_ManagerKey_Recruiter_Manager_Dimension
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - ManagerKey
+    to:
+      dimension: Recruiter_Manager_Dimension
+      level: ManagerKey
+  - unique_name: fact_cancelled_entry_Dataset_AccountKey_Account
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_cancelled_entry_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_cancelled_entry_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_cancelled_entry_Dataset_EntryDate_Calendar
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - EntryDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_cancelled_entry_Dataset_JobKey_Job
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_cancelled_entry_Dataset_RecruiterKeyHist_Recruiter
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_cancelled_entry_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_Dataset_HospitalFileDueDate_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - HospitalFileDueDate
+    role_play: HospitalFileDue {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_OriginalStartDate_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - OriginalStartDate
+    role_play: OriginalStart {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_Placed_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - Placed
+    role_play: Placed {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_PlacementCallCompleted_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - PlacementCallCompleted
+    role_play: PlacementCallCompleted {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_Presented_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - Presented
+    role_play: Presented {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_Submitted_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - Submitted
+    role_play: Submitted {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_TerminatedDate_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - TerminatedDate
+    role_play: Terminated {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_performance_evaluation_Dataset_AccountKey_Account
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_performance_evaluation_Dataset_AccountManagerKeyHist_Curre
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - AccountManagerKeyHist_Current
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_performance_evaluation_Dataset_AccountManagerKeyHist_Event
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - AccountManagerKeyHist_Event
+    role_play: AccountManagerKeyHist_Event {0}
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_performance_evaluation_Dataset_AssignmentKey_Assignment
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_performance_evaluation_Dataset_AssignmentStageKey_Assignme
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - AssignmentStageKey
+    to:
+      dimension: Assignment_Stage
+      level: AssignmentStageKey
+  - unique_name: fact_performance_evaluation_Dataset_ClinicianKey_Clinician
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_performance_evaluation_Dataset_CreatedOn_Calendar
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - CreatedOn
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_performance_evaluation_Dataset_BusChannelKey_Business_Chan
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_performance_evaluation_Dataset_EvaluationSent_Calendar
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - EvaluationSent
+    role_play: EvaluationSent {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_performance_evaluation_Dataset_EvaluationCompleted_Calenda
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - EvaluationCompleted
+    role_play: EvaluationCompleted {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_performance_evaluation_Dataset_JobKey_Job
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_performance_evaluation_Dataset_RecruiterKeyHist_Event_Recr
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - RecruiterKeyHist_Event
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_performance_evaluation_Dataset_RecruiterKeyHist_Current_Re
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - RecruiterKeyHist_Current
+    role_play: RecruiterKeyHist_Current {0}
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_performance_evaluation_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AccountManagerK
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_lead_source_submission_attribution_Dataset_LeadKey_Clinici
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - LeadKey
+    to:
+      dimension: Clinician_Lead
+      level: LeadKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AccountKey_Acco
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AssignmentKey_A
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_BusChannelKey_B
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_ClinicianKey_Cl
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_JobKey_Job
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_LeadSourceKey_L
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - LeadSourceKey
+    to:
+      dimension: Lead_Source_Dimension
+      level: LeadSourceKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_RecruiterKeyHis
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_lead_source_attribution_Dataset_LeadKey_Clinician_Lead
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - LeadKey
+    to:
+      dimension: Clinician_Lead
+      level: LeadKey
+  - unique_name: fact_lead_Dataset_LeadKey_Clinician_Lead
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - LeadKey
+    to:
+      dimension: Clinician_Lead
+      level: LeadKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AssignmentPlace
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AssignmentPlacedDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AssignmentPrese
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AssignmentPresentedDate
+    role_play: AssignmentPresented {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AssignmentSubmi
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AssignmentSubmittedDate
+    role_play: AssignmentSubmitted {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_source_submission_attribution_Dataset_LeadLastSeenDat
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - LeadLastSeenDate
+    role_play: LeadLastSeen {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_Draft_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - Draft
+    role_play: Draft {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_Interviewed_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - Interviewed
+    role_play: Interviewed {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_Dataset_Offered_Calendar
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - Offered
+    role_play: Offered {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_TimelineStartDate_
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - TimelineStartDate
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_AssignmentKey_Assi
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - AssignmentKey
+    to:
+      dimension: Assignment
+      level: AssignmentKey
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_AccountKey_Account
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - AccountKey
+    to:
+      dimension: Account
+      level: AccountKey
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_AccountManagerKeyH
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - AccountManagerKeyHist
+    to:
+      dimension: Account_Manager
+      level: AccountManagerKeyHist
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_RecruiterKeyHist_R
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - RecruiterKeyHist
+    to:
+      dimension: Recruiter
+      level: RecruiterKeyHist
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_BusChannelKey_Busi
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - BusChannelKey
+    to:
+      dimension: Business_Channel
+      level: BusChannelKey
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_ClinicianKey_Clini
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - ClinicianKey
+    to:
+      dimension: Clinician
+      level: ClinicianKey
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_FirmKey_DHC_Firm
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - FirmKey
+    to:
+      dimension: DHC_Firm
+      level: FirmKey
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_UnitKey_Unit
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - UnitKey
+    to:
+      dimension: Unit
+      level: UnitKey
+  - unique_name: fact_assignment_extension_stage_flow_Dataset_JobKey_Job
+    from:
+      dataset: fact_assignment_extension_stage_flow_Dataset
+      join_columns:
+        - JobKey
+    to:
+      dimension: Job
+      level: JobKey
+  - unique_name: fact_activity_daily_summary_Dataset_RecruiterKey_Recruiter_Curr
+    from:
+      dataset: fact_activity_daily_summary_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_activity_Dataset_RecruiterKey_Recruiter_Current_Details
+    from:
+      dataset: fact_activity_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_assignment_booked_Dataset_RecruiterKey_Recruiter_Current_D
+    from:
+      dataset: fact_assignment_booked_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_assignment_day_Dataset_RecruiterKey_Recruiter_Current_Deta
+    from:
+      dataset: fact_assignment_day_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_assignment_project_Dataset_RecruiterKey_Recruiter_Current_
+    from:
+      dataset: fact_assignment_project_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_assignment_retention_Dataset_RecruiterKey_Recruiter_Curren
+    from:
+      dataset: fact_assignment_retention_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_assignment_stage_Dataset_RecruiterKey_Recruiter_Current_De
+    from:
+      dataset: fact_assignment_stage_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_assignment_Dataset_RecruiterKey_Recruiter_Current_Details
+    from:
+      dataset: fact_assignment_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_cancelled_entry_Dataset_RecruiterKey_Recruiter_Current_Det
+    from:
+      dataset: fact_cancelled_entry_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_lead_source_attribution_Dataset_RecruiterKey_Recruiter_Cur
+    from:
+      dataset: fact_lead_source_attribution_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_RecruiterKey_Re
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_lead_Dataset_RecruiterKey_FirstDeal_Recruiter_Current_Deta
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - RecruiterKey_FirstDeal
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_lead_Dataset_RecruiterKey_Recruiter_Current_Details
+    from:
+      dataset: fact_lead_Dataset
+      join_columns:
+        - RecruiterKey
+    role_play: RecruiterKey {0}
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_performance_evaluation_Dataset_RecruiterKey_Recruiter_Curr
+    from:
+      dataset: fact_performance_evaluation_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_position_Dataset_RecruiterKey_Recruiter_Current_Details
+    from:
+      dataset: fact_position_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_recruiter_clinician_interaction_Dataset_RecruiterKey_Recru
+    from:
+      dataset: fact_recruiter_clinician_interaction_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_time_entry_Dataset_RecruiterKey_Recruiter_Current_Details
+    from:
+      dataset: fact_time_entry_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_timesheet_Dataset_RecruiterKey_Recruiter_Current_Details
+    from:
+      dataset: fact_timesheet_Dataset
+      join_columns:
+        - RecruiterKey
+    to:
+      dimension: Recruiter_Current_Details
+      level: RecruiterKey
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AssignmentInter
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AssignmentInterviewedDate
+    role_play: AssignmentInterviewed {0}
+    to:
+      dimension: Calendar
+      level: Date_
+  - unique_name: fact_lead_source_submission_attribution_Dataset_AssignmentOffer
+    from:
+      dataset: fact_lead_source_submission_attribution_Dataset
+      join_columns:
+        - AssignmentOfferedDate
+    role_play: AssignmentOffered {0}
+    to:
+      dimension: Calendar
+      level: Date_

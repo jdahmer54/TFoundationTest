@@ -1,0 +1,13 @@
+unique_name: Stage_Count
+object_type: metric_calc
+label: Stage Count
+description: >-
+  The total number of assignments that entered the selected stage at a given
+  point in time. Stage is equivalent to Deal Status in Pulse. Examples of Stage
+  include Presented, Offered, Placed, etc.|Data for this metric is sourced from
+  Pulse.
+expression: >-
+  0 /* TODO[unsupported]: CALCULATE(COUNTROWS(fact_assignment_stage),
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE) */
+folder: Assignment
+format: '#,0'

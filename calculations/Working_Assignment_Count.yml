@@ -1,0 +1,13 @@
+unique_name: Working_Assignment_Count
+object_type: metric_calc
+label: Working Assignment Count
+description: >-
+  Metric is calculated by first looking at assignments that are currently in a
+  Deal Status of Placed, Placement Call Complete, Working Traveler, Completed
+  Assignment, or Terminated. Based on the start and end date of these
+  assignments, we can determine if the assignment was being worked during the
+  selected time period.|Data for this metric is sourced from Pulse.
+expression: >-
+  COUNTROWS(VALUES(fact_assignment_stage_AssignmentKey_1[fact_assignment_stage_AssignmentKey]))
+folder: Assignment
+format: '#,0'

@@ -1,0 +1,13 @@
+unique_name: Offer_to_Accepted_days
+object_type: metric_calc
+label: Offer to Accepted (days)
+description: >-
+  For all assignments with a Created On date in the given time period, this
+  metric calculates average number of days it took the assignment to move from
+  Deal Status of 'Offered' to 'CC Offer Accepted'.|Data for this metric is
+  sourced from Pulse.
+expression: >-
+  CALCULATE(AVERAGE([OfferedToAccepted_sum]) / 86400, Assignment[Cutover_Flag] =
+  FALSE, Assignment[Rollover_Flag] = FALSE)
+folder: Assignment\Activity Turnaround
+format: '#,0.0'

@@ -1,0 +1,6 @@
+unique_name: MSP_Placements_Placed
+object_type: metric_calc
+label: MSP Placements (Placed)
+expression: CALCULATE([Placements_Not_Cancelled], Account[MSP] = "Medical Solutions Plus")
+folder: Assignment\Internal Fill Rate
+format: '#,0'

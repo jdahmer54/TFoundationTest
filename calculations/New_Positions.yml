@@ -1,0 +1,12 @@
+unique_name: New_Positions
+object_type: metric_calc
+label: New Positions
+description: >-
+  Count of positions based on the position create date.|Data for this metric is
+  sourced from Pulse.
+expression: >-
+  0 /* TODO[unsupported]: CALCULATE(COUNTROWS(fact_position),
+  Position[Overall_Validity] = "Valid", Position_History[JobPositionStatus] =
+  "Active") */
+folder: Position
+format: '#,0'

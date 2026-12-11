@@ -1,0 +1,49 @@
+unique_name: Recruiter_Current_Details_Dataset
+object_type: dataset
+label: Recruiter Current Details
+columns:
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: RecruiterKey
+    data_type: long
+  - name: Recruiter ID
+    data_type: string
+  - name: Currently Active
+    data_type: string
+  - name: Current Recruiter Tenure Months
+    data_type: long
+  - name: FPA Tenure Bin
+    data_type: string
+  - name: Current Lead Assignment Area
+    data_type: string
+  - name: Current Division
+    data_type: string
+  - name: Current Manager
+    data_type: string
+  - name: Recruiter
+    data_type: string
+  - name: Recruiter Tenure Bin
+    data_type: string
+  - name: Recruiter Tenure Bin Order
+    data_type: long
+  - name: Current Site
+    data_type: string
+  - name: Current Team Name
+    data_type: string
+  - name: Current Team Owner
+    data_type: string
+  - name: Current Title
+    data_type: string
+  - name: Currently Performs Recruiting Role
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Recruiter Current Details

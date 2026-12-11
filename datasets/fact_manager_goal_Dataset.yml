@@ -1,0 +1,35 @@
+unique_name: fact_manager_goal_Dataset
+object_type: dataset
+label: fact_manager_goal
+columns:
+  - name: ManagerKey
+    data_type: long
+  - name: ManagerID
+    data_type: string
+  - name: ManagerName
+    data_type: string
+  - name: ClinicianFocus
+    data_type: string
+  - name: ClinicianSubset
+    data_type: string
+  - name: GoalMonth
+    data_type: string
+  - name: GoalYear
+    data_type: long
+  - name: FirstDayofMonth
+    data_type: datetime
+  - name: LastDayofMonth
+    data_type: datetime
+  - name: LoadDatetime
+    data_type: datetime
+  - name: UpdateDatetime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: GoalValue
+    data_type: decimal
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_manager_goal

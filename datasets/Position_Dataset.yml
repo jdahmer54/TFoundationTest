@@ -1,0 +1,45 @@
+unique_name: Position_Dataset
+object_type: dataset
+label: Position
+columns:
+  - name: JobPositionKey
+    data_type: long
+  - name: Job Position ID
+    data_type: string
+  - name: Days Since Created
+    data_type: long
+  - name: Fyre No Action Same Day Close Validity
+    data_type: string
+  - name: Is Job Position Filled
+    data_type: string
+  - name: Job Closed Position Opened Filled Validity
+    data_type: string
+  - name: Job Position Closed Date
+    data_type: datetime
+  - name: Job Position Created Date
+    data_type: datetime
+  - name: Job Position Filled Date
+    data_type: datetime
+  - name: Job Position Number
+    data_type: string
+  - name: Job Position Status
+    data_type: string
+  - name: Job Position Status Reason
+    data_type: string
+  - name: Job Private Validity
+    data_type: string
+  - name: Overall Validity
+    data_type: string
+  - name: Position Opened In Error Validity
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Position

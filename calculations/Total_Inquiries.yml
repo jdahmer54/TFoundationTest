@@ -1,0 +1,6 @@
+unique_name: Total_Inquiries
+object_type: metric_calc
+label: Total Inquiries
+expression: COUNTROWS(fact_lead)
+folder: Leads
+format: '#,0'

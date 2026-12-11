@@ -1,0 +1,10 @@
+unique_name: Job_to_First_Submit_days
+object_type: metric_calc
+label: Job to First Submit (days)
+description: >-
+  The duration between the date a position is created and the first date a
+  clinician is submitted, expressed in days, based on when the assignment moves
+  to Deal Status of 'Submitted'.|Data for this metric is sourced from Pulse.
+expression: AVERAGE([HoursToFirstDealSubmitted_sum]) / 24
+folder: Position
+format: '#,0.0'

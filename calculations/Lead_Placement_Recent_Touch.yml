@@ -1,0 +1,8 @@
+unique_name: Lead_Placement_Recent_Touch
+object_type: metric_calc
+label: Lead Placement Recent Touch
+expression: >-
+  COUNTROWS(FILTER(fact_lead_source_attribution,
+  fact_lead_source_attribution_LeadLastSeenDate[LeadLastSeenDate] <> BLANK()))
+folder: Leads
+format: '#,0'

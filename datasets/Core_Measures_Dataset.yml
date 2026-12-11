@@ -1,0 +1,12 @@
+unique_name: Core_Measures_Dataset
+object_type: dataset
+label: Core Measures
+columns:
+  - name: z
+    data_type: long
+    sql: '/* TODO: [Column] */'
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Core Measures

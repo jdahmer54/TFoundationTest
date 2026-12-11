@@ -1,0 +1,13 @@
+unique_name: Net_Placements
+object_type: metric_calc
+label: Net Placements
+description: >-
+  Total count of assignments that were in a Deal Status of 'Placed' (excluding
+  splits) in the selected time period minus the total count of assignments that
+  were in a Deal Status of  'Cancelled' or 'Back-Out' in the selected time
+  period.|Data for this metric is sourced from Pulse.
+expression: >-
+  CALCULATE(SUM([BookedMultiplier_sum]), Assignment[Split] <> "Split",
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE)
+folder: Assignment
+format: '#,0'

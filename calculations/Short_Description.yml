@@ -1,0 +1,6 @@
+unique_name: Short_Description
+object_type: metric_calc
+label: Short Description
+expression: >-
+  IF(DISTINCTCOUNT(Descriptions_Description[Description]) = 1,
+  PATHITEM(VALUES(Descriptions_Description[Description]), 1))

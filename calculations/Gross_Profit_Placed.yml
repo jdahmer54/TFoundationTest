@@ -1,0 +1,14 @@
+unique_name: Gross_Profit_Placed
+object_type: metric_calc
+label: Gross Profit (Placed)
+description: >-
+  Calculated as Revenue minus Expenses. Gross Profit (Placed) aggregates Revenue
+  and Expenses at time of Placement to calculate this metric. Assignments in
+  Deal Status of 'Cancelled' and 'Back-Out' are excluded.|Data for this metric
+  is sourced from Pulse.
+expression: >-
+  CALCULATE(SUM([GrossProfit_sum]), NOT (Assignment[Current_Assignment_Stage] IN
+  { "Cancelled", "Back-Out" }), Assignment[Cutover_Flag] = FALSE,
+  Assignment[Rollover_Flag] = FALSE)
+folder: Budget
+format: \$#,0;(\$#,0);\$#,0

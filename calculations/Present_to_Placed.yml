@@ -1,0 +1,35 @@
+unique_name: Present_to_Placed
+object_type: metric_calc
+label: Present to Placed
+expression: |-
+  0 /* TODO[unsupported]: 
+  VAR _pres = 
+      CALCULATE(
+          COUNTROWS(fact_assignment_stage),
+          'Assignment Stage'[Stage Name] = "Presented",
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()
+      )
+
+  VAR _placed = 
+      CALCULATETABLE(
+          DISTINCT(fact_assignment_stage[AssignmentKey]),
+          'Assignment Stage'[Stage Name] = "Placed",
+          REMOVEFILTERS('Calendar'),
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()        
+      )
+
+  VAR _presplaced = 
+      CALCULATE(
+          COUNTROWS(fact_assignment_stage),
+          'Assignment Stage'[Stage Name] = "Presented",
+          _placed,
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()        
+      )
+
+  RETURN
+  DIVIDE(_presplaced, _pres) */
+folder: Assignment\Conversion
+format: 0.0%;-0.0%;0.0%

@@ -1,0 +1,6 @@
+unique_name: Job_Impressions
+object_type: metric_calc
+label: Job Impressions
+expression: COUNTROWS(FILTER(fact_lead, fact_lead_JobKey_1[fact_lead_JobKey] <> 0))
+folder: Leads
+format: '#,0'

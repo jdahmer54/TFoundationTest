@@ -1,0 +1,199 @@
+unique_name: fact_assignment_Dataset
+object_type: dataset
+label: fact_assignment
+columns:
+  - name: AssignmentKey
+    data_type: long
+  - name: AssignmentID
+    data_type: string
+  - name: AccountKey
+    data_type: long
+  - name: AccountID
+    data_type: string
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: AccountManagerID
+    data_type: string
+  - name: AffiliateAccountKey
+    data_type: long
+  - name: AffiliateAccountID
+    data_type: string
+  - name: AssignmentStageKey
+    data_type: long
+  - name: BusChannelKey
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: JobID
+    data_type: string
+  - name: OwnerKey
+    data_type: long
+  - name: OwnerID
+    data_type: string
+  - name: PlacementSpecialistKey
+    data_type: long
+  - name: PlacementSpecialistID
+    data_type: string
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: RecruiterID
+    data_type: string
+  - name: UnitKey
+    data_type: long
+  - name: UnitID
+    data_type: string
+  - name: AssignmentCreateDate
+    data_type: datetime
+  - name: EndDate
+    data_type: datetime
+  - name: LastWorkedDate
+    data_type: datetime
+  - name: StartDate
+    data_type: datetime
+  - name: TerminatedDate
+    data_type: datetime
+  - name: LengthofAssignment
+    data_type: long
+  - name: BillRate
+    data_type: decimal
+  - name: BillRateCWO
+    data_type: decimal
+  - name: CallBackRateCWO
+    data_type: decimal
+  - name: CallRate
+    data_type: decimal
+  - name: CallRateCWO
+    data_type: decimal
+  - name: ChargeRate
+    data_type: decimal
+  - name: ChargeRateCWO
+    data_type: decimal
+  - name: DoubleTimeRateCWO
+    data_type: decimal
+  - name: HolidayRateCWO
+    data_type: decimal
+  - name: OvertimeRate
+    data_type: decimal
+  - name: OvertimeRateCWO
+    data_type: decimal
+  - name: HourlyWages
+    data_type: decimal
+  - name: GuaranteedHours
+    data_type: string
+  - name: OrientationHours
+    data_type: long
+  - name: OvertimeHours
+    data_type: decimal
+  - name: RegularHours
+    data_type: decimal
+  - name: GrossPayPerPaycheck
+    data_type: decimal
+  - name: GrossProfitMargin
+    data_type: double
+  - name: GrossProfitPerHour
+    data_type: decimal
+  - name: InterviewToPlaced
+    data_type: long
+  - name: SubmitToPresent
+    data_type: long
+  - name: SubmitToInterview
+    data_type: long
+  - name: InterviewToOffer
+    data_type: long
+  - name: OfferedToAccepted
+    data_type: long
+  - name: OfferedToPlaced
+    data_type: long
+  - name: SubmitToPlaced
+    data_type: long
+  - name: PresentToOffer
+    data_type: long
+  - name: PresentToPlaced
+    data_type: long
+  - name: PlacedToStart
+    data_type: long
+  - name: LoadDatetime
+    data_type: datetime
+  - name: UpdateDatetime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: HourlyPerDiem
+    data_type: decimal
+  - name: HourlyStipend
+    data_type: decimal
+  - name: FirmKey
+    data_type: long
+  - name: DaysReadyToStart
+    data_type: long
+  - name: QuickStartDays
+    data_type: long
+  - name: HospitalFileDueDate
+    data_type: datetime
+  - name: DaysPlacedtoFileDue
+    data_type: long
+  - name: OriginalStartDate
+    data_type: datetime
+  - name: PlacedStartDate
+    data_type: datetime
+  - name: Submitted
+    data_type: datetime
+  - name: Presented
+    data_type: datetime
+  - name: Placed
+    data_type: datetime
+  - name: PlacementCallCompleted
+    data_type: datetime
+  - name: PushBackDays_PlacedStartDate
+    data_type: long
+  - name: PushBackDays_OriginalStartDate
+    data_type: long
+  - name: BusinessDaysReadyToStart
+    data_type: long
+  - name: PushBackBusinessDays_PlacedStartDate
+    data_type: long
+  - name: PushBackBusinessDays_OriginalStartDate
+    data_type: long
+  - name: QuickStartBusinessDays
+    data_type: long
+  - name: BusinessDaysPlacedtoFileDue
+    data_type: long
+  - name: AtRiskSetDate
+    data_type: datetime
+  - name: AtRisk
+    data_type: string
+  - name: DaysAtRisk
+    data_type: long
+  - name: AtRiskCloseDate
+    data_type: datetime
+  - name: IsSubmittedWithinBusinessHours
+    data_type: string
+  - name: DrafttoSubmit
+    data_type: long
+  - name: PresenttoInterview
+    data_type: long
+  - name: Draft
+    data_type: datetime
+  - name: Interviewed
+    data_type: datetime
+  - name: Offered
+    data_type: datetime
+  - name: PlacedHospitalFileDueDate
+    data_type: datetime
+  - name: QuickStartFlag
+    data_type: string
+  - name: PlacedStartDatePushbackTiming
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_assignment

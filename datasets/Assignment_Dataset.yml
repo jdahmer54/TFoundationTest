@@ -1,0 +1,189 @@
+unique_name: Assignment_Dataset
+object_type: dataset
+label: Assignment
+columns:
+  - name: AssignmentKey
+    data_type: long
+  - name: Assignment ID
+    data_type: string
+  - name: Bill Rate
+    data_type: decimal
+  - name: Bill Rate CWO
+    data_type: decimal
+  - name: Call Back Rate CWO
+    data_type: decimal
+  - name: Call Rate
+    data_type: decimal
+  - name: Call Rate CWO
+    data_type: decimal
+  - name: Charge Rate
+    data_type: decimal
+  - name: Charge Rate CWO
+    data_type: decimal
+  - name: Double Time Rate CWO
+    data_type: decimal
+  - name: Gross Pay Per Paycheck
+    data_type: decimal
+  - name: Gross Profit Margin
+    data_type: double
+  - name: Gross Profit Per Hour
+    data_type: decimal
+  - name: Guaranteed Hours
+    data_type: string
+  - name: Holiday Rate CWO
+    data_type: decimal
+  - name: Hourly Wages
+    data_type: decimal
+  - name: Housing Payment Type
+    data_type: string
+  - name: Orientation Cost
+    data_type: decimal
+  - name: Orientation Hours
+    data_type: long
+  - name: Overtime Hours
+    data_type: decimal
+  - name: Overtime Rate
+    data_type: decimal
+  - name: Overtime Rate CWO
+    data_type: decimal
+  - name: Regular Hours
+    data_type: decimal
+  - name: Assignment Approved
+    data_type: datetime
+  - name: Client Manager Approved
+    data_type: datetime
+  - name: Clinician WO Completed
+    data_type: datetime
+  - name: End Date
+    data_type: datetime
+  - name: Last Worked Date
+    data_type: datetime
+  - name: Placement Specialist Assigned Date
+    data_type: datetime
+  - name: Ready To Start Completed Date
+    data_type: datetime
+  - name: Start Date
+    data_type: datetime
+  - name: Terminated Date
+    data_type: datetime
+  - name: Back Out
+    data_type: datetime
+  - name: Cancelled
+    data_type: datetime
+  - name: Completed Assignment
+    data_type: datetime
+  - name: Draft
+    data_type: datetime
+  - name: Interviewed
+    data_type: datetime
+  - name: Job Cycle Ended
+    data_type: datetime
+  - name: Offer Accepted
+    data_type: datetime
+  - name: Offered
+    data_type: datetime
+  - name: Offered Extension
+    data_type: datetime
+  - name: Placed
+    data_type: datetime
+  - name: Placement Call Completed
+    data_type: datetime
+  - name: Presented
+    data_type: datetime
+  - name: Submitted
+    data_type: datetime
+  - name: Terminated
+    data_type: datetime
+  - name: Working Clinician
+    data_type: datetime
+  - name: Assignment Breakdown
+    data_type: string
+  - name: Assignment Number
+    data_type: string
+  - name: Assignment Type
+    data_type: string
+  - name: City
+    data_type: string
+  - name: Current Assignment Stage
+    data_type: string
+  - name: End Reason Group
+    data_type: string
+  - name: End Reason Type
+    data_type: string
+  - name: Length Of Assignment
+    data_type: long
+  - name: Local
+    data_type: string
+  - name: Postal Code
+    data_type: string
+  - name: Rate Calc Version
+    data_type: long
+  - name: Retention Type
+    data_type: string
+  - name: Shift Type
+    data_type: string
+  - name: Split
+    data_type: string
+  - name: State
+    data_type: string
+  - name: Vendor Type
+    data_type: string
+  - name: VMS
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Rollover Flag
+    data_type: boolean
+  - name: Cutover Flag
+    data_type: boolean
+  - name: Split Progenitor Assignment ID
+    data_type: string
+  - name: Has Split
+    data_type: string
+  - name: Onboarding System
+    data_type: string
+  - name: Commission Status
+    data_type: string
+  - name: Deal Source
+    data_type: string
+  - name: Decline Draft Deal
+    data_type: string
+  - name: Candidate Declination
+    data_type: string
+  - name: Candidate Not Meet Job Requirement Reason
+    data_type: string
+  - name: Recruiter Declination
+    data_type: string
+  - name: At Risk Close Date
+    data_type: datetime
+  - name: At Risk Set Date
+    data_type: datetime
+  - name: At Risk
+    data_type: string
+  - name: Clinician Extension Preference
+    data_type: string
+  - name: Clinician Extension Preference ModifiedOn
+    data_type: datetime
+  - name: Clinician Extension Start Date
+    data_type: datetime
+  - name: Clinician Extension Assignment Length
+    data_type: long
+  - name: Account Extension Preference
+    data_type: string
+  - name: Account Extension Preference ModifiedOn
+    data_type: datetime
+  - name: Account Extension Start Date
+    data_type: datetime
+  - name: Account Extension Assignment Length
+    data_type: long
+  - name: IsInternational
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Assignment

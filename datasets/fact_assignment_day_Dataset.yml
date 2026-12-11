@@ -1,0 +1,81 @@
+unique_name: fact_assignment_day_Dataset
+object_type: dataset
+label: fact_assignment_day
+columns:
+  - name: AssignmentKey
+    data_type: long
+  - name: AssignmentID
+    data_type: string
+  - name: AssignmentDate
+    data_type: datetime
+  - name: AssignmentStageKey
+    data_type: long
+  - name: AssignmentNumber
+    data_type: string
+  - name: BusChannelKey
+    data_type: long
+  - name: AccountKey
+    data_type: long
+  - name: AccountID
+    data_type: string
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: AccountManagerID
+    data_type: string
+  - name: AffiliateAccountKey
+    data_type: long
+  - name: AffiliateAccountID
+    data_type: string
+  - name: AffiliateClinicianKey
+    data_type: long
+  - name: AffiliateClinicianID
+    data_type: string
+  - name: ClinicianKey
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: JobID
+    data_type: string
+  - name: OwnerKey
+    data_type: long
+  - name: OwnerID
+    data_type: string
+  - name: PlacementSpecialistKey
+    data_type: long
+  - name: PlacementSpecialistID
+    data_type: string
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: RecruiterID
+    data_type: string
+  - name: UnitKey
+    data_type: long
+  - name: UnitID
+    data_type: string
+  - name: GrossProfitPerDay
+    data_type: double
+  - name: RevenuePerDay
+    data_type: double
+  - name: LoadDatetime
+    data_type: datetime
+  - name: UpdateDatetime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: FirmKey
+    data_type: long
+  - name: ManagerKey
+    data_type: long
+  - name: ManagerID
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_assignment_day

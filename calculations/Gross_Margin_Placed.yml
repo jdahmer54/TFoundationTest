@@ -1,0 +1,13 @@
+unique_name: Gross_Margin_Placed
+object_type: metric_calc
+label: Gross Margin (Placed)
+description: >-
+  Calculated by dividing Gross Profit (Placed) by Revenue (Placed). Gross Margin
+  (Placed) is based on the date the assignment moved to a Deal Status of
+  'Placed'. Gross Margin is shown as a percentage and measures how efficiently
+  the organization is managing cost relative to revenue. Assignments in Deal
+  Status of 'Cancelled' and 'Back-Out' are excluded.|Data for this metric is
+  sourced from Pulse.
+expression: DIVIDE([Gross_Profit_Placed], [Revenue_Placed])
+folder: Budget
+format: 0.00%;-0.00%;0.00%

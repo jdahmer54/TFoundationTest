@@ -1,0 +1,29 @@
+unique_name: Project_Category_Dataset
+object_type: dataset
+label: Project Category
+columns:
+  - name: CategoryKey
+    data_type: long
+  - name: Display Category Name
+    data_type: string
+  - name: Display Category Group
+    data_type: string
+  - name: Display Source Group
+    data_type: string
+  - name: Acute Cost Category
+    data_type: string
+  - name: Post Acute Category
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Client Reporting Group
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Project Category

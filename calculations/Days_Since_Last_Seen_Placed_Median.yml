@@ -1,0 +1,8 @@
+unique_name: Days_Since_Last_Seen_Placed_Median
+object_type: metric_calc
+label: Days Since Last Seen Placed (Median)
+expression: >-
+  CALCULATE(MEDIAN([MinutesLastSeenToPlacedAssignment_sum]) / 60 / 24,
+  USERELATIONSHIP("fact_lead_source_attribution_Dataset_AssignmentPlacedDate_Calen"))
+folder: Leads
+format: '0.0'

@@ -1,0 +1,10 @@
+unique_name: Actual_Clinician_on_Assignment
+object_type: metric_calc
+label: Actual Clinician on Assignment
+description: >-
+  This metric captures all clinicians that have entered a time greater than zero
+  hours on their timecard.|Data for this metric is sourced from BOPiT Time
+  Entry.
+expression: SUMX(VALUES(fact_time_entry_ClinicianID[ClinicianID]), 1)
+folder: Clinician
+format: '#,0'

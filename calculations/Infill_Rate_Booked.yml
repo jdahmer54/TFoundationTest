@@ -1,0 +1,20 @@
+unique_name: Infill_Rate_Booked
+object_type: metric_calc
+label: Infill Rate (Booked)
+expression: >-
+  VAR _Int = CALCULATE([Booked_Clinician_on_Assignment],
+  Assignment[Assignment_Type] = "MSPlus Internal Deal", Account[MSP] = "Medical
+  Solutions Plus")
+
+  VAR _Int2 = CALCULATE([Booked_Clinician_on_Assignment],
+  Affiliate[Affiliate_Name] IN { "Aureus Medical", "Host Healthcare" },
+  Account[MSP] = "Medical Solutions Plus")
+
+  VAR _Total = CALCULATE([Booked_Clinician_on_Assignment], Account[MSP] =
+  "Medical Solutions Plus")
+
+  VAR _InternalDeals = _Int + _Int2
+
+  RETURN DIVIDE(COALESCE(_InternalDeals, 0), _Total)
+folder: Assignment\Internal Fill Rate
+format: 0.0%;-0.0%;0.0%

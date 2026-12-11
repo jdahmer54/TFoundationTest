@@ -1,0 +1,12 @@
+unique_name: Time_to_Fill_days
+object_type: metric_calc
+label: Time to Fill (days)
+description: >-
+  The duration between the date a position is created and the date it is placed,
+  expressed in days, based on when the assignment moves to Deal Status of
+  'Placed'.|Data for this metric is sourced from Pulse.
+expression: >-
+  CALCULATE(DIVIDE(AVERAGE([HoursToFilled_sum]), 24),
+  USERELATIONSHIP("fact_position_Dataset_FilledDate_Calendar"))
+folder: Position
+format: '#,0.0'

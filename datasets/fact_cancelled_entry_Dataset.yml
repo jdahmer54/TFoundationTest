@@ -1,0 +1,51 @@
+unique_name: fact_cancelled_entry_Dataset
+object_type: dataset
+label: fact_cancelled_entry
+columns:
+  - name: CancellationEntryID
+    data_type: string
+  - name: CancellationPolicyID
+    data_type: string
+  - name: AccountID
+    data_type: string
+  - name: AccountKey
+    data_type: long
+  - name: AssignmentID
+    data_type: string
+  - name: AssignmentKey
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: ClinicianKey
+    data_type: long
+  - name: JobID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: RecruiterID
+    data_type: string
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: UnitID
+    data_type: string
+  - name: UnitKey
+    data_type: long
+  - name: EntryDate
+    data_type: datetime
+  - name: Hours
+    data_type: double
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: CRCValue
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_cancelled_entry

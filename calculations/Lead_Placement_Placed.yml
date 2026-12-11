@@ -1,0 +1,9 @@
+unique_name: Lead_Placement_Placed
+object_type: metric_calc
+label: Lead Placement Placed
+expression: >-
+  CALCULATE(COUNTROWS(FILTER(fact_lead_source_attribution,
+  fact_lead_source_attribution_LeadLastSeenDate[LeadLastSeenDate] <> BLANK())),
+  USERELATIONSHIP("fact_lead_source_attribution_Dataset_AssignmentPlacedDate_Calen"))
+folder: Leads
+format: '#,0'

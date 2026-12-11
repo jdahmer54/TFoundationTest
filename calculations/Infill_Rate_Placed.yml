@@ -1,0 +1,12 @@
+unique_name: Infill_Rate_Placed
+object_type: metric_calc
+label: Infill Rate (Placed)
+description: >-
+  Aggregates 'Actual Clinician on Assignment' for MSP assignments where the
+  assignment is filled by Medical Solutions, Aureus Medical, or Host Healthcare,
+  and divides it by the total number of 'Actual Clinician on Assignment' for MSP
+  assignments. This metric is shown as a percentage.|Data for this metric is
+  sourced from Pulse.
+expression: DIVIDE(COALESCE([MSP_Placements_Internal_Placed], 0), [MSP_Placements_Placed])
+folder: Assignment\Internal Fill Rate
+format: 0.0%;-0.0%;0.0%

@@ -1,0 +1,14 @@
+unique_name: Business_Days_Start_Pushed_Placed
+object_type: metric_calc
+label: Business Days Start Pushed (Placed)
+description: >-
+  Average number of business days from the start date as of the placement of the
+  assignment to the actual start date. Based on assignment created date,
+  excluding extensions and split assignments.
+expression: >-
+  CALCULATE(AVERAGE([PushBackBusinessDays_PlacedStartDate_sum]),
+  Assignment[Retention_Type] <> "Extension", Assignment[Split] <> "Split",
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE,
+  [PushBackBusinessDays_PlacedStartDate_sum] > 0)
+folder: Assignment\Onboarding\Business Days
+format: '#,0.0'

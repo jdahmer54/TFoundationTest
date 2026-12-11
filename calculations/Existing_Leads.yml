@@ -1,0 +1,15 @@
+unique_name: Existing_Leads
+object_type: metric_calc
+label: Existing Leads
+expression: >-
+  0 /* TODO[unsupported]: VAR ExistingClinicians =
+  CALCULATETABLE(VALUES(fact_assignment_stage_ClinicianKey_1[fact_assignment_stage_ClinicianKey]),
+  KEEPFILTERS(Clinician_Lead[Lead_Status] <> "New Contact"))
+
+  VAR NewClinicians =
+  CALCULATETABLE(VALUES(fact_assignment_stage_ClinicianKey_1[fact_assignment_stage_ClinicianKey]),
+  Clinician_Lead[Lead_Status] = "New Contact")
+
+  RETURN COUNTROWS(EXCEPT(ExistingClinicians, NewClinicians)) */
+folder: Leads
+format: '#,0'

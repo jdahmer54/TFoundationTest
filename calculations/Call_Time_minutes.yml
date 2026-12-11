@@ -1,0 +1,10 @@
+unique_name: Call_Time_minutes
+object_type: metric_calc
+label: Call Time (minutes)
+description: >-
+  Total number of minutes a recruiter spent on incoming and outgoing phone calls
+  during a specified time period.|Data for this metric is sourced from Ring
+  Central.
+expression: DIVIDE(SUM([ActivityDuration_sum]), 60)
+folder: Activities
+format: '#,0.0'

@@ -1,0 +1,21 @@
+unique_name: Retention_pct
+object_type: metric_calc
+label: Retention %
+description: >-
+  Measures the proportion of clinicians who successfully completed their
+  assignment by the designated End Date and worked a subsequent assignment. This
+  metric is calculated by taking the 'total number of clinicians that worked a
+  subsequent assignment after their original assignment End Date' divided by
+  'all clinicians that worked an assignment'. Assignments in Deal Status of
+  'Cancelled' and 'Back-Out' are excluded.|Data for this metric is sourced from
+  Pulse.
+expression: >-
+  VAR _allassignments = CALCULATE(COUNTROWS(fact_assignment_retention),
+  REMOVEFILTERS([DaysToRetained_sum]))
+
+  VAR _retained = COUNTROWS(FILTER(fact_assignment_retention, NOT
+  ISBLANK([DaysToRetained_sum])))
+
+  RETURN DIVIDE(COALESCE(_retained, 0), _allassignments)
+folder: Clinician
+format: 0.0%;-0.0%;0.0%

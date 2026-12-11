@@ -1,0 +1,11 @@
+unique_name: Submit_to_Present_hours
+object_type: metric_calc
+label: Submit to Present (hours)
+description: >-
+  Average number of hours it took an assignment to move from Deal Status of
+  'Submitted' to 'Presented'.|Data for this metric is sourced from Pulse.
+expression: >-
+  CALCULATE(AVERAGE([SubmitToPresent_sum]) / 3600, Assignment[Cutover_Flag] =
+  FALSE, Assignment[Rollover_Flag] = FALSE)
+folder: Assignment\Activity Turnaround
+format: '#,0.0'

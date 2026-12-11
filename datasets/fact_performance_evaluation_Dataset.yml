@@ -1,0 +1,131 @@
+unique_name: fact_performance_evaluation_Dataset
+object_type: dataset
+label: fact_performance_evaluation
+columns:
+  - name: PerformanceEvaluationID
+    data_type: string
+  - name: EvaluationName
+    data_type: string
+  - name: CreatedOn
+    data_type: datetime
+  - name: AccountKey
+    data_type: long
+  - name: AccountID
+    data_type: string
+  - name: AssignmentKey
+    data_type: long
+  - name: TimeManagementRatingValue
+    data_type: long
+  - name: SourceSystemCode
+    data_type: long
+  - name: LoadDatetime
+    data_type: datetime
+  - name: UpdateDatetime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: PlanOfCareRatingValue
+    data_type: long
+  - name: ProblemSolvingRatingName
+    data_type: string
+  - name: ProblemSolvingRatingValue
+    data_type: long
+  - name: ReliabilityRatingName
+    data_type: string
+  - name: ReliabilityRatingValue
+    data_type: long
+  - name: TimeManagementRatingName
+    data_type: string
+  - name: MedicationRatingValue
+    data_type: long
+  - name: NursingDiagnoseRatingName
+    data_type: string
+  - name: NursingDiagnoseRatingValue
+    data_type: long
+  - name: OverallQualityRatingName
+    data_type: string
+  - name: OverallQualityRatingValue
+    data_type: long
+  - name: PlanOfCareRatingName
+    data_type: string
+  - name: CommunicationSkillRatingValue
+    data_type: long
+  - name: DocumentationRatingName
+    data_type: string
+  - name: DocumentationRatingValue
+    data_type: long
+  - name: HygieneRatingName
+    data_type: string
+  - name: HygieneRatingValue
+    data_type: long
+  - name: MedicationRatingName
+    data_type: string
+  - name: BehaviorRatingValue
+    data_type: long
+  - name: ClinicianSkillRatingName
+    data_type: string
+  - name: ClinicianSkillRatingValue
+    data_type: long
+  - name: ComplianceRatingName
+    data_type: string
+  - name: ComplianceRatingValue
+    data_type: long
+  - name: CommunicationSkillRatingName
+    data_type: string
+  - name: EvaluationSent
+    data_type: datetime
+  - name: EvaluationCompleted
+    data_type: datetime
+  - name: ModifiedOn
+    data_type: datetime
+  - name: EvaluationStatus
+    data_type: string
+  - name: BehaviorRatingName
+    data_type: string
+  - name: AccountManagerKeyHist_Event
+    data_type: long
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterID
+    data_type: string
+  - name: RecruiterKeyHist_Current
+    data_type: long
+  - name: RecruiterKeyHist_Event
+    data_type: long
+  - name: EvaluatorID
+    data_type: string
+  - name: JobID
+    data_type: string
+  - name: UnitKey
+    data_type: long
+  - name: UnitId
+    data_type: string
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerID
+    data_type: string
+  - name: AccountManagerKeyHist_Current
+    data_type: long
+  - name: AssignmentID
+    data_type: string
+  - name: AssignmentStageKey
+    data_type: long
+  - name: BusChannelKey
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: EligibleForReHire
+    data_type: string
+  - name: AssignmentNumber
+    data_type: string
+  - name: DataSource
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_performance_evaluation

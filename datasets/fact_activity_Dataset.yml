@@ -1,0 +1,35 @@
+unique_name: fact_activity_Dataset
+object_type: dataset
+label: fact_activity
+columns:
+  - name: ActivityId
+    data_type: string
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: AccountKey
+    data_type: long
+  - name: ActivityDate
+    data_type: datetime
+  - name: ActivityDatetime
+    data_type: datetime
+  - name: ActivityDirection
+    data_type: string
+  - name: ActivityType
+    data_type: string
+  - name: LoadDatetime
+    data_type: datetime
+  - name: UpdateDatetime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: FirmKey
+    data_type: long
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_activity

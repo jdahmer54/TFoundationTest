@@ -1,0 +1,37 @@
+unique_name: Account_Manager_Dataset
+object_type: dataset
+label: Account Manager
+columns:
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: Account Manager ID
+    data_type: string
+  - name: Active
+    data_type: string
+  - name: Name
+    data_type: string
+  - name: Manager
+    data_type: string
+  - name: Site
+    data_type: string
+  - name: Title
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Role Assignment Area
+    data_type: string
+  - name: Director
+    data_type: string
+  - name: Vice President
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Account Manager

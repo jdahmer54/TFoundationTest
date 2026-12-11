@@ -1,0 +1,10 @@
+unique_name: Business_Days_to_File_Due
+object_type: metric_calc
+label: Business Days to File Due
+expression: >-
+  CALCULATE(AVERAGE([BusinessDaysPlacedtoFileDue_sum]),
+  Assignment[Retention_Type] <> "Extension", Assignment[Split] <> "Split",
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE,
+  [BusinessDaysPlacedtoFileDue_sum] > 0)
+folder: Assignment\Onboarding\Business Days
+format: '#,0.0'

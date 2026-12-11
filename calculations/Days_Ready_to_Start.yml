@@ -1,0 +1,9 @@
+unique_name: Days_Ready_to_Start
+object_type: metric_calc
+label: Days Ready to Start
+expression: >-
+  CALCULATE(AVERAGE([DaysReadyToStart_sum]), Assignment[Retention_Type] <>
+  "Extension", Assignment[Split] <> "Split", Assignment[Cutover_Flag] = FALSE,
+  Assignment[Rollover_Flag] = FALSE, [DaysReadyToStart_sum] > 0)
+folder: Assignment\Onboarding
+format: '#,0.0'

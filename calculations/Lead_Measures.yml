@@ -1,0 +1,21 @@
+unique_name: Lead_Measures
+object_type: metric_calc
+label: Lead Measures
+expression: >-
+  0 /* TODO[unsupported]: 
+
+  IF(VALUES('static_traveling_measuregroups'[Measure Group])="Marketing Leads"
+  && 
+      HASONEFILTER('static_traveling_measuregroups'[Measure Name]),
+      SWITCH(VALUES('static_traveling_measuregroups'[Measure Name]),
+          "All Leads", [All Leads],
+          "New Leads", [New Leads],
+          "Existing Leads",[Existing Leads],
+          "Total Inquiries", [Total Inquiries],
+          "Placed Recent Touch", [Lead Placement Recent Touch],
+          "Revenue Recent Touch", FORMAT([Lead Revenue Recent Touch],"$0,#"),
+          "Placed Placement Date", [Lead Placement Placed],
+          "Revenue Placement Date", FORMAT([Lead Revenue Placed],"$0,#")
+      )
+  ) */
+folder: Leads

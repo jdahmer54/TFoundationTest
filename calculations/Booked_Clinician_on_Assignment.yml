@@ -1,0 +1,15 @@
+unique_name: Booked_Clinician_on_Assignment
+object_type: metric_calc
+label: Booked Clinician on Assignment
+description: >-
+  This metric captures all clinicians that have formally committed to an
+  assignment to include clinicians that have and have not reported time. It is
+  calculated by taking a distinct count of clinicians with an assignment with
+  Deal Status of: Placed, Placement Call Completed, Working Traveler,
+  Terminated, or Completed Assignment where the assignment start and end dates
+  overlap with the selected period.|Data for this metric is sourced from Pulse.
+expression: >-
+  SUMX(VALUES(fact_assignment_stage_ClinicianKey_1[fact_assignment_stage_ClinicianKey]),
+  1)
+folder: Clinician
+format: '#,0'

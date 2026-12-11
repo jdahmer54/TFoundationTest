@@ -1,0 +1,29 @@
+unique_name: Affiliate_Dataset
+object_type: dataset
+label: Affiliate
+columns:
+  - name: AffiliateAccountKey
+    data_type: long
+  - name: Affiliate Account ID
+    data_type: string
+  - name: Affiliate Name
+    data_type: string
+  - name: Affiliate Name Level 1
+    data_type: string
+  - name: Affiliate Name Level 2
+    data_type: string
+  - name: MSP Coordinator
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Clinician Vendor
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Affiliate

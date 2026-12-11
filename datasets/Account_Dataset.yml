@@ -1,0 +1,81 @@
+unique_name: Account_Dataset
+object_type: dataset
+label: Account
+columns:
+  - name: AccountKey
+    data_type: long
+  - name: Account ID
+    data_type: string
+  - name: Account Manager
+    data_type: string
+  - name: Account Name
+    data_type: string
+  - name: Account Name Level 1 (Parent)
+    data_type: string
+  - name: Account Name Level 2
+    data_type: string
+  - name: Account Type
+    data_type: string
+  - name: City
+    data_type: string
+  - name: County
+    data_type: string
+  - name: Days Since Last Touch
+    data_type: long
+  - name: Definitive ID
+    data_type: string
+  - name: Facility Type
+    data_type: string
+  - name: Last Touch Date
+    data_type: datetime
+  - name: MSP
+    data_type: string
+  - name: Postal Code
+    data_type: string
+  - name: Rebate Percentage
+    data_type: decimal
+  - name: State
+    data_type: string
+  - name: VMS
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Market
+    data_type: string
+  - name: Market Name
+    data_type: string
+  - name: Account Region
+    data_type: string
+  - name: Implementation Date
+    data_type: datetime
+  - name: Sales Segmentation
+    data_type: string
+  - name: Duplicate Account
+    data_type: boolean
+  - name: Territory Manager
+    data_type: string
+  - name: Territory Name
+    data_type: string
+  - name: Territory Level 1 (Parent)
+    data_type: string
+  - name: Territory Level 2
+    data_type: string
+  - name: Territory Level 3
+    data_type: string
+  - name: Territory Level 4
+    data_type: string
+  - name: Territory Level 5
+    data_type: string
+  - name: Territory Level 6
+    data_type: string
+  - name: Account Status
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Account

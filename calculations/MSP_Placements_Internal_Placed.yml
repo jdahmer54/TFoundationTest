@@ -1,0 +1,14 @@
+unique_name: MSP_Placements_Internal_Placed
+object_type: metric_calc
+label: MSP Placements Internal (Placed)
+expression: >-
+  VAR _Int = CALCULATE([Placements_Not_Cancelled], Assignment[Assignment_Type] =
+  "MSPlus Internal Deal", Account[MSP] = "Medical Solutions Plus")
+
+  VAR _Int2 = CALCULATE([Placements_Not_Cancelled], Affiliate[Affiliate_Name] IN
+  { "Aureus Medical", "Host Healthcare" }, Account[MSP] = "Medical Solutions
+  Plus")
+
+  RETURN _Int + _Int2
+folder: Assignment\Internal Fill Rate
+format: '#,0'

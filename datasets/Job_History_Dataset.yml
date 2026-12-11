@@ -1,0 +1,31 @@
+unique_name: Job_History_Dataset
+object_type: dataset
+label: Job History
+columns:
+  - name: JobKeyHist
+    data_type: long
+  - name: JobStatus
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: HotJob
+    data_type: boolean
+  - name: VMSSpecialJob
+    data_type: boolean
+  - name: Growth
+    data_type: boolean
+  - name: WinterNeeds
+    data_type: boolean
+  - name: TheGreatEight
+    data_type: boolean
+  - name: ExcludeCommission
+    data_type: boolean
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Job History

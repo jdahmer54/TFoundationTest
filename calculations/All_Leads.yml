@@ -1,0 +1,11 @@
+unique_name: All_Leads
+object_type: metric_calc
+label: All Leads
+description: >-
+  The total count of clinicians that were processed by LeadsProcessor in the
+  selected time period.
+expression: >-
+  SUMX(VALUES(fact_assignment_stage_ClinicianKey_1[fact_assignment_stage_ClinicianKey]),
+  IF([New_Leads] > 0 || [Existing_Leads] > 0, 1, 0))
+folder: Leads
+format: '#,0'

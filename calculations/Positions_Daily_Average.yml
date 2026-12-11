@@ -1,0 +1,10 @@
+unique_name: Positions_Daily_Average
+object_type: metric_calc
+label: Positions Daily Average
+description: >-
+  Takes the total count of valid, unique open positions for each day in the
+  selected time period divided by the total number of days in the selected time
+  period. Data for this metric is sourced from Pulse.
+expression: AVERAGEX(VALUES(Calendar[Date_]), [Unique_Positions])
+folder: Position
+format: '#,0'

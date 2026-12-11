@@ -1,0 +1,6 @@
+unique_name: Offered_Extension_to_Placed
+object_type: metric_calc
+label: Offered Extension to Placed
+expression: "0 /* TODO[unsupported]: \n\tVAR vOfferedExtensions = \n\t\tCALCULATE(\n\t\t\tCOUNTROWS(fact_assignment_stage)\n\t\t\t,'Assignment Stage'[Stage Name] = \"Offered Extension\"\n\t\t\t,Assignment[Cutover Flag] = FALSE()\n\t\t\t,Assignment[Rollover Flag] = FALSE()\n\t\t)\n\n\tVAR vPlaced = \n\t\tCALCULATETABLE(\n\t\t\tDISTINCT(fact_assignment_stage[AssignmentKey])\n\t\t\t,'Assignment Stage'[Stage Name] = \"Placed\"\n\t\t\t,REMOVEFILTERS('Calendar')\n\t\t\t,Assignment[Cutover Flag] = FALSE()\n\t\t\t,Assignment[Rollover Flag] = FALSE()\n\t\t)\n\n\tVAR vPlacedOfferedExtensions = \n\t\tCALCULATE(\n\t\t\tCOUNTROWS(fact_assignment_stage)\n\t\t\t,'Assignment Stage'[Stage Name] = \"Offered Extension\"\n\t\t\t,vPlaced\n\t\t\t,Assignment[Cutover Flag] = FALSE()\n\t\t\t,Assignment[Rollover Flag] = FALSE()\n\t\t)\n\n\tRETURN\n\t\tDIVIDE(vPlacedOfferedExtensions, vOfferedExtensions) */"
+folder: Assignment\Conversion
+format: 0.00%;-0.00%;0.00%

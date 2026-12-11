@@ -1,0 +1,61 @@
+unique_name: fact_lead_source_attribution_Dataset
+object_type: dataset
+label: fact_lead_source_attribution
+columns:
+  - name: AssignmentKey
+    data_type: long
+  - name: AssignmentId
+    data_type: string
+  - name: AccountKey
+    data_type: long
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: BusChannelKey
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: JobKey
+    data_type: long
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: UnitKey
+    data_type: long
+  - name: AssignmentCreateDate
+    data_type: datetime
+  - name: AssignmentPlacedDate
+    data_type: datetime
+  - name: LeadLastSeenDate
+    data_type: datetime
+  - name: LeadSourceId
+    data_type: string
+  - name: LeadSourceName
+    data_type: string
+  - name: GrossProfit
+    data_type: double
+  - name: TotalRevenue
+    data_type: double
+  - name: TotalCost
+    data_type: double
+  - name: MinutesLastSeentoCreateAssignment
+    data_type: double
+  - name: MinutesLastSeenToPlacedAssignment
+    data_type: double
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: LeadKey
+    data_type: long
+  - name: ClinicianUnifiedLeadKey
+    data_type: long
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_lead_source_attribution

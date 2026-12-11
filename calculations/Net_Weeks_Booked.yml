@@ -1,0 +1,23 @@
+unique_name: Net_Weeks_Booked
+object_type: metric_calc
+label: Net Weeks Booked
+description: >-
+  Total count of assignments that were in a Deal Status of 'Placed' (excluding
+  splits) in the selected time period multiplied by the length of the assignment
+  (in weeks) minus the total count of assignments that were in a Deal Status of 
+  'Cancelled' or 'Back-Out' in the selected time period multiplied by the length
+  of the assignment (in weeks).|Data for this metric is sourced from Pulse.
+expression: >-
+  0 /* TODO[unsupported]: VAR _terminated =
+  CALCULATE(SUM([AdjustedLengthofAssignment_sum]),
+  fact_assignment_booked_BookedType[BookedType] IN { "Terminated",
+  "SplitTerminated" }, Assignment[Cutover_Flag] = FALSE,
+  Assignment[Rollover_Flag] = FALSE)
+
+  VAR _NWB = CALCULATE(SUMX(fact_assignment_booked, [BookedMultiplier_sum] *
+  [AdjustedLengthofAssignment_sum]), Assignment[Split] <> "Split",
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE)
+
+  RETURN _NWB + _terminated */
+folder: Assignment
+format: '#,0'

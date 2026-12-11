@@ -1,0 +1,14 @@
+unique_name: Days_Start_Pushed_Placed
+object_type: metric_calc
+label: Days Start Pushed (Placed)
+description: >-
+  Average number of days from the start date as of the placement of the
+  assignment to the actual start date. Based on assignment created date,
+  excluding extensions and split assignments.
+expression: >-
+  CALCULATE(AVERAGE([PushBackDays_PlacedStartDate_sum]),
+  Assignment[Retention_Type] <> "Extension", Assignment[Split] <> "Split",
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE,
+  [PushBackDays_PlacedStartDate_sum] > 0)
+folder: Assignment\Onboarding
+format: '#,0.0'

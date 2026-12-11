@@ -1,0 +1,13 @@
+unique_name: Clinicians_by_Stage
+object_type: metric_calc
+label: Clinicians by Stage
+description: >-
+  Count of clinicians in a specific Deal Status (Stage) based on the date the
+  clinician entered the selected stage.|Data for this metric is sourced from
+  Pulse.
+expression: >-
+  0 /* TODO[unsupported]:
+  CALCULATE(COUNTROWS(VALUES(fact_assignment_stage_ClinicianKey_1[fact_assignment_stage_ClinicianKey])),
+  Assignment[Cutover_Flag] = FALSE, Assignment[Rollover_Flag] = FALSE) */
+folder: Clinician
+format: '#,0'

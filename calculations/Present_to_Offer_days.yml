@@ -1,0 +1,11 @@
+unique_name: Present_to_Offer_days
+object_type: metric_calc
+label: Present to Offer (days)
+description: >-
+  Average number of days it took an assignment to move from Deal Status of
+  'Presented' to 'Offered'.|Data for this metric is sourced from Pulse. 
+expression: >-
+  CALCULATE(AVERAGE([PresentToOffer_sum]) / 86400, Assignment[Cutover_Flag] =
+  FALSE, Assignment[Rollover_Flag] = FALSE)
+folder: Assignment\Activity Turnaround
+format: '#,0.0'

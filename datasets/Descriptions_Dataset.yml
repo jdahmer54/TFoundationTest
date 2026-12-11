@@ -1,0 +1,15 @@
+unique_name: Descriptions_Dataset
+object_type: dataset
+label: Descriptions
+columns:
+  - name: Table
+    data_type: string
+  - name: Name
+    data_type: string
+  - name: Description
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Descriptions

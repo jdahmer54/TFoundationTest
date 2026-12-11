@@ -1,0 +1,95 @@
+unique_name: fact_lead_Dataset
+object_type: dataset
+label: fact_lead
+columns:
+  - name: AccountKey
+    data_type: long
+  - name: AssignmentKey
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: ClinicianKeyHist
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: LeadSourceKey
+    data_type: long
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: RecruiterKey_FirstDeal
+    data_type: long
+  - name: RecruiterKeyHist_FirstDeal
+    data_type: long
+  - name: UnitKey
+    data_type: long
+  - name: ActiveLicenses
+    data_type: string
+  - name: CallGuidelinesDate
+    data_type: datetime
+  - name: Certifications
+    data_type: string
+  - name: CreatedDate
+    data_type: datetime
+  - name: CreateDateTime
+    data_type: datetime
+  - name: DaysSinceLeadLastSeen
+    data_type: long
+  - name: DaysToPlaced
+    data_type: long
+  - name: DesiredLocations
+    data_type: string
+  - name: DoNotUse
+    data_type: boolean
+  - name: FirstPresentedDate
+    data_type: datetime
+  - name: FirstPlacedDate
+    data_type: datetime
+  - name: IsInCallGuidelines
+    data_type: boolean
+  - name: IsInvalidEmailPhone
+    data_type: boolean
+  - name: IsNewLead
+    data_type: string
+  - name: IsRejected
+    data_type: boolean
+  - name: LeadQueueType
+    data_type: string
+  - name: LeadQueueTypeID
+    data_type: string
+  - name: LeadSequenceNumber
+    data_type: long
+  - name: ModifiedDateTime
+    data_type: datetime
+  - name: JobCareType
+    data_type: string
+  - name: Specialty
+    data_type: string
+  - name: SpecialtyID
+    data_type: string
+  - name: Title
+    data_type: string
+  - name: TitleID
+    data_type: long
+  - name: TravelerStatus
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: FirmKey
+    data_type: long
+  - name: LeadKey
+    data_type: long
+  - name: ClinicianUnifiedLeadKey
+    data_type: long
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_lead

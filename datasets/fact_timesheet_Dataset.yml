@@ -1,0 +1,81 @@
+unique_name: fact_timesheet_Dataset
+object_type: dataset
+label: fact_timesheet
+columns:
+  - name: TimesheetKey
+    data_type: long
+  - name: TimesheetID
+    data_type: string
+  - name: AccountKey
+    data_type: long
+  - name: AccountID
+    data_type: string
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: AccountManagerID
+    data_type: string
+  - name: AffiliateAccountKey
+    data_type: long
+  - name: AffiliateAccountID
+    data_type: string
+  - name: AffiliateClinicianKey
+    data_type: long
+  - name: AffiliateClinicianID
+    data_type: string
+  - name: AssignmentKey
+    data_type: long
+  - name: AssignmentID
+    data_type: string
+  - name: AssignmentNumber
+    data_type: string
+  - name: AssignmentStageKey
+    data_type: long
+  - name: BusChannelKey
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: OwnerKey
+    data_type: long
+  - name: OwnerID
+    data_type: string
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: RecruiterID
+    data_type: string
+  - name: UnitKey
+    data_type: long
+  - name: UnitID
+    data_type: string
+  - name: PayCycleDate
+    data_type: datetime
+  - name: TerminatedDate
+    data_type: datetime
+  - name: TotalHours
+    data_type: double
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: CRCValue
+    data_type: string
+  - name: FirmKey
+    data_type: long
+  - name: ShiftCancellationCount
+    data_type: long
+  - name: ShiftCancellationHours
+    data_type: decimal
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_timesheet

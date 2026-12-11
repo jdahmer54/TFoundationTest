@@ -1,0 +1,38 @@
+unique_name: Present_to_Interview
+object_type: metric_calc
+label: Present to Interview
+description: >-
+  The percentage of assignments that moved from Deal Status of 'Presented' to
+  'Interviewed'.|Data for this metric is sourced from Pulse.
+expression: |-
+  0 /* TODO[unsupported]: 
+  VAR _subs = 
+      CALCULATE(
+          COUNTROWS(fact_assignment_stage),
+          'Assignment Stage'[Stage Name] = "Presented",
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()
+      )
+
+  VAR _present = 
+      CALCULATETABLE(
+          DISTINCT(fact_assignment_stage[AssignmentKey]),
+          'Assignment Stage'[Stage Name] = "Interviewed",
+          REMOVEFILTERS('Calendar'),
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()
+      )
+
+  VAR _subpres = 
+      CALCULATE(
+          COUNTROWS(fact_assignment_stage),
+          'Assignment Stage'[Stage Name] = "Presented",
+          _present,
+          Assignment[Cutover Flag] = FALSE(),
+          Assignment[Rollover Flag] = FALSE()
+      )
+
+  RETURN
+  DIVIDE(_subpres, _subs) */
+folder: Assignment\Conversion
+format: 0.0%;-0.0%;0.0%

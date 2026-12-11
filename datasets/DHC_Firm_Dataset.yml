@@ -1,0 +1,43 @@
+unique_name: DHC_Firm_Dataset
+object_type: dataset
+label: DHC Firm
+columns:
+  - name: FirmKey
+    data_type: long
+  - name: Definitive ID
+    data_type: long
+  - name: Medicare Contractor
+    data_type: string
+  - name: Geographic Classification
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Firm Type
+    data_type: string
+  - name: Firm SubType
+    data_type: string
+  - name: Firm Region
+    data_type: string
+  - name: Firm Geography
+    data_type: string
+  - name: Firm Ownership
+    data_type: string
+  - name: Firm Network Ownership
+    data_type: string
+  - name: Firm Compare Overall Rating
+    data_type: string
+  - name: Firm CBSA Index
+    data_type: string
+  - name: Firm Deactivation Indicator
+    data_type: string
+  - name: Firm Deactivation Date
+    data_type: datetime
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: DHC Firm

@@ -1,0 +1,109 @@
+unique_name: fact_assignment_booked_Dataset
+object_type: dataset
+label: fact_assignment_booked
+columns:
+  - name: AssignmentKey
+    data_type: long
+  - name: AssignmentID
+    data_type: string
+  - name: AssignmentNumber
+    data_type: string
+  - name: AccountKey
+    data_type: long
+  - name: AccountID
+    data_type: string
+  - name: AccountManagerKey
+    data_type: long
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: AccountManagerID
+    data_type: string
+  - name: AffiliateAccountKey
+    data_type: long
+  - name: AffiliateAccountID
+    data_type: string
+  - name: AffiliateClinicianKey
+    data_type: long
+  - name: AffiliateClinicianID
+    data_type: string
+  - name: BusChannelKey
+    data_type: long
+  - name: ClinicianKey
+    data_type: long
+  - name: ClinicianID
+    data_type: string
+  - name: JobKey
+    data_type: long
+  - name: JobID
+    data_type: string
+  - name: RecruiterKey
+    data_type: long
+  - name: RecruiterKeyHist
+    data_type: long
+  - name: RecruiterID
+    data_type: string
+  - name: UnitKey
+    data_type: long
+  - name: UnitID
+    data_type: string
+  - name: BookedMultiplier
+    data_type: long
+  - name: BookedType
+    data_type: string
+  - name: EventDate
+    data_type: datetime
+  - name: MonthEndDate
+    data_type: datetime
+  - name: BillRate
+    data_type: double
+  - name: CallRate
+    data_type: double
+  - name: ChargeRate
+    data_type: double
+  - name: GrossPayPerPaycheck
+    data_type: double
+  - name: GrossProfit
+    data_type: double
+  - name: GrossProfitMargin
+    data_type: double
+  - name: GrossProfitPerHour
+    data_type: double
+  - name: LengthofAssignment
+    data_type: long
+  - name: OrientationCost
+    data_type: double
+  - name: OrientationHours
+    data_type: long
+  - name: OvertimeCost
+    data_type: double
+  - name: OvertimeHours
+    data_type: double
+  - name: OvertimeRate
+    data_type: double
+  - name: RegularHours
+    data_type: double
+  - name: TakeHomePayPerPaycheck
+    data_type: double
+  - name: TotalCosts
+    data_type: double
+  - name: TotalHours
+    data_type: double
+  - name: TotalRevenue
+    data_type: double
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: BillRateCWO
+    data_type: double
+  - name: FirmKey
+    data_type: long
+  - name: AdjustedLengthofAssignment
+    data_type: long
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: fact_assignment_booked

@@ -1,0 +1,123 @@
+unique_name: Calendar_Dataset
+object_type: dataset
+label: Calendar
+columns:
+  - name: Date
+    data_type: datetime
+  - name: Day Name
+    data_type: string
+  - name: Day Name Abbreviated
+    data_type: string
+  - name: Day Of Month
+    data_type: long
+  - name: Day Of Week Number
+    data_type: long
+  - name: Day Of Year
+    data_type: long
+  - name: Day Suffix
+    data_type: string
+  - name: End Of Work Week
+    data_type: datetime
+  - name: First Day Of Month
+    data_type: datetime
+  - name: First Day Of Next Month
+    data_type: datetime
+  - name: First Day Of Next Year
+    data_type: datetime
+  - name: First Day Of Quarter
+    data_type: datetime
+  - name: First Day Of Year
+    data_type: datetime
+  - name: Holiday Name
+    data_type: string
+  - name: Is Holiday
+    data_type: string
+  - name: Is MedSol Holiday
+    data_type: string
+  - name: Is Weekday
+    data_type: string
+  - name: Last Day Of Month
+    data_type: datetime
+  - name: Last Day Of Quarter
+    data_type: datetime
+  - name: Last Day Of Year
+    data_type: datetime
+  - name: Month Name
+    data_type: string
+  - name: Month Name Short
+    data_type: string
+  - name: Month Number
+    data_type: long
+  - name: Month Year
+    data_type: string
+  - name: Quarter
+    data_type: string
+  - name: Quarter Number
+    data_type: long
+  - name: Start Of Work Week
+    data_type: datetime
+  - name: Week Number Of Month
+    data_type: long
+  - name: Week Number Of Year
+    data_type: long
+  - name: Year
+    data_type: string
+  - name: First Day Of Previous Month
+    data_type: datetime
+  - name: First Day Of Previous Quarter
+    data_type: datetime
+  - name: First Day Of Previous Year
+    data_type: datetime
+  - name: First Day Of Next Quarter
+    data_type: datetime
+  - name: First Day Of Previous Week
+    data_type: datetime
+  - name: First Day Of Next Week
+    data_type: datetime
+  - name: Days Offset
+    data_type: long
+  - name: Week Offset
+    data_type: long
+  - name: Month Offset
+    data_type: long
+  - name: Current Month
+    data_type: string
+  - name: Current Week
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Week Ending Start Of Month
+    data_type: datetime
+  - name: Week End Month Offset
+    data_type: long
+  - name: Current Week Ending Start Of Month
+    data_type: string
+  - name: Quarter Year
+    data_type: string
+  - name: Quarter Year Abbrev
+    data_type: string
+  - name: Year Quarter
+    data_type: string
+  - name: Quarter Offset
+    data_type: long
+  - name: Fiscal Quarter
+    data_type: string
+  - name: Fiscal Quarter Number
+    data_type: long
+  - name: Fiscal Quarter Year
+    data_type: string
+  - name: Fiscal Quarter Year Abbrev
+    data_type: string
+  - name: Fiscal Year
+    data_type: string
+  - name: Fiscal Year Quarter
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Calendar

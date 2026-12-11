@@ -1,0 +1,33 @@
+unique_name: Business_Channel_Dataset
+object_type: dataset
+label: Business Channel
+columns:
+  - name: BusChannelKey
+    data_type: long
+  - name: Business Channel Name
+    data_type: string
+  - name: Relationship Owner
+    data_type: string
+  - name: Relationship Owner Description
+    data_type: string
+  - name: Sales Channel
+    data_type: string
+  - name: Sales Channel Description
+    data_type: string
+  - name: Traveler Supplier
+    data_type: string
+  - name: Traveler Supplier Description
+    data_type: string
+  - name: Traveler Supplier Division
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Business Channel

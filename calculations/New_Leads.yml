@@ -1,0 +1,13 @@
+unique_name: New_Leads
+object_type: metric_calc
+label: New Leads
+description: >-
+  The total count of clinicians that were processed by LeadsProcessor and
+  created in Pulse in the selected time period. Leads counted in this metric
+  have been de-duped based on Pulse duplicate logic which looks at exact email
+  and exact phone number for matching.
+expression: >-
+  0 /* TODO[unsupported]: CALCULATE(COUNTROWS(fact_lead),
+  KEEPFILTERS(Clinician_Lead[Lead_Status] = "New Contact")) */
+folder: Leads
+format: '#,0'

@@ -1,0 +1,13 @@
+unique_name: Days_to_File_Due
+object_type: metric_calc
+label: Days to File Due
+description: >-
+  The average number of days from the "placed" date of an assignment to the
+  "File Due Date" of an assignment. Based on assignment created date, excluding
+  extensions and split assignments..
+expression: >-
+  CALCULATE(AVERAGE([DaysPlacedtoFileDue_sum]), Assignment[Retention_Type] <>
+  "Extension", Assignment[Split] <> "Split", Assignment[Cutover_Flag] = FALSE,
+  Assignment[Rollover_Flag] = FALSE, [DaysPlacedtoFileDue_sum] > 0)
+folder: Assignment\Onboarding
+format: '#,0.0'

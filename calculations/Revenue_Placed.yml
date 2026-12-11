@@ -1,0 +1,13 @@
+unique_name: Revenue_Placed
+object_type: metric_calc
+label: Revenue (Placed)
+description: >-
+  Aggregates income expected to be earned for an assignment at time of
+  Placement. Assignments in Deal Status of 'Cancelled' and 'Back-Out' are
+  excluded.|Data for this metric is sourced from Pulse.
+expression: >-
+  CALCULATE(SUM([TotalRevenue_sum]), NOT (Assignment[Current_Assignment_Stage]
+  IN { "Cancelled", "Back-Out" }), Assignment[Cutover_Flag] = FALSE,
+  Assignment[Rollover_Flag] = FALSE)
+folder: Budget
+format: \$#,0;(\$#,0);\$#,0

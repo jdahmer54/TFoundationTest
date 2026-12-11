@@ -1,0 +1,9 @@
+unique_name: Business_Days_Ready_to_Start
+object_type: metric_calc
+label: Business Days Ready to Start
+expression: >-
+  CALCULATE(AVERAGE([BusinessDaysReadyToStart_sum]), Assignment[Retention_Type]
+  <> "Extension", Assignment[Split] <> "Split", Assignment[Cutover_Flag] =
+  FALSE, Assignment[Rollover_Flag] = FALSE, [BusinessDaysReadyToStart_sum] > 0)
+folder: Assignment\Onboarding\Business Days
+format: '#,0.0'

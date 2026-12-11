@@ -1,0 +1,109 @@
+unique_name: Job_Dataset
+object_type: dataset
+label: Job
+columns:
+  - name: JobKey
+    data_type: long
+  - name: JobId
+    data_type: string
+  - name: Bill Rate
+    data_type: double
+  - name: Call Rate
+    data_type: double
+  - name: Charge Rate
+    data_type: double
+  - name: Overtime Rate
+    data_type: double
+  - name: Care Setting
+    data_type: string
+  - name: City
+    data_type: string
+  - name: Created On
+    data_type: datetime
+  - name: Duration Weeks
+    data_type: long
+  - name: Excluded From Website
+    data_type: string
+  - name: Fill ASAP
+    data_type: string
+  - name: Fyre No Action Same Day Close Validity
+    data_type: string
+  - name: Guaranteed Hours
+    data_type: string
+  - name: Job Close Date
+    data_type: datetime
+  - name: Job Number
+    data_type: string
+  - name: Job Private Validity
+    data_type: string
+  - name: Name
+    data_type: string
+  - name: Overall Validity
+    data_type: string
+  - name: Sales Channel
+    data_type: string
+  - name: Shift
+    data_type: string
+  - name: Specialty Type
+    data_type: string
+  - name: Staffing Division
+    data_type: string
+  - name: Start Date
+    data_type: datetime
+  - name: State
+    data_type: string
+  - name: Title
+    data_type: string
+  - name: Type
+    data_type: string
+  - name: VMS
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: Status
+    data_type: string
+  - name: Staffing Subdivision
+    data_type: string
+  - name: Staffing Clinical Group
+    data_type: string
+  - name: Bill Rate Actual
+    data_type: double
+  - name: Hard To Fill Flag
+    data_type: string
+  - name: Contains Fire
+    data_type: boolean
+  - name: Contains Star
+    data_type: boolean
+  - name: Contains Rocket
+    data_type: boolean
+  - name: Contains Snowman
+    data_type: boolean
+  - name: Contains EightKeyCap
+    data_type: boolean
+  - name: Contains Target
+    data_type: boolean
+  - name: Local Bill Rate
+    data_type: double
+  - name: Local Bill Rate Actual
+    data_type: double
+  - name: Local Call Rate
+    data_type: double
+  - name: Local Charge Rate
+    data_type: double
+  - name: Local Overtime Rate
+    data_type: double
+  - name: Accepting Local
+    data_type: string
+  - name: Origin
+    data_type: string
+  - name: Hire Reason
+    data_type: string
+  - name: countrows1
+    data_type: int
+    sql: '1'
+connection_id: ACE_Traveling_Foundation_Connection
+table: Job

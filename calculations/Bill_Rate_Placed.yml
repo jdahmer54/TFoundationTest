@@ -1,0 +1,15 @@
+unique_name: Bill_Rate_Placed
+object_type: metric_calc
+label: Bill Rate (Placed)
+description: >-
+  The average net hourly rate that we expect to charge the client (substracting
+  rebates). Bill Rate (Placed) is calculated at the time an assignment is in
+  Deal Status of 'Placed' and excludes any assignments currently in a Deal
+  Status of 'Cancelled' or 'Back-Out'.|Data for this metric is sourced from
+  Pulse'.
+expression: >-
+  CALCULATE(AVERAGE([BillRate_sum]), NOT (Assignment[Current_Assignment_Stage]
+  IN { "Cancelled", "Back-Out" }), Assignment[Cutover_Flag] = FALSE,
+  Assignment[Rollover_Flag] = FALSE)
+folder: Budget
+format: \$#,0.00;(\$#,0.00);\$#,0.00

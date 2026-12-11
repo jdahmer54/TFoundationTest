@@ -1,0 +1,13 @@
+unique_name: Gross_Margin_Budget
+object_type: metric_calc
+label: Gross Margin (Budget)
+description: >-
+  Calculated by dividing Gross Profit (Budget) by Revenue (Budget). It includes
+  assignments that were "in-flight" during the specified time frame, meaning
+  their start and end dates overlapped with the selected period. Gross Margin is
+  shown as a percentage and measures how efficiently the organization is
+  managing cost relative to revenue. Assignments in Deal Status of 'Cancelled'
+  and 'Back-Out' are excluded.|Data for this metric is sourced from Pulse.
+expression: DIVIDE([Gross_Profit_Budget], [Revenue_Budget])
+folder: Budget
+format: 0.00%;-0.00%;0.00%
