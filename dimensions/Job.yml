@@ -1,0 +1,304 @@
+unique_name: Job
+object_type: dimension
+label: Job
+hierarchies:
+  - unique_name: Job_Hierarchy
+    label: Job
+    levels:
+      - unique_name: JobKey
+        secondary_attributes:
+          - unique_name: JobId
+            label: JobId
+            dataset: Job_Dataset
+            key_columns:
+              - JobId
+            name_column: JobId
+          - unique_name: Bill_Rate
+            label: Bill Rate
+            dataset: Job_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Bill Rate
+            name_column: Bill Rate
+          - unique_name: Call_Rate
+            label: Call Rate
+            dataset: Job_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Call Rate
+            name_column: Call Rate
+          - unique_name: Charge_Rate
+            label: Charge Rate
+            dataset: Job_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Charge Rate
+            name_column: Charge Rate
+          - unique_name: Overtime_Rate
+            label: Overtime Rate
+            dataset: Job_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Overtime Rate
+            name_column: Overtime Rate
+          - unique_name: Care_Setting
+            label: Care Setting
+            dataset: Job_Dataset
+            key_columns:
+              - Care Setting
+            name_column: Care Setting
+          - unique_name: City
+            label: City
+            dataset: Job_Dataset
+            key_columns:
+              - City
+            name_column: City
+          - unique_name: Created_On
+            label: Created On
+            dataset: Job_Dataset
+            key_columns:
+              - Created On
+            name_column: Created On
+          - unique_name: Duration_Weeks
+            label: Duration Weeks
+            dataset: Job_Dataset
+            key_columns:
+              - Duration Weeks
+            name_column: Duration Weeks
+          - unique_name: Excluded_From_Website
+            label: Excluded From Website
+            dataset: Job_Dataset
+            key_columns:
+              - Excluded From Website
+            name_column: Excluded From Website
+          - unique_name: Fill_ASAP
+            label: Fill ASAP
+            dataset: Job_Dataset
+            key_columns:
+              - Fill ASAP
+            name_column: Fill ASAP
+          - unique_name: Job_Fyre_No_Action_Same_Day_Close_Validity
+            label: Fyre No Action Same Day Close Validity
+            dataset: Job_Dataset
+            key_columns:
+              - Fyre No Action Same Day Close Validity
+            name_column: Fyre No Action Same Day Close Validity
+          - unique_name: Guaranteed_Hours
+            label: Guaranteed Hours
+            dataset: Job_Dataset
+            key_columns:
+              - Guaranteed Hours
+            name_column: Guaranteed Hours
+          - unique_name: Job_Close_Date
+            label: Job Close Date
+            dataset: Job_Dataset
+            key_columns:
+              - Job Close Date
+            name_column: Job Close Date
+          - unique_name: Job_Number
+            label: Job Number
+            dataset: Job_Dataset
+            key_columns:
+              - Job Number
+            name_column: Job Number
+          - unique_name: Job_Job_Private_Validity
+            label: Job Private Validity
+            dataset: Job_Dataset
+            key_columns:
+              - Job Private Validity
+            name_column: Job Private Validity
+          - unique_name: Job_Name
+            label: Name
+            dataset: Job_Dataset
+            key_columns:
+              - Name
+            name_column: Name
+          - unique_name: Job_Overall_Validity
+            label: Overall Validity
+            dataset: Job_Dataset
+            key_columns:
+              - Overall Validity
+            name_column: Overall Validity
+          - unique_name: Sales_Channel
+            label: Sales Channel
+            dataset: Job_Dataset
+            key_columns:
+              - Sales Channel
+            name_column: Sales Channel
+          - unique_name: Shift
+            label: Shift
+            dataset: Job_Dataset
+            key_columns:
+              - Shift
+            name_column: Shift
+          - unique_name: Specialty_Type
+            label: Specialty Type
+            dataset: Job_Dataset
+            key_columns:
+              - Specialty Type
+            name_column: Specialty Type
+          - unique_name: Staffing_Division
+            label: Staffing Division
+            dataset: Job_Dataset
+            key_columns:
+              - Staffing Division
+            name_column: Staffing Division
+          - unique_name: Start_Date
+            label: Start Date
+            dataset: Job_Dataset
+            key_columns:
+              - Start Date
+            name_column: Start Date
+          - unique_name: State
+            label: State
+            dataset: Job_Dataset
+            key_columns:
+              - State
+            name_column: State
+          - unique_name: Job_Title
+            label: Title
+            dataset: Job_Dataset
+            key_columns:
+              - Title
+            name_column: Title
+          - unique_name: Type
+            label: Type
+            dataset: Job_Dataset
+            key_columns:
+              - Type
+            name_column: Type
+          - unique_name: VMS
+            label: VMS
+            dataset: Job_Dataset
+            key_columns:
+              - VMS
+            name_column: VMS
+          - unique_name: KeyHash
+            label: KeyHash
+            dataset: Job_Dataset
+            key_columns:
+              - KeyHash
+            name_column: KeyHash
+          - unique_name: Status
+            label: Status
+            dataset: Job_Dataset
+            key_columns:
+              - Status
+            name_column: Status
+          - unique_name: Staffing_Subdivision
+            label: Staffing Subdivision
+            dataset: Job_Dataset
+            key_columns:
+              - Staffing Subdivision
+            name_column: Staffing Subdivision
+          - unique_name: Staffing_Clinical_Group
+            label: Staffing Clinical Group
+            dataset: Job_Dataset
+            key_columns:
+              - Staffing Clinical Group
+            name_column: Staffing Clinical Group
+          - unique_name: Bill_Rate_Actual
+            label: Bill Rate Actual
+            dataset: Job_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Bill Rate Actual
+            name_column: Bill Rate Actual
+          - unique_name: Hard_To_Fill_Flag
+            label: Hard To Fill Flag
+            dataset: Job_Dataset
+            key_columns:
+              - Hard To Fill Flag
+            name_column: Hard To Fill Flag
+          - unique_name: Contains_Fire
+            label: Contains Fire
+            dataset: Job_Dataset
+            key_columns:
+              - Contains Fire
+            name_column: Contains Fire
+          - unique_name: Contains_Star
+            label: Contains Star
+            dataset: Job_Dataset
+            key_columns:
+              - Contains Star
+            name_column: Contains Star
+          - unique_name: Contains_Rocket
+            label: Contains Rocket
+            dataset: Job_Dataset
+            key_columns:
+              - Contains Rocket
+            name_column: Contains Rocket
+          - unique_name: Contains_Snowman
+            label: Contains Snowman
+            dataset: Job_Dataset
+            key_columns:
+              - Contains Snowman
+            name_column: Contains Snowman
+          - unique_name: Contains_EightKeyCap
+            label: Contains EightKeyCap
+            dataset: Job_Dataset
+            key_columns:
+              - Contains EightKeyCap
+            name_column: Contains EightKeyCap
+          - unique_name: Contains_Target
+            label: Contains Target
+            dataset: Job_Dataset
+            key_columns:
+              - Contains Target
+            name_column: Contains Target
+          - unique_name: Local_Bill_Rate
+            label: Local Bill Rate
+            dataset: Job_Dataset
+            key_columns:
+              - Local Bill Rate
+            name_column: Local Bill Rate
+          - unique_name: Local_Bill_Rate_Actual
+            label: Local Bill Rate Actual
+            dataset: Job_Dataset
+            key_columns:
+              - Local Bill Rate Actual
+            name_column: Local Bill Rate Actual
+          - unique_name: Local_Call_Rate
+            label: Local Call Rate
+            dataset: Job_Dataset
+            key_columns:
+              - Local Call Rate
+            name_column: Local Call Rate
+          - unique_name: Local_Charge_Rate
+            label: Local Charge Rate
+            dataset: Job_Dataset
+            key_columns:
+              - Local Charge Rate
+            name_column: Local Charge Rate
+          - unique_name: Local_Overtime_Rate
+            label: Local Overtime Rate
+            dataset: Job_Dataset
+            key_columns:
+              - Local Overtime Rate
+            name_column: Local Overtime Rate
+          - unique_name: Accepting_Local
+            label: Accepting Local
+            dataset: Job_Dataset
+            key_columns:
+              - Accepting Local
+            name_column: Accepting Local
+          - unique_name: Origin
+            label: Origin
+            dataset: Job_Dataset
+            key_columns:
+              - Origin
+            name_column: Origin
+          - unique_name: Hire_Reason
+            label: Hire Reason
+            dataset: Job_Dataset
+            key_columns:
+              - Hire Reason
+            name_column: Hire Reason
+level_attributes:
+  - unique_name: JobKey
+    label: JobKey
+    dataset: Job_Dataset
+    key_columns:
+      - JobKey
+    name_column: JobKey
+type: standard

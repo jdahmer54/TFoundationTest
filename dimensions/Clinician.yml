@@ -1,0 +1,156 @@
+unique_name: Clinician
+object_type: dimension
+label: Clinician
+hierarchies:
+  - unique_name: Clinician_Hierarchy
+    label: Clinician
+    levels:
+      - unique_name: ClinicianKey
+        secondary_attributes:
+          - unique_name: Clinician_ID
+            label: Clinician ID
+            dataset: Clinician_Dataset
+            key_columns:
+              - Clinician ID
+            name_column: Clinician ID
+          - unique_name: Acute_Filter
+            label: Acute Filter
+            dataset: Clinician_Dataset
+            key_columns:
+              - Acute Filter
+            name_column: Acute Filter
+          - unique_name: Availability_Date
+            label: Availability Date
+            dataset: Clinician_Dataset
+            key_columns:
+              - Availability Date
+            name_column: Availability Date
+          - unique_name: Clinician_Type
+            label: Clinician Type
+            dataset: Clinician_Dataset
+            key_columns:
+              - Clinician Type
+            name_column: Clinician Type
+          - unique_name: Days_Since_Last_Touched
+            label: Days Since Last Touched
+            dataset: Clinician_Dataset
+            key_columns:
+              - Days Since Last Touched
+            name_column: Days Since Last Touched
+          - unique_name: Days_Until_Birthday
+            label: Days Until Birthday
+            dataset: Clinician_Dataset
+            key_columns:
+              - Days Until Birthday
+            name_column: Days Until Birthday
+          - unique_name: Days_Until_Work_Anniversary
+            label: Days Until Work Anniversary
+            dataset: Clinician_Dataset
+            key_columns:
+              - Days Until Work Anniversary
+            name_column: Days Until Work Anniversary
+          - unique_name: Full_Name
+            label: Full Name
+            dataset: Clinician_Dataset
+            key_columns:
+              - Full Name
+            name_column: Full Name
+          - unique_name: Is_In_Call_Guidelines
+            label: Is In Call Guidelines
+            dataset: Clinician_Dataset
+            key_columns:
+              - Is In Call Guidelines
+            name_column: Is In Call Guidelines
+          - unique_name: Lead_Source
+            label: Lead Source
+            dataset: Clinician_Dataset
+            key_columns:
+              - Lead Source
+            name_column: Lead Source
+          - unique_name: NP_Invite
+            label: NP Invite
+            dataset: Clinician_Dataset
+            key_columns:
+              - NP Invite
+            name_column: NP Invite
+          - unique_name: Primary_Skill
+            label: Primary Skill
+            dataset: Clinician_Dataset
+            key_columns:
+              - Primary Skill
+            name_column: Primary Skill
+          - unique_name: Quality_Status
+            label: Quality Status
+            dataset: Clinician_Dataset
+            key_columns:
+              - Quality Status
+            name_column: Quality Status
+          - unique_name: Recruiter_Name
+            label: Recruiter Name
+            dataset: Clinician_Dataset
+            key_columns:
+              - Recruiter Name
+            name_column: Recruiter Name
+          - unique_name: Clinician_Status
+            label: Status
+            dataset: Clinician_Dataset
+            key_columns:
+              - Status
+            name_column: Status
+          - unique_name: Clinician_Title
+            label: Title
+            dataset: Clinician_Dataset
+            key_columns:
+              - Title
+            name_column: Title
+          - unique_name: Upcoming_Birthday_Date
+            label: Upcoming Birthday Date
+            dataset: Clinician_Dataset
+            key_columns:
+              - Upcoming Birthday Date
+            name_column: Upcoming Birthday Date
+          - unique_name: Upcoming_Work_Anniversary_Date
+            label: Upcoming Work Anniversary Date
+            dataset: Clinician_Dataset
+            key_columns:
+              - Upcoming Work Anniversary Date
+            name_column: Upcoming Work Anniversary Date
+          - unique_name: Days_Until_Available
+            label: Days Until Available
+            dataset: Clinician_Dataset
+            key_columns:
+              - Days Until Available
+            name_column: Days Until Available
+          - unique_name: Clinician_Division
+            label: Clinician Division
+            dataset: Clinician_Dataset
+            key_columns:
+              - Clinician Division
+            name_column: Clinician Division
+          - unique_name: Clinician_Sub_Division
+            label: Clinician Sub Division
+            dataset: Clinician_Dataset
+            key_columns:
+              - Clinician Sub Division
+            name_column: Clinician Sub Division
+          - unique_name: Job_Match_Email_Opt_In
+            label: Job Match Email Opt In
+            dataset: Clinician_Dataset
+            key_columns:
+              - Job Match Email Opt In
+            name_column: Job Match Email Opt In
+          - unique_name: Contact_Stage
+            label: Contact Stage
+            dataset: Clinician_Dataset
+            key_columns:
+              - Contact Stage
+            name_column: Contact Stage
+level_attributes:
+  - unique_name: ClinicianKey
+    label: ClinicianKey
+    dataset: Clinician_Dataset
+    is_hidden: true
+    key_columns:
+      - ClinicianKey
+    name_column: ClinicianKey
+type: standard

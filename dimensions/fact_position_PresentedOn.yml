@@ -1,0 +1,17 @@
+unique_name: fact_position_PresentedOn
+object_type: dimension
+label: PresentedOn
+hierarchies:
+  - unique_name: fact_position_PresentedOn_Hierarchy
+    label: PresentedOn Hierarchy
+    folder: fact_position
+    levels:
+      - unique_name: PresentedOn
+is_degenerate: true
+level_attributes:
+  - unique_name: PresentedOn
+    label: PresentedOn
+    dataset: fact_position_Dataset
+    key_columns:
+      - PresentedOn
+    name_column: PresentedOn

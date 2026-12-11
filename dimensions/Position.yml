@@ -1,0 +1,102 @@
+unique_name: Position
+object_type: dimension
+label: Position
+hierarchies:
+  - unique_name: Position_Hierarchy
+    label: Position
+    levels:
+      - unique_name: JobPositionKey
+        secondary_attributes:
+          - unique_name: Job_Position_ID
+            label: Job Position ID
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position ID
+            name_column: Job Position ID
+          - unique_name: Days_Since_Created
+            label: Days Since Created
+            dataset: Position_Dataset
+            key_columns:
+              - Days Since Created
+            name_column: Days Since Created
+          - unique_name: Fyre_No_Action_Same_Day_Close_Validity
+            label: Fyre No Action Same Day Close Validity
+            dataset: Position_Dataset
+            key_columns:
+              - Fyre No Action Same Day Close Validity
+            name_column: Fyre No Action Same Day Close Validity
+          - unique_name: Is_Job_Position_Filled
+            label: Is Job Position Filled
+            dataset: Position_Dataset
+            key_columns:
+              - Is Job Position Filled
+            name_column: Is Job Position Filled
+          - unique_name: Job_Closed_Position_Opened_Filled_Validity
+            label: Job Closed Position Opened Filled Validity
+            dataset: Position_Dataset
+            key_columns:
+              - Job Closed Position Opened Filled Validity
+            name_column: Job Closed Position Opened Filled Validity
+          - unique_name: Job_Position_Closed_Date
+            label: Job Position Closed Date
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position Closed Date
+            name_column: Job Position Closed Date
+          - unique_name: Job_Position_Created_Date
+            label: Job Position Created Date
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position Created Date
+            name_column: Job Position Created Date
+          - unique_name: Job_Position_Filled_Date
+            label: Job Position Filled Date
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position Filled Date
+            name_column: Job Position Filled Date
+          - unique_name: Job_Position_Number
+            label: Job Position Number
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position Number
+            name_column: Job Position Number
+          - unique_name: Job_Position_Status
+            label: Job Position Status
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position Status
+            name_column: Job Position Status
+          - unique_name: Job_Position_Status_Reason
+            label: Job Position Status Reason
+            dataset: Position_Dataset
+            key_columns:
+              - Job Position Status Reason
+            name_column: Job Position Status Reason
+          - unique_name: Job_Private_Validity
+            label: Job Private Validity
+            dataset: Position_Dataset
+            key_columns:
+              - Job Private Validity
+            name_column: Job Private Validity
+          - unique_name: Overall_Validity
+            label: Overall Validity
+            dataset: Position_Dataset
+            key_columns:
+              - Overall Validity
+            name_column: Overall Validity
+          - unique_name: Position_Opened_In_Error_Validity
+            label: Position Opened In Error Validity
+            dataset: Position_Dataset
+            key_columns:
+              - Position Opened In Error Validity
+            name_column: Position Opened In Error Validity
+level_attributes:
+  - unique_name: JobPositionKey
+    label: JobPositionKey
+    dataset: Position_Dataset
+    is_hidden: true
+    key_columns:
+      - JobPositionKey
+    name_column: JobPositionKey
+type: standard

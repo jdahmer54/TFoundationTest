@@ -1,0 +1,24 @@
+unique_name: Assignment_Stage
+object_type: dimension
+label: Assignment Stage
+hierarchies:
+  - unique_name: Assignment_Stage_Hierarchy
+    label: Assignment Stage
+    levels:
+      - unique_name: AssignmentStageKey
+        secondary_attributes:
+          - unique_name: Stage_Name
+            label: Stage Name
+            dataset: Assignment_Stage_Dataset
+            key_columns:
+              - Stage Name
+            name_column: Stage Name
+level_attributes:
+  - unique_name: AssignmentStageKey
+    label: AssignmentStageKey
+    dataset: Assignment_Stage_Dataset
+    is_hidden: true
+    key_columns:
+      - AssignmentStageKey
+    name_column: AssignmentStageKey
+type: standard

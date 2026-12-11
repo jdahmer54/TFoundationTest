@@ -1,0 +1,72 @@
+unique_name: Account_Manager
+object_type: dimension
+label: Account Manager
+hierarchies:
+  - unique_name: Account_Manager_Hierarchy
+    label: Account Manager
+    levels:
+      - unique_name: AccountManagerKeyHist
+        secondary_attributes:
+          - unique_name: Account_Manager_ID
+            label: Account Manager ID
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Account Manager ID
+            name_column: Account Manager ID
+          - unique_name: Active
+            label: Active
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Active
+            name_column: Active
+          - unique_name: Name
+            label: Name
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Name
+            name_column: Name
+          - unique_name: Manager
+            label: Manager
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Manager
+            name_column: Manager
+          - unique_name: Site
+            label: Site
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Site
+            name_column: Site
+          - unique_name: Title
+            label: Title
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Title
+            name_column: Title
+          - unique_name: Role_Assignment_Area
+            label: Role Assignment Area
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Role Assignment Area
+            name_column: Role Assignment Area
+          - unique_name: Director
+            label: Director
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Director
+            name_column: Director
+          - unique_name: Vice_President
+            label: Vice President
+            dataset: Account_Manager_Dataset
+            key_columns:
+              - Vice President
+            name_column: Vice President
+level_attributes:
+  - unique_name: AccountManagerKeyHist
+    label: AccountManagerKeyHist
+    dataset: Account_Manager_Dataset
+    is_hidden: true
+    key_columns:
+      - AccountManagerKeyHist
+    name_column: AccountManagerKeyHist
+type: standard

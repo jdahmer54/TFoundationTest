@@ -1,0 +1,20 @@
+unique_name: fact_job_FirstDealOfferedDate
+object_type: dimension
+label: FirstDealOfferedDate
+hierarchies:
+  - unique_name: fact_job_FirstDealOfferedDate_Hierarchy
+    label: FirstDealOfferedDate Hierarchy
+    folder: fact_job
+    is_hidden: true
+    levels:
+      - unique_name: FirstDealOfferedDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: FirstDealOfferedDate
+    label: FirstDealOfferedDate
+    dataset: fact_job_Dataset
+    is_hidden: true
+    key_columns:
+      - FirstDealOfferedDate
+    name_column: FirstDealOfferedDate

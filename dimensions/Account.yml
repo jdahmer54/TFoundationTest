@@ -1,0 +1,210 @@
+unique_name: Account
+object_type: dimension
+label: Account
+hierarchies:
+  - unique_name: Account_Hierarchy
+    label: Account
+    levels:
+      - unique_name: AccountKey
+        secondary_attributes:
+          - unique_name: Account_ID
+            label: Account ID
+            dataset: Account_Dataset
+            key_columns:
+              - Account ID
+            name_column: Account ID
+          - unique_name: Account_Account_Manager
+            label: Account Manager
+            dataset: Account_Dataset
+            key_columns:
+              - Account Manager
+            name_column: Account Manager
+          - unique_name: Account_Name
+            label: Account Name
+            dataset: Account_Dataset
+            key_columns:
+              - Account Name
+            name_column: Account Name
+          - unique_name: Account_Name_Level_1_Parent
+            label: Account Name Level 1 (Parent)
+            dataset: Account_Dataset
+            key_columns:
+              - Account Name Level 1 (Parent)
+            name_column: Account Name Level 1 (Parent)
+          - unique_name: Account_Name_Level_2
+            label: Account Name Level 2
+            dataset: Account_Dataset
+            key_columns:
+              - Account Name Level 2
+            name_column: Account Name Level 2
+          - unique_name: Account_Type
+            label: Account Type
+            dataset: Account_Dataset
+            key_columns:
+              - Account Type
+            name_column: Account Type
+          - unique_name: Account_City
+            label: City
+            dataset: Account_Dataset
+            key_columns:
+              - City
+            name_column: City
+          - unique_name: County
+            label: County
+            dataset: Account_Dataset
+            key_columns:
+              - County
+            name_column: County
+          - unique_name: Days_Since_Last_Touch
+            label: Days Since Last Touch
+            dataset: Account_Dataset
+            key_columns:
+              - Days Since Last Touch
+            name_column: Days Since Last Touch
+          - unique_name: Definitive_ID
+            label: Definitive ID
+            dataset: Account_Dataset
+            key_columns:
+              - Definitive ID
+            name_column: Definitive ID
+          - unique_name: Facility_Type
+            label: Facility Type
+            dataset: Account_Dataset
+            key_columns:
+              - Facility Type
+            name_column: Facility Type
+          - unique_name: Last_Touch_Date
+            label: Last Touch Date
+            dataset: Account_Dataset
+            key_columns:
+              - Last Touch Date
+            name_column: Last Touch Date
+          - unique_name: MSP
+            label: MSP
+            dataset: Account_Dataset
+            key_columns:
+              - MSP
+            name_column: MSP
+          - unique_name: Postal_Code
+            label: Postal Code
+            dataset: Account_Dataset
+            key_columns:
+              - Postal Code
+            name_column: Postal Code
+          - unique_name: Rebate_Percentage
+            label: Rebate Percentage
+            dataset: Account_Dataset
+            key_columns:
+              - Rebate Percentage
+            name_column: Rebate Percentage
+          - unique_name: Account_State
+            label: State
+            dataset: Account_Dataset
+            key_columns:
+              - State
+            name_column: State
+          - unique_name: Account_VMS
+            label: VMS
+            dataset: Account_Dataset
+            key_columns:
+              - VMS
+            name_column: VMS
+          - unique_name: Market
+            label: Market
+            dataset: Account_Dataset
+            key_columns:
+              - Market
+            name_column: Market
+          - unique_name: Market_Name
+            label: Market Name
+            dataset: Account_Dataset
+            key_columns:
+              - Market Name
+            name_column: Market Name
+          - unique_name: Account_Region
+            label: Account Region
+            dataset: Account_Dataset
+            key_columns:
+              - Account Region
+            name_column: Account Region
+          - unique_name: Implementation_Date
+            label: Implementation Date
+            dataset: Account_Dataset
+            key_columns:
+              - Implementation Date
+            name_column: Implementation Date
+          - unique_name: Sales_Segmentation
+            label: Sales Segmentation
+            dataset: Account_Dataset
+            key_columns:
+              - Sales Segmentation
+            name_column: Sales Segmentation
+          - unique_name: Duplicate_Account
+            label: Duplicate Account
+            dataset: Account_Dataset
+            key_columns:
+              - Duplicate Account
+            name_column: Duplicate Account
+          - unique_name: Territory_Manager
+            label: Territory Manager
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Manager
+            name_column: Territory Manager
+          - unique_name: Territory_Name
+            label: Territory Name
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Name
+            name_column: Territory Name
+          - unique_name: Territory_Level_1_Parent
+            label: Territory Level 1 (Parent)
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Level 1 (Parent)
+            name_column: Territory Level 1 (Parent)
+          - unique_name: Territory_Level_2
+            label: Territory Level 2
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Level 2
+            name_column: Territory Level 2
+          - unique_name: Territory_Level_3
+            label: Territory Level 3
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Level 3
+            name_column: Territory Level 3
+          - unique_name: Territory_Level_4
+            label: Territory Level 4
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Level 4
+            name_column: Territory Level 4
+          - unique_name: Territory_Level_5
+            label: Territory Level 5
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Level 5
+            name_column: Territory Level 5
+          - unique_name: Territory_Level_6
+            label: Territory Level 6
+            dataset: Account_Dataset
+            key_columns:
+              - Territory Level 6
+            name_column: Territory Level 6
+          - unique_name: Account_Status
+            label: Account Status
+            dataset: Account_Dataset
+            key_columns:
+              - Account Status
+            name_column: Account Status
+level_attributes:
+  - unique_name: AccountKey
+    label: AccountKey
+    dataset: Account_Dataset
+    is_hidden: true
+    key_columns:
+      - AccountKey
+    name_column: AccountKey
+type: standard

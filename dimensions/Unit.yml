@@ -1,0 +1,60 @@
+unique_name: Unit
+object_type: dimension
+label: Unit
+hierarchies:
+  - unique_name: Unit_Hierarchy
+    label: Unit
+    levels:
+      - unique_name: UnitKey
+        secondary_attributes:
+          - unique_name: Unit_ID
+            label: Unit ID
+            dataset: Unit_Dataset
+            key_columns:
+              - Unit ID
+            name_column: Unit ID
+          - unique_name: Unit_City
+            label: City
+            dataset: Unit_Dataset
+            key_columns:
+              - City
+            name_column: City
+          - unique_name: Unit_Division
+            label: Division
+            dataset: Unit_Dataset
+            key_columns:
+              - Division
+            name_column: Division
+          - unique_name: Hospital
+            label: Hospital
+            dataset: Unit_Dataset
+            key_columns:
+              - Hospital
+            name_column: Hospital
+          - unique_name: Unit_State
+            label: State
+            dataset: Unit_Dataset
+            key_columns:
+              - State
+            name_column: State
+          - unique_name: Unit_Name
+            label: Unit Name
+            dataset: Unit_Dataset
+            key_columns:
+              - Unit Name
+            name_column: Unit Name
+          - unique_name: Unit_Type
+            label: Unit Type
+            dataset: Unit_Dataset
+            key_columns:
+              - Unit Type
+            name_column: Unit Type
+level_attributes:
+  - unique_name: UnitKey
+    label: UnitKey
+    dataset: Unit_Dataset
+    is_hidden: true
+    key_columns:
+      - UnitKey
+    name_column: UnitKey
+type: standard

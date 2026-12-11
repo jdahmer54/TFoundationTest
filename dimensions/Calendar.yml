@@ -1,0 +1,319 @@
+unique_name: Calendar
+object_type: dimension
+label: Calendar
+hierarchies:
+  - unique_name: Calendar_Hierarchy
+    label: Calendar
+    levels:
+      - unique_name: Date_
+        secondary_attributes:
+          - unique_name: Day_Name
+            label: Day Name
+            dataset: Calendar_Dataset
+            key_columns:
+              - Day Name
+            name_column: Day Name
+          - unique_name: Day_Name_Abbreviated
+            label: Day Name Abbreviated
+            dataset: Calendar_Dataset
+            key_columns:
+              - Day Name Abbreviated
+            name_column: Day Name Abbreviated
+          - unique_name: Day_Of_Month
+            label: Day Of Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - Day Of Month
+            name_column: Day Of Month
+          - unique_name: Day_Of_Week_Number
+            label: Day Of Week Number
+            dataset: Calendar_Dataset
+            key_columns:
+              - Day Of Week Number
+            name_column: Day Of Week Number
+          - unique_name: Day_Of_Year
+            label: Day Of Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Day Of Year
+            name_column: Day Of Year
+          - unique_name: Day_Suffix
+            label: Day Suffix
+            dataset: Calendar_Dataset
+            key_columns:
+              - Day Suffix
+            name_column: Day Suffix
+          - unique_name: End_Of_Work_Week
+            label: End Of Work Week
+            dataset: Calendar_Dataset
+            key_columns:
+              - End Of Work Week
+            name_column: End Of Work Week
+          - unique_name: First_Day_Of_Month
+            label: First Day Of Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Month
+            name_column: First Day Of Month
+          - unique_name: First_Day_Of_Next_Month
+            label: First Day Of Next Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Next Month
+            name_column: First Day Of Next Month
+          - unique_name: First_Day_Of_Next_Year
+            label: First Day Of Next Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Next Year
+            name_column: First Day Of Next Year
+          - unique_name: First_Day_Of_Quarter
+            label: First Day Of Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Quarter
+            name_column: First Day Of Quarter
+          - unique_name: First_Day_Of_Year
+            label: First Day Of Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Year
+            name_column: First Day Of Year
+          - unique_name: Holiday_Name
+            label: Holiday Name
+            dataset: Calendar_Dataset
+            key_columns:
+              - Holiday Name
+            name_column: Holiday Name
+          - unique_name: Is_Holiday
+            label: Is Holiday
+            dataset: Calendar_Dataset
+            key_columns:
+              - Is Holiday
+            name_column: Is Holiday
+          - unique_name: Is_MedSol_Holiday
+            label: Is MedSol Holiday
+            dataset: Calendar_Dataset
+            key_columns:
+              - Is MedSol Holiday
+            name_column: Is MedSol Holiday
+          - unique_name: Is_Weekday
+            label: Is Weekday
+            dataset: Calendar_Dataset
+            key_columns:
+              - Is Weekday
+            name_column: Is Weekday
+          - unique_name: Last_Day_Of_Month
+            label: Last Day Of Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - Last Day Of Month
+            name_column: Last Day Of Month
+          - unique_name: Last_Day_Of_Quarter
+            label: Last Day Of Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - Last Day Of Quarter
+            name_column: Last Day Of Quarter
+          - unique_name: Last_Day_Of_Year
+            label: Last Day Of Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Last Day Of Year
+            name_column: Last Day Of Year
+          - unique_name: Month_Name
+            label: Month Name
+            dataset: Calendar_Dataset
+            key_columns:
+              - Month Name
+            name_column: Month Name
+          - unique_name: Month_Name_Short
+            label: Month Name Short
+            dataset: Calendar_Dataset
+            key_columns:
+              - Month Name Short
+            name_column: Month Name Short
+          - unique_name: Month_Number
+            label: Month Number
+            dataset: Calendar_Dataset
+            key_columns:
+              - Month Number
+            name_column: Month Number
+          - unique_name: Month_Year
+            label: Month Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Month Year
+            name_column: Month Year
+          - unique_name: Quarter
+            label: Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - Quarter
+            name_column: Quarter
+          - unique_name: Quarter_Number
+            label: Quarter Number
+            dataset: Calendar_Dataset
+            key_columns:
+              - Quarter Number
+            name_column: Quarter Number
+          - unique_name: Start_Of_Work_Week
+            label: Start Of Work Week
+            dataset: Calendar_Dataset
+            key_columns:
+              - Start Of Work Week
+            name_column: Start Of Work Week
+          - unique_name: Week_Number_Of_Month
+            label: Week Number Of Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - Week Number Of Month
+            name_column: Week Number Of Month
+          - unique_name: Week_Number_Of_Year
+            label: Week Number Of Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Week Number Of Year
+            name_column: Week Number Of Year
+          - unique_name: Year
+            label: Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Year
+            name_column: Year
+          - unique_name: First_Day_Of_Previous_Month
+            label: First Day Of Previous Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Previous Month
+            name_column: First Day Of Previous Month
+          - unique_name: First_Day_Of_Previous_Quarter
+            label: First Day Of Previous Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Previous Quarter
+            name_column: First Day Of Previous Quarter
+          - unique_name: First_Day_Of_Previous_Year
+            label: First Day Of Previous Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Previous Year
+            name_column: First Day Of Previous Year
+          - unique_name: First_Day_Of_Next_Quarter
+            label: First Day Of Next Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Next Quarter
+            name_column: First Day Of Next Quarter
+          - unique_name: First_Day_Of_Previous_Week
+            label: First Day Of Previous Week
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Previous Week
+            name_column: First Day Of Previous Week
+          - unique_name: First_Day_Of_Next_Week
+            label: First Day Of Next Week
+            dataset: Calendar_Dataset
+            key_columns:
+              - First Day Of Next Week
+            name_column: First Day Of Next Week
+          - unique_name: Days_Offset
+            label: Days Offset
+            dataset: Calendar_Dataset
+            key_columns:
+              - Days Offset
+            name_column: Days Offset
+          - unique_name: Week_Offset
+            label: Week Offset
+            dataset: Calendar_Dataset
+            key_columns:
+              - Week Offset
+            name_column: Week Offset
+          - unique_name: Month_Offset
+            label: Month Offset
+            dataset: Calendar_Dataset
+            key_columns:
+              - Month Offset
+            name_column: Month Offset
+          - unique_name: Current_Month
+            label: Current Month
+            dataset: Calendar_Dataset
+            key_columns:
+              - Current Month
+            name_column: Current Month
+          - unique_name: Current_Week
+            label: Current Week
+            dataset: Calendar_Dataset
+            key_columns:
+              - Current Week
+            name_column: Current Week
+          - unique_name: Quarter_Year
+            label: Quarter Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Quarter Year
+            name_column: Quarter Year
+          - unique_name: Quarter_Year_Abbrev
+            label: Quarter Year Abbrev
+            dataset: Calendar_Dataset
+            key_columns:
+              - Quarter Year Abbrev
+            name_column: Quarter Year Abbrev
+          - unique_name: Year_Quarter
+            label: Year Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - Year Quarter
+            name_column: Year Quarter
+          - unique_name: Quarter_Offset
+            label: Quarter Offset
+            dataset: Calendar_Dataset
+            key_columns:
+              - Quarter Offset
+            name_column: Quarter Offset
+          - unique_name: Fiscal_Quarter
+            label: Fiscal Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - Fiscal Quarter
+            name_column: Fiscal Quarter
+          - unique_name: Fiscal_Quarter_Number
+            label: Fiscal Quarter Number
+            dataset: Calendar_Dataset
+            key_columns:
+              - Fiscal Quarter Number
+            name_column: Fiscal Quarter Number
+          - unique_name: Fiscal_Quarter_Year
+            label: Fiscal Quarter Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Fiscal Quarter Year
+            name_column: Fiscal Quarter Year
+          - unique_name: Fiscal_Quarter_Year_Abbrev
+            label: Fiscal Quarter Year Abbrev
+            dataset: Calendar_Dataset
+            key_columns:
+              - Fiscal Quarter Year Abbrev
+            name_column: Fiscal Quarter Year Abbrev
+          - unique_name: Fiscal_Year
+            label: Fiscal Year
+            dataset: Calendar_Dataset
+            key_columns:
+              - Fiscal Year
+            name_column: Fiscal Year
+          - unique_name: Fiscal_Year_Quarter
+            label: Fiscal Year Quarter
+            dataset: Calendar_Dataset
+            key_columns:
+              - Fiscal Year Quarter
+            name_column: Fiscal Year Quarter
+level_attributes:
+  - unique_name: Date_
+    label: Date
+    dataset: Calendar_Dataset
+    is_unique_key: true
+    key_columns:
+      - Date
+    name_column: Date
+    time_unit: day
+type: time

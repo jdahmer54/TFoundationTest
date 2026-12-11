@@ -1,0 +1,42 @@
+unique_name: fact_job_JobID_1
+object_type: dimension
+label: JobID
+hierarchies:
+  - unique_name: fact_job_JobID_1_Hierarchy
+    label: JobID Hierarchy
+    folder: fact_job
+    levels:
+      - unique_name: fact_job_JobID
+is_degenerate: true
+level_attributes:
+  - unique_name: fact_job_JobID
+    label: fact_job_JobID
+    shared_degenerate_columns:
+      - dataset: fact_job_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID
+      - dataset: fact_assignment_day_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID
+      - dataset: fact_assignment_booked_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID
+      - dataset: fact_assignment_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID
+      - dataset: fact_cancelled_entry_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID
+      - dataset: fact_performance_evaluation_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID
+      - dataset: fact_lead_source_submission_attribution_Dataset
+        key_columns:
+          - JobID
+        name_column: JobID

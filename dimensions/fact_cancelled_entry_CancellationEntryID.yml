@@ -1,0 +1,20 @@
+unique_name: fact_cancelled_entry_CancellationEntryID
+object_type: dimension
+label: CancellationEntryID
+hierarchies:
+  - unique_name: fact_cancelled_entry_CancellationEntryID_Hierarchy
+    label: CancellationEntryID Hierarchy
+    folder: fact_cancelled_entry
+    is_hidden: true
+    levels:
+      - unique_name: CancellationEntryID
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: CancellationEntryID
+    label: CancellationEntryID
+    dataset: fact_cancelled_entry_Dataset
+    is_hidden: true
+    key_columns:
+      - CancellationEntryID
+    name_column: CancellationEntryID

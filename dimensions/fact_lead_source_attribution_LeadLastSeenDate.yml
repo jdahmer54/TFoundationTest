@@ -1,0 +1,20 @@
+unique_name: fact_lead_source_attribution_LeadLastSeenDate
+object_type: dimension
+label: LeadLastSeenDate
+hierarchies:
+  - unique_name: fact_lead_source_attribution_LeadLastSeenDate_Hierarchy
+    label: LeadLastSeenDate Hierarchy
+    folder: fact_lead_source_attribution
+    is_hidden: true
+    levels:
+      - unique_name: LeadLastSeenDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: LeadLastSeenDate
+    label: LeadLastSeenDate
+    dataset: fact_lead_source_attribution_Dataset
+    is_hidden: true
+    key_columns:
+      - LeadLastSeenDate
+    name_column: LeadLastSeenDate

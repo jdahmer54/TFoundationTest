@@ -1,0 +1,17 @@
+unique_name: fact_lead_source_submission_attribution_LeadLastSeenJobID
+object_type: dimension
+label: LeadLastSeenJobID
+hierarchies:
+  - unique_name: fact_lead_source_submission_attribution_LeadLastSeenJobID_Hiera
+    label: LeadLastSeenJobID Hierarchy
+    folder: fact_lead_source_submission_attribution
+    levels:
+      - unique_name: LeadLastSeenJobID
+is_degenerate: true
+level_attributes:
+  - unique_name: LeadLastSeenJobID
+    label: LeadLastSeenJobID
+    dataset: fact_lead_source_submission_attribution_Dataset
+    key_columns:
+      - LeadLastSeenJobID
+    name_column: LeadLastSeenJobID

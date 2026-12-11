@@ -1,0 +1,20 @@
+unique_name: fact_assignment_project_ProjectCategoryId
+object_type: dimension
+label: ProjectCategoryId
+hierarchies:
+  - unique_name: fact_assignment_project_ProjectCategoryId_Hierarchy
+    label: ProjectCategoryId Hierarchy
+    folder: fact_assignment_project
+    is_hidden: true
+    levels:
+      - unique_name: ProjectCategoryId
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ProjectCategoryId
+    label: ProjectCategoryId
+    dataset: fact_assignment_project_Dataset
+    is_hidden: true
+    key_columns:
+      - ProjectCategoryId
+    name_column: ProjectCategoryId

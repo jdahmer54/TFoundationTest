@@ -1,0 +1,20 @@
+unique_name: fact_recruiter_clinician_interaction_AssociationDateTime
+object_type: dimension
+label: AssociationDateTime
+hierarchies:
+  - unique_name: fact_recruiter_clinician_interaction_AssociationDateTime_Hierar
+    label: AssociationDateTime Hierarchy
+    folder: fact_recruiter_clinician_interaction
+    is_hidden: true
+    levels:
+      - unique_name: AssociationDateTime
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: AssociationDateTime
+    label: AssociationDateTime
+    dataset: fact_recruiter_clinician_interaction_Dataset
+    is_hidden: true
+    key_columns:
+      - AssociationDateTime
+    name_column: AssociationDateTime

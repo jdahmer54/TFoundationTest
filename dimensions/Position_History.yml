@@ -1,0 +1,25 @@
+unique_name: Position_History
+object_type: dimension
+label: Position History
+hierarchies:
+  - unique_name: Position_History_Hierarchy
+    label: Position History
+    levels:
+      - unique_name: JobPositionKeyHist
+        secondary_attributes:
+          - unique_name: JobPositionStatus
+            label: JobPositionStatus
+            dataset: Position_History_Dataset
+            is_hidden: true
+            key_columns:
+              - JobPositionStatus
+            name_column: JobPositionStatus
+level_attributes:
+  - unique_name: JobPositionKeyHist
+    label: JobPositionKeyHist
+    dataset: Position_History_Dataset
+    is_hidden: true
+    key_columns:
+      - JobPositionKeyHist
+    name_column: JobPositionKeyHist
+type: standard

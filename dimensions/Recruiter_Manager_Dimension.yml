@@ -1,0 +1,36 @@
+unique_name: Recruiter_Manager_Dimension
+object_type: dimension
+label: Recruiter Manager
+hierarchies:
+  - unique_name: Recruiter_Manager_Hierarchy
+    label: Recruiter Manager
+    levels:
+      - unique_name: ManagerKey
+        secondary_attributes:
+          - unique_name: Manager_ID
+            label: Manager ID
+            dataset: Recruiter_Manager_Dataset
+            key_columns:
+              - Manager ID
+            name_column: Manager ID
+          - unique_name: Recruiter_Manager_Active
+            label: Active
+            dataset: Recruiter_Manager_Dataset
+            key_columns:
+              - Active
+            name_column: Active
+          - unique_name: Manager_Name
+            label: Manager Name
+            dataset: Recruiter_Manager_Dataset
+            key_columns:
+              - Manager Name
+            name_column: Manager Name
+level_attributes:
+  - unique_name: ManagerKey
+    label: ManagerKey
+    dataset: Recruiter_Manager_Dataset
+    is_hidden: true
+    key_columns:
+      - ManagerKey
+    name_column: ManagerKey
+type: standard

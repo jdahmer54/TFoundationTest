@@ -1,0 +1,20 @@
+unique_name: fact_assignment_project_TransID
+object_type: dimension
+label: TransID
+hierarchies:
+  - unique_name: fact_assignment_project_TransID_Hierarchy
+    label: TransID Hierarchy
+    folder: fact_assignment_project
+    is_hidden: true
+    levels:
+      - unique_name: TransID
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: TransID
+    label: TransID
+    dataset: fact_assignment_project_Dataset
+    is_hidden: true
+    key_columns:
+      - TransID
+    name_column: TransID

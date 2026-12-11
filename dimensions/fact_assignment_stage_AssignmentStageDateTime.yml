@@ -1,0 +1,20 @@
+unique_name: fact_assignment_stage_AssignmentStageDateTime
+object_type: dimension
+label: AssignmentStageDateTime
+hierarchies:
+  - unique_name: fact_assignment_stage_AssignmentStageDateTime_Hierarchy
+    label: AssignmentStageDateTime Hierarchy
+    folder: fact_assignment_stage
+    is_hidden: true
+    levels:
+      - unique_name: AssignmentStageDateTime
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: AssignmentStageDateTime
+    label: AssignmentStageDateTime
+    dataset: fact_assignment_stage_Dataset
+    is_hidden: true
+    key_columns:
+      - AssignmentStageDateTime
+    name_column: AssignmentStageDateTime

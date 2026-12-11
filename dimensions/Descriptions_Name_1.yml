@@ -1,0 +1,17 @@
+unique_name: Descriptions_Name_1
+object_type: dimension
+label: Name
+hierarchies:
+  - unique_name: Descriptions_Name_1_Hierarchy
+    label: Name Hierarchy
+    folder: Descriptions
+    levels:
+      - unique_name: Descriptions_Name
+is_degenerate: true
+level_attributes:
+  - unique_name: Descriptions_Name
+    label: Descriptions_Name
+    dataset: Descriptions_Dataset
+    key_columns:
+      - Name
+    name_column: Name

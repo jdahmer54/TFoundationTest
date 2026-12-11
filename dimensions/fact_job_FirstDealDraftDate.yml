@@ -1,0 +1,20 @@
+unique_name: fact_job_FirstDealDraftDate
+object_type: dimension
+label: FirstDealDraftDate
+hierarchies:
+  - unique_name: fact_job_FirstDealDraftDate_Hierarchy
+    label: FirstDealDraftDate Hierarchy
+    folder: fact_job
+    is_hidden: true
+    levels:
+      - unique_name: FirstDealDraftDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: FirstDealDraftDate
+    label: FirstDealDraftDate
+    dataset: fact_job_Dataset
+    is_hidden: true
+    key_columns:
+      - FirstDealDraftDate
+    name_column: FirstDealDraftDate

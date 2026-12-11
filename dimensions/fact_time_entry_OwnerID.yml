@@ -1,0 +1,33 @@
+unique_name: fact_time_entry_OwnerID
+object_type: dimension
+label: OwnerID
+hierarchies:
+  - unique_name: fact_time_entry_OwnerID_Hierarchy
+    label: OwnerID Hierarchy
+    folder: fact_time_entry
+    is_hidden: true
+    levels:
+      - unique_name: OwnerID
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: OwnerID
+    label: OwnerID
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_time_entry_Dataset
+        key_columns:
+          - OwnerID
+        name_column: OwnerID
+      - dataset: fact_assignment_day_Dataset
+        key_columns:
+          - OwnerID
+        name_column: OwnerID
+      - dataset: fact_assignment_Dataset
+        key_columns:
+          - OwnerID
+        name_column: OwnerID
+      - dataset: fact_timesheet_Dataset
+        key_columns:
+          - OwnerID
+        name_column: OwnerID

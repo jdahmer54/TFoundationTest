@@ -1,0 +1,20 @@
+unique_name: fact_assignment_GuaranteedHours
+object_type: dimension
+label: GuaranteedHours
+hierarchies:
+  - unique_name: fact_assignment_GuaranteedHours_Hierarchy
+    label: GuaranteedHours Hierarchy
+    folder: fact_assignment
+    is_hidden: true
+    levels:
+      - unique_name: GuaranteedHours
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: GuaranteedHours
+    label: GuaranteedHours
+    dataset: fact_assignment_Dataset
+    is_hidden: true
+    key_columns:
+      - GuaranteedHours
+    name_column: GuaranteedHours

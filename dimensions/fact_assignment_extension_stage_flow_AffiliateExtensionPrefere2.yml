@@ -1,0 +1,17 @@
+unique_name: fact_assignment_extension_stage_flow_AffiliateExtensionPrefere2
+object_type: dimension
+label: AffiliateExtensionPreferenceModifiedOn
+hierarchies:
+  - unique_name: fact_assignment_extension_stage_flow_AffiliateExtensionPrefere3
+    label: AffiliateExtensionPreferenceModifiedOn Hierarchy
+    folder: fact_assignment_extension_stage_flow
+    levels:
+      - unique_name: AffiliateExtensionPreferenceModifiedOn
+is_degenerate: true
+level_attributes:
+  - unique_name: AffiliateExtensionPreferenceModifiedOn
+    label: AffiliateExtensionPreferenceModifiedOn
+    dataset: fact_assignment_extension_stage_flow_Dataset
+    key_columns:
+      - AffiliateExtensionPreferenceModifiedOn
+    name_column: AffiliateExtensionPreferenceModifiedOn

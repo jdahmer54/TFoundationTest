@@ -1,0 +1,20 @@
+unique_name: fact_manager_goal_GoalMonth
+object_type: dimension
+label: GoalMonth
+hierarchies:
+  - unique_name: fact_manager_goal_GoalMonth_Hierarchy
+    label: GoalMonth Hierarchy
+    folder: fact_manager_goal
+    is_hidden: true
+    levels:
+      - unique_name: GoalMonth
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: GoalMonth
+    label: GoalMonth
+    dataset: fact_manager_goal_Dataset
+    is_hidden: true
+    key_columns:
+      - GoalMonth
+    name_column: GoalMonth

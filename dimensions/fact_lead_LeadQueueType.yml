@@ -1,0 +1,20 @@
+unique_name: fact_lead_LeadQueueType
+object_type: dimension
+label: LeadQueueType
+hierarchies:
+  - unique_name: fact_lead_LeadQueueType_Hierarchy
+    label: LeadQueueType Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: LeadQueueType
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: LeadQueueType
+    label: LeadQueueType
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - LeadQueueType
+    name_column: LeadQueueType

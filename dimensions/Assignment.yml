@@ -1,0 +1,578 @@
+unique_name: Assignment
+object_type: dimension
+label: Assignment
+hierarchies:
+  - unique_name: Assignment_Hierarchy
+    label: Assignment
+    levels:
+      - unique_name: AssignmentKey
+        secondary_attributes:
+          - unique_name: Assignment_ID
+            label: Assignment ID
+            dataset: Assignment_Dataset
+            key_columns:
+              - Assignment ID
+            name_column: Assignment ID
+          - unique_name: Assignment_Bill_Rate
+            label: Bill Rate
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Bill Rate
+            name_column: Bill Rate
+          - unique_name: Bill_Rate_CWO
+            label: Bill Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Bill Rate CWO
+            name_column: Bill Rate CWO
+          - unique_name: Call_Back_Rate_CWO
+            label: Call Back Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Call Back Rate CWO
+            name_column: Call Back Rate CWO
+          - unique_name: Assignment_Call_Rate
+            label: Call Rate
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Call Rate
+            name_column: Call Rate
+          - unique_name: Call_Rate_CWO
+            label: Call Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Call Rate CWO
+            name_column: Call Rate CWO
+          - unique_name: Assignment_Charge_Rate
+            label: Charge Rate
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Charge Rate
+            name_column: Charge Rate
+          - unique_name: Charge_Rate_CWO
+            label: Charge Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Charge Rate CWO
+            name_column: Charge Rate CWO
+          - unique_name: Double_Time_Rate_CWO
+            label: Double Time Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Double Time Rate CWO
+            name_column: Double Time Rate CWO
+          - unique_name: Gross_Pay_Per_Paycheck
+            label: Gross Pay Per Paycheck
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Gross Pay Per Paycheck
+            name_column: Gross Pay Per Paycheck
+          - unique_name: Gross_Profit_Margin
+            label: Gross Profit Margin
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Gross Profit Margin
+            name_column: Gross Profit Margin
+          - unique_name: Gross_Profit_Per_Hour
+            label: Gross Profit Per Hour
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Gross Profit Per Hour
+            name_column: Gross Profit Per Hour
+          - unique_name: Assignment_Guaranteed_Hours
+            label: Guaranteed Hours
+            dataset: Assignment_Dataset
+            key_columns:
+              - Guaranteed Hours
+            name_column: Guaranteed Hours
+          - unique_name: Holiday_Rate_CWO
+            label: Holiday Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Holiday Rate CWO
+            name_column: Holiday Rate CWO
+          - unique_name: Hourly_Wages
+            label: Hourly Wages
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Hourly Wages
+            name_column: Hourly Wages
+          - unique_name: Housing_Payment_Type
+            label: Housing Payment Type
+            dataset: Assignment_Dataset
+            key_columns:
+              - Housing Payment Type
+            name_column: Housing Payment Type
+          - unique_name: Orientation_Cost
+            label: Orientation Cost
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Orientation Cost
+            name_column: Orientation Cost
+          - unique_name: Orientation_Hours
+            label: Orientation Hours
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Orientation Hours
+            name_column: Orientation Hours
+          - unique_name: Overtime_Hours
+            label: Overtime Hours
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Overtime Hours
+            name_column: Overtime Hours
+          - unique_name: Assignment_Overtime_Rate
+            label: Overtime Rate
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Overtime Rate
+            name_column: Overtime Rate
+          - unique_name: Overtime_Rate_CWO
+            label: Overtime Rate CWO
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Overtime Rate CWO
+            name_column: Overtime Rate CWO
+          - unique_name: Regular_Hours
+            label: Regular Hours
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Regular Hours
+            name_column: Regular Hours
+          - unique_name: Assignment_Approved
+            label: Assignment Approved
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - Assignment Approved
+            name_column: Assignment Approved
+          - unique_name: Client_Manager_Approved
+            label: Client Manager Approved
+            dataset: Assignment_Dataset
+            key_columns:
+              - Client Manager Approved
+            name_column: Client Manager Approved
+          - unique_name: Clinician_WO_Completed
+            label: Clinician WO Completed
+            dataset: Assignment_Dataset
+            key_columns:
+              - Clinician WO Completed
+            name_column: Clinician WO Completed
+          - unique_name: End_Date
+            label: End Date
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - End Date
+            name_column: End Date
+          - unique_name: Last_Worked_Date
+            label: Last Worked Date
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - Last Worked Date
+            name_column: Last Worked Date
+          - unique_name: Placement_Specialist_Assigned_Date
+            label: Placement Specialist Assigned Date
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - Placement Specialist Assigned Date
+            name_column: Placement Specialist Assigned Date
+          - unique_name: Ready_To_Start_Completed_Date
+            label: Ready To Start Completed Date
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - Ready To Start Completed Date
+            name_column: Ready To Start Completed Date
+          - unique_name: Assignment_Start_Date
+            label: Start Date
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - Start Date
+            name_column: Start Date
+          - unique_name: Terminated_Date
+            label: Terminated Date
+            dataset: Assignment_Dataset
+            folder: 2 - Assignment Dates
+            key_columns:
+              - Terminated Date
+            name_column: Terminated Date
+          - unique_name: Back_Out
+            label: Back Out
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Back Out
+            name_column: Back Out
+          - unique_name: Cancelled
+            label: Cancelled
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Cancelled
+            name_column: Cancelled
+          - unique_name: Completed_Assignment
+            label: Completed Assignment
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Completed Assignment
+            name_column: Completed Assignment
+          - unique_name: Draft
+            label: Draft
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Draft
+            name_column: Draft
+          - unique_name: Interviewed
+            label: Interviewed
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Interviewed
+            name_column: Interviewed
+          - unique_name: Job_Cycle_Ended
+            label: Job Cycle Ended
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Job Cycle Ended
+            name_column: Job Cycle Ended
+          - unique_name: Offer_Accepted
+            label: Offer Accepted
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Offer Accepted
+            name_column: Offer Accepted
+          - unique_name: Offered
+            label: Offered
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Offered
+            name_column: Offered
+          - unique_name: Offered_Extension
+            label: Offered Extension
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Offered Extension
+            name_column: Offered Extension
+          - unique_name: Placed
+            label: Placed
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Placed
+            name_column: Placed
+          - unique_name: Placement_Call_Completed
+            label: Placement Call Completed
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Placement Call Completed
+            name_column: Placement Call Completed
+          - unique_name: Presented
+            label: Presented
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Presented
+            name_column: Presented
+          - unique_name: Submitted
+            label: Submitted
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Submitted
+            name_column: Submitted
+          - unique_name: Terminated
+            label: Terminated
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Terminated
+            name_column: Terminated
+          - unique_name: Working_Clinician
+            label: Working Clinician
+            dataset: Assignment_Dataset
+            folder: 3 - Stage Dates
+            key_columns:
+              - Working Clinician
+            name_column: Working Clinician
+          - unique_name: Assignment_Breakdown
+            label: Assignment Breakdown
+            dataset: Assignment_Dataset
+            key_columns:
+              - Assignment Breakdown
+            name_column: Assignment Breakdown
+          - unique_name: Assignment_Number
+            label: Assignment Number
+            dataset: Assignment_Dataset
+            key_columns:
+              - Assignment Number
+            name_column: Assignment Number
+          - unique_name: Assignment_Type
+            label: Assignment Type
+            dataset: Assignment_Dataset
+            key_columns:
+              - Assignment Type
+            name_column: Assignment Type
+          - unique_name: Assignment_City
+            label: City
+            dataset: Assignment_Dataset
+            key_columns:
+              - City
+            name_column: City
+          - unique_name: Current_Assignment_Stage
+            label: Current Assignment Stage
+            dataset: Assignment_Dataset
+            key_columns:
+              - Current Assignment Stage
+            name_column: Current Assignment Stage
+          - unique_name: End_Reason_Group
+            label: End Reason Group
+            dataset: Assignment_Dataset
+            key_columns:
+              - End Reason Group
+            name_column: End Reason Group
+          - unique_name: End_Reason_Type
+            label: End Reason Type
+            dataset: Assignment_Dataset
+            key_columns:
+              - End Reason Type
+            name_column: End Reason Type
+          - unique_name: Length_Of_Assignment
+            label: Length Of Assignment
+            dataset: Assignment_Dataset
+            folder: 1 - Not for Σ
+            key_columns:
+              - Length Of Assignment
+            name_column: Length Of Assignment
+          - unique_name: Local
+            label: Local
+            dataset: Assignment_Dataset
+            key_columns:
+              - Local
+            name_column: Local
+          - unique_name: Assignment_Postal_Code
+            label: Postal Code
+            dataset: Assignment_Dataset
+            key_columns:
+              - Postal Code
+            name_column: Postal Code
+          - unique_name: Rate_Calc_Version
+            label: Rate Calc Version
+            dataset: Assignment_Dataset
+            key_columns:
+              - Rate Calc Version
+            name_column: Rate Calc Version
+          - unique_name: Retention_Type
+            label: Retention Type
+            dataset: Assignment_Dataset
+            key_columns:
+              - Retention Type
+            name_column: Retention Type
+          - unique_name: Assignment_Shift_Type
+            label: Shift Type
+            dataset: Assignment_Dataset
+            key_columns:
+              - Shift Type
+            name_column: Shift Type
+          - unique_name: Split
+            label: Split
+            dataset: Assignment_Dataset
+            key_columns:
+              - Split
+            name_column: Split
+          - unique_name: Assignment_State
+            label: State
+            dataset: Assignment_Dataset
+            key_columns:
+              - State
+            name_column: State
+          - unique_name: Vendor_Type
+            label: Vendor Type
+            dataset: Assignment_Dataset
+            key_columns:
+              - Vendor Type
+            name_column: Vendor Type
+          - unique_name: Assignment_VMS
+            label: VMS
+            dataset: Assignment_Dataset
+            key_columns:
+              - VMS
+            name_column: VMS
+          - unique_name: Rollover_Flag
+            label: Rollover Flag
+            dataset: Assignment_Dataset
+            folder: 4 - Flagged
+            key_columns:
+              - Rollover Flag
+            name_column: Rollover Flag
+          - unique_name: Cutover_Flag
+            label: Cutover Flag
+            dataset: Assignment_Dataset
+            folder: 4 - Flagged
+            key_columns:
+              - Cutover Flag
+            name_column: Cutover Flag
+          - unique_name: Has_Split
+            label: Has Split
+            dataset: Assignment_Dataset
+            key_columns:
+              - Has Split
+            name_column: Has Split
+          - unique_name: Onboarding_System
+            label: Onboarding System
+            dataset: Assignment_Dataset
+            key_columns:
+              - Onboarding System
+            name_column: Onboarding System
+          - unique_name: Commission_Status
+            label: Commission Status
+            dataset: Assignment_Dataset
+            folder: 4 - Flagged
+            key_columns:
+              - Commission Status
+            name_column: Commission Status
+          - unique_name: Deal_Source
+            label: Deal Source
+            dataset: Assignment_Dataset
+            folder: 5 - Job Match
+            key_columns:
+              - Deal Source
+            name_column: Deal Source
+          - unique_name: Decline_Draft_Deal
+            label: Decline Draft Deal
+            dataset: Assignment_Dataset
+            folder: 5 - Job Match
+            key_columns:
+              - Decline Draft Deal
+            name_column: Decline Draft Deal
+          - unique_name: Candidate_Declination
+            label: Candidate Declination
+            dataset: Assignment_Dataset
+            folder: 5 - Job Match
+            key_columns:
+              - Candidate Declination
+            name_column: Candidate Declination
+          - unique_name: Candidate_Not_Meet_Job_Requirement_Reason
+            label: Candidate Not Meet Job Requirement Reason
+            dataset: Assignment_Dataset
+            folder: 5 - Job Match
+            key_columns:
+              - Candidate Not Meet Job Requirement Reason
+            name_column: Candidate Not Meet Job Requirement Reason
+          - unique_name: Recruiter_Declination
+            label: Recruiter Declination
+            dataset: Assignment_Dataset
+            folder: 5 - Job Match
+            key_columns:
+              - Recruiter Declination
+            name_column: Recruiter Declination
+          - unique_name: At_Risk_Close_Date
+            label: At Risk Close Date
+            dataset: Assignment_Dataset
+            key_columns:
+              - At Risk Close Date
+            name_column: At Risk Close Date
+          - unique_name: At_Risk_Set_Date
+            label: At Risk Set Date
+            dataset: Assignment_Dataset
+            key_columns:
+              - At Risk Set Date
+            name_column: At Risk Set Date
+          - unique_name: At_Risk
+            label: At Risk
+            dataset: Assignment_Dataset
+            key_columns:
+              - At Risk
+            name_column: At Risk
+          - unique_name: Clinician_Extension_Preference
+            label: Clinician Extension Preference
+            dataset: Assignment_Dataset
+            key_columns:
+              - Clinician Extension Preference
+            name_column: Clinician Extension Preference
+          - unique_name: Clinician_Extension_Preference_ModifiedOn
+            label: Clinician Extension Preference ModifiedOn
+            dataset: Assignment_Dataset
+            key_columns:
+              - Clinician Extension Preference ModifiedOn
+            name_column: Clinician Extension Preference ModifiedOn
+          - unique_name: Clinician_Extension_Start_Date
+            label: Clinician Extension Start Date
+            dataset: Assignment_Dataset
+            key_columns:
+              - Clinician Extension Start Date
+            name_column: Clinician Extension Start Date
+          - unique_name: Clinician_Extension_Assignment_Length
+            label: Clinician Extension Assignment Length
+            dataset: Assignment_Dataset
+            key_columns:
+              - Clinician Extension Assignment Length
+            name_column: Clinician Extension Assignment Length
+          - unique_name: Account_Extension_Preference
+            label: Account Extension Preference
+            dataset: Assignment_Dataset
+            key_columns:
+              - Account Extension Preference
+            name_column: Account Extension Preference
+          - unique_name: Account_Extension_Preference_ModifiedOn
+            label: Account Extension Preference ModifiedOn
+            dataset: Assignment_Dataset
+            key_columns:
+              - Account Extension Preference ModifiedOn
+            name_column: Account Extension Preference ModifiedOn
+          - unique_name: Account_Extension_Start_Date
+            label: Account Extension Start Date
+            dataset: Assignment_Dataset
+            key_columns:
+              - Account Extension Start Date
+            name_column: Account Extension Start Date
+          - unique_name: Account_Extension_Assignment_Length
+            label: Account Extension Assignment Length
+            dataset: Assignment_Dataset
+            key_columns:
+              - Account Extension Assignment Length
+            name_column: Account Extension Assignment Length
+          - unique_name: IsInternational
+            label: IsInternational
+            dataset: Assignment_Dataset
+            key_columns:
+              - IsInternational
+            name_column: IsInternational
+level_attributes:
+  - unique_name: AssignmentKey
+    label: AssignmentKey
+    dataset: Assignment_Dataset
+    is_hidden: true
+    key_columns:
+      - AssignmentKey
+    name_column: AssignmentKey
+type: standard

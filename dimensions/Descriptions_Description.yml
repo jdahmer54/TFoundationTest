@@ -1,0 +1,20 @@
+unique_name: Descriptions_Description
+object_type: dimension
+label: Description
+hierarchies:
+  - unique_name: Descriptions_Description_Hierarchy
+    label: Description Hierarchy
+    folder: Descriptions
+    is_hidden: true
+    levels:
+      - unique_name: Description
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: Description
+    label: Description
+    dataset: Descriptions_Dataset
+    is_hidden: true
+    key_columns:
+      - Description
+    name_column: Description

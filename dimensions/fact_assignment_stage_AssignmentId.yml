@@ -1,0 +1,26 @@
+unique_name: fact_assignment_stage_AssignmentId
+object_type: dimension
+label: AssignmentId
+hierarchies:
+  - unique_name: fact_assignment_stage_AssignmentId_Hierarchy
+    label: AssignmentId Hierarchy
+    folder: fact_assignment_stage
+    levels:
+      - unique_name: AssignmentId
+is_degenerate: true
+level_attributes:
+  - unique_name: AssignmentId
+    label: AssignmentId
+    shared_degenerate_columns:
+      - dataset: fact_assignment_stage_Dataset
+        key_columns:
+          - AssignmentId
+        name_column: AssignmentId
+      - dataset: fact_lead_source_attribution_Dataset
+        key_columns:
+          - AssignmentId
+        name_column: AssignmentId
+      - dataset: fact_lead_source_submission_attribution_Dataset
+        key_columns:
+          - AssignmentId
+        name_column: AssignmentId

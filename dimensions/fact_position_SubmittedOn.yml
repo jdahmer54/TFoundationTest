@@ -1,0 +1,17 @@
+unique_name: fact_position_SubmittedOn
+object_type: dimension
+label: SubmittedOn
+hierarchies:
+  - unique_name: fact_position_SubmittedOn_Hierarchy
+    label: SubmittedOn Hierarchy
+    folder: fact_position
+    levels:
+      - unique_name: SubmittedOn
+is_degenerate: true
+level_attributes:
+  - unique_name: SubmittedOn
+    label: SubmittedOn
+    dataset: fact_position_Dataset
+    key_columns:
+      - SubmittedOn
+    name_column: SubmittedOn

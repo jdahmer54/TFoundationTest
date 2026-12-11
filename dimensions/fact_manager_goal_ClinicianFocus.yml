@@ -1,0 +1,20 @@
+unique_name: fact_manager_goal_ClinicianFocus
+object_type: dimension
+label: ClinicianFocus
+hierarchies:
+  - unique_name: fact_manager_goal_ClinicianFocus_Hierarchy
+    label: ClinicianFocus Hierarchy
+    folder: fact_manager_goal
+    is_hidden: true
+    levels:
+      - unique_name: ClinicianFocus
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ClinicianFocus
+    label: ClinicianFocus
+    dataset: fact_manager_goal_Dataset
+    is_hidden: true
+    key_columns:
+      - ClinicianFocus
+    name_column: ClinicianFocus

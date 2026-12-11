@@ -1,0 +1,71 @@
+unique_name: Project_Category
+object_type: dimension
+label: Project Category
+hierarchies:
+  - unique_name: Project_Category_Hierarchy
+    label: Project Category
+    levels:
+      - unique_name: CategoryKey
+        secondary_attributes:
+          - unique_name: Display_Category_Name
+            label: Display Category Name
+            dataset: Project_Category_Dataset
+            key_columns:
+              - Display Category Name
+            name_column: Display Category Name
+          - unique_name: Display_Category_Group
+            label: Display Category Group
+            dataset: Project_Category_Dataset
+            key_columns:
+              - Display Category Group
+            name_column: Display Category Group
+          - unique_name: Display_Source_Group
+            label: Display Source Group
+            dataset: Project_Category_Dataset
+            key_columns:
+              - Display Source Group
+            name_column: Display Source Group
+          - unique_name: Acute_Cost_Category
+            label: Acute Cost Category
+            dataset: Project_Category_Dataset
+            key_columns:
+              - Acute Cost Category
+            name_column: Acute Cost Category
+          - unique_name: Post_Acute_Category
+            label: Post Acute Category
+            dataset: Project_Category_Dataset
+            key_columns:
+              - Post Acute Category
+            name_column: Post Acute Category
+          - unique_name: LoadDateTime
+            label: LoadDateTime
+            dataset: Project_Category_Dataset
+            key_columns:
+              - LoadDateTime
+            name_column: LoadDateTime
+          - unique_name: UpdateDateTime
+            label: UpdateDateTime
+            dataset: Project_Category_Dataset
+            key_columns:
+              - UpdateDateTime
+            name_column: UpdateDateTime
+          - unique_name: Project_Category_KeyHash
+            label: KeyHash
+            dataset: Project_Category_Dataset
+            key_columns:
+              - KeyHash
+            name_column: KeyHash
+          - unique_name: Client_Reporting_Group
+            label: Client Reporting Group
+            dataset: Project_Category_Dataset
+            key_columns:
+              - Client Reporting Group
+            name_column: Client Reporting Group
+level_attributes:
+  - unique_name: CategoryKey
+    label: CategoryKey
+    dataset: Project_Category_Dataset
+    key_columns:
+      - CategoryKey
+    name_column: CategoryKey
+type: standard

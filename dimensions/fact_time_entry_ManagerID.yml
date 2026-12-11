@@ -1,0 +1,29 @@
+unique_name: fact_time_entry_ManagerID
+object_type: dimension
+label: ManagerID
+hierarchies:
+  - unique_name: fact_time_entry_ManagerID_Hierarchy
+    label: ManagerID Hierarchy
+    folder: fact_time_entry
+    is_hidden: true
+    levels:
+      - unique_name: ManagerID
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ManagerID
+    label: ManagerID
+    is_hidden: true
+    shared_degenerate_columns:
+      - dataset: fact_time_entry_Dataset
+        key_columns:
+          - ManagerID
+        name_column: ManagerID
+      - dataset: fact_assignment_day_Dataset
+        key_columns:
+          - ManagerID
+        name_column: ManagerID
+      - dataset: fact_manager_goal_Dataset
+        key_columns:
+          - ManagerID
+        name_column: ManagerID

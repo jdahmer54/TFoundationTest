@@ -1,0 +1,20 @@
+unique_name: fact_job_position_day_JobPositionID
+object_type: dimension
+label: JobPositionID
+hierarchies:
+  - unique_name: fact_job_position_day_JobPositionID_Hierarchy
+    label: JobPositionID Hierarchy
+    folder: fact_job_position_day
+    is_hidden: true
+    levels:
+      - unique_name: JobPositionID
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: JobPositionID
+    label: JobPositionID
+    dataset: fact_job_position_day_Dataset
+    is_hidden: true
+    key_columns:
+      - JobPositionID
+    name_column: JobPositionID

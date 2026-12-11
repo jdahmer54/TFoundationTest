@@ -1,0 +1,20 @@
+unique_name: fact_performance_evaluation_TimeManagementRatingName
+object_type: dimension
+label: TimeManagementRatingName
+hierarchies:
+  - unique_name: fact_performance_evaluation_TimeManagementRatingName_Hierarchy
+    label: TimeManagementRatingName Hierarchy
+    folder: fact_performance_evaluation
+    is_hidden: true
+    levels:
+      - unique_name: TimeManagementRatingName
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: TimeManagementRatingName
+    label: TimeManagementRatingName
+    dataset: fact_performance_evaluation_Dataset
+    is_hidden: true
+    key_columns:
+      - TimeManagementRatingName
+    name_column: TimeManagementRatingName

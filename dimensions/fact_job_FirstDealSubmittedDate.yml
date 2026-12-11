@@ -1,0 +1,20 @@
+unique_name: fact_job_FirstDealSubmittedDate
+object_type: dimension
+label: FirstDealSubmittedDate
+hierarchies:
+  - unique_name: fact_job_FirstDealSubmittedDate_Hierarchy
+    label: FirstDealSubmittedDate Hierarchy
+    folder: fact_job
+    is_hidden: true
+    levels:
+      - unique_name: FirstDealSubmittedDate
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: FirstDealSubmittedDate
+    label: FirstDealSubmittedDate
+    dataset: fact_job_Dataset
+    is_hidden: true
+    key_columns:
+      - FirstDealSubmittedDate
+    name_column: FirstDealSubmittedDate

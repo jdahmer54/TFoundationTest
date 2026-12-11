@@ -1,0 +1,20 @@
+unique_name: fact_lead_ModifiedDateTime
+object_type: dimension
+label: ModifiedDateTime
+hierarchies:
+  - unique_name: fact_lead_ModifiedDateTime_Hierarchy
+    label: ModifiedDateTime Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: ModifiedDateTime
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: ModifiedDateTime
+    label: ModifiedDateTime
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - ModifiedDateTime
+    name_column: ModifiedDateTime

@@ -1,0 +1,96 @@
+unique_name: DHC_Firm
+object_type: dimension
+label: DHC Firm
+hierarchies:
+  - unique_name: DHC_Firm_Hierarchy
+    label: DHC Firm
+    levels:
+      - unique_name: FirmKey
+        secondary_attributes:
+          - unique_name: DHC_Firm_Definitive_ID
+            label: Definitive ID
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Definitive ID
+            name_column: Definitive ID
+          - unique_name: Medicare_Contractor
+            label: Medicare Contractor
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Medicare Contractor
+            name_column: Medicare Contractor
+          - unique_name: Geographic_Classification
+            label: Geographic Classification
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Geographic Classification
+            name_column: Geographic Classification
+          - unique_name: Firm_Type
+            label: Firm Type
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Type
+            name_column: Firm Type
+          - unique_name: Firm_SubType
+            label: Firm SubType
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm SubType
+            name_column: Firm SubType
+          - unique_name: Firm_Region
+            label: Firm Region
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Region
+            name_column: Firm Region
+          - unique_name: Firm_Geography
+            label: Firm Geography
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Geography
+            name_column: Firm Geography
+          - unique_name: Firm_Ownership
+            label: Firm Ownership
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Ownership
+            name_column: Firm Ownership
+          - unique_name: Firm_Network_Ownership
+            label: Firm Network Ownership
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Network Ownership
+            name_column: Firm Network Ownership
+          - unique_name: Firm_Compare_Overall_Rating
+            label: Firm Compare Overall Rating
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Compare Overall Rating
+            name_column: Firm Compare Overall Rating
+          - unique_name: Firm_CBSA_Index
+            label: Firm CBSA Index
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm CBSA Index
+            name_column: Firm CBSA Index
+          - unique_name: Firm_Deactivation_Indicator
+            label: Firm Deactivation Indicator
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Deactivation Indicator
+            name_column: Firm Deactivation Indicator
+          - unique_name: Firm_Deactivation_Date
+            label: Firm Deactivation Date
+            dataset: DHC_Firm_Dataset
+            key_columns:
+              - Firm Deactivation Date
+            name_column: Firm Deactivation Date
+level_attributes:
+  - unique_name: FirmKey
+    label: FirmKey
+    dataset: DHC_Firm_Dataset
+    is_hidden: true
+    key_columns:
+      - FirmKey
+    name_column: FirmKey
+type: standard

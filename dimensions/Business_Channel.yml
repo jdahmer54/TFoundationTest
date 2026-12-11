@@ -1,0 +1,66 @@
+unique_name: Business_Channel
+object_type: dimension
+label: Business Channel
+hierarchies:
+  - unique_name: Business_Channel_Hierarchy
+    label: Business Channel
+    levels:
+      - unique_name: BusChannelKey
+        secondary_attributes:
+          - unique_name: Business_Channel_Name
+            label: Business Channel Name
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Business Channel Name
+            name_column: Business Channel Name
+          - unique_name: Relationship_Owner
+            label: Relationship Owner
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Relationship Owner
+            name_column: Relationship Owner
+          - unique_name: Relationship_Owner_Description
+            label: Relationship Owner Description
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Relationship Owner Description
+            name_column: Relationship Owner Description
+          - unique_name: Business_Channel_Sales_Channel
+            label: Sales Channel
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Sales Channel
+            name_column: Sales Channel
+          - unique_name: Sales_Channel_Description
+            label: Sales Channel Description
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Sales Channel Description
+            name_column: Sales Channel Description
+          - unique_name: Traveler_Supplier
+            label: Traveler Supplier
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Traveler Supplier
+            name_column: Traveler Supplier
+          - unique_name: Traveler_Supplier_Description
+            label: Traveler Supplier Description
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Traveler Supplier Description
+            name_column: Traveler Supplier Description
+          - unique_name: Traveler_Supplier_Division
+            label: Traveler Supplier Division
+            dataset: Business_Channel_Dataset
+            key_columns:
+              - Traveler Supplier Division
+            name_column: Traveler Supplier Division
+level_attributes:
+  - unique_name: BusChannelKey
+    label: BusChannelKey
+    dataset: Business_Channel_Dataset
+    is_hidden: true
+    key_columns:
+      - BusChannelKey
+    name_column: BusChannelKey
+type: standard

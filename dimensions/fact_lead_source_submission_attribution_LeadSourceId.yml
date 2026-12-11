@@ -1,0 +1,17 @@
+unique_name: fact_lead_source_submission_attribution_LeadSourceId
+object_type: dimension
+label: LeadSourceId
+hierarchies:
+  - unique_name: fact_lead_source_submission_attribution_LeadSourceId_Hierarchy
+    label: LeadSourceId Hierarchy
+    folder: fact_lead_source_submission_attribution
+    levels:
+      - unique_name: LeadSourceId
+is_degenerate: true
+level_attributes:
+  - unique_name: LeadSourceId
+    label: LeadSourceId
+    dataset: fact_lead_source_submission_attribution_Dataset
+    key_columns:
+      - LeadSourceId
+    name_column: LeadSourceId

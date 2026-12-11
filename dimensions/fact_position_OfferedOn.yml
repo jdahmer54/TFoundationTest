@@ -1,0 +1,17 @@
+unique_name: fact_position_OfferedOn
+object_type: dimension
+label: OfferedOn
+hierarchies:
+  - unique_name: fact_position_OfferedOn_Hierarchy
+    label: OfferedOn Hierarchy
+    folder: fact_position
+    levels:
+      - unique_name: OfferedOn
+is_degenerate: true
+level_attributes:
+  - unique_name: OfferedOn
+    label: OfferedOn
+    dataset: fact_position_Dataset
+    key_columns:
+      - OfferedOn
+    name_column: OfferedOn

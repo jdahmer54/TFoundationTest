@@ -1,0 +1,20 @@
+unique_name: fact_lead_DoNotUse
+object_type: dimension
+label: DoNotUse
+hierarchies:
+  - unique_name: fact_lead_DoNotUse_Hierarchy
+    label: DoNotUse Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: DoNotUse
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: DoNotUse
+    label: DoNotUse
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - DoNotUse
+    name_column: DoNotUse

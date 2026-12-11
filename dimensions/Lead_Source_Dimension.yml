@@ -1,0 +1,108 @@
+unique_name: Lead_Source_Dimension
+object_type: dimension
+label: Lead Source
+hierarchies:
+  - unique_name: Lead_Source_Hierarchy
+    label: Lead Source
+    levels:
+      - unique_name: Lead_Source_ID
+        secondary_attributes:
+          - unique_name: Lead_Type
+            label: Lead Type
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Lead Type
+            name_column: Lead Type
+          - unique_name: Lead_Source_Name
+            label: Lead Source Name
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Lead Source Name
+            name_column: Lead Source Name
+          - unique_name: Show_In_Contact_Lead_Source
+            label: Show In Contact Lead Source
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Show In Contact Lead Source
+            name_column: Show In Contact Lead Source
+          - unique_name: Show_In_Opportunity_Lead_Source
+            label: Show In Opportunity Lead Source
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Show In Opportunity Lead Source
+            name_column: Show In Opportunity Lead Source
+          - unique_name: Show_In_Traveler_Lead_Source
+            label: Show In Traveler Lead Source
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Show In Traveler Lead Source
+            name_column: Show In Traveler Lead Source
+          - unique_name: Lead_Source_Status
+            label: Status
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Status
+            name_column: Status
+          - unique_name: Status_Reason
+            label: Status Reason
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Status Reason
+            name_column: Status Reason
+          - unique_name: Created_By
+            label: Created By
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Created By
+            name_column: Created By
+          - unique_name: Lead_Source_Created_On
+            label: Created On
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Created On
+            name_column: Created On
+          - unique_name: Modified_By
+            label: Modified By
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Modified By
+            name_column: Modified By
+          - unique_name: Modified_On
+            label: Modified On
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - Modified On
+            name_column: Modified On
+          - unique_name: Lead_Source_LoadDateTime
+            label: LoadDateTime
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - LoadDateTime
+            name_column: LoadDateTime
+          - unique_name: Lead_Source_UpdateDateTime
+            label: UpdateDateTime
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - UpdateDateTime
+            name_column: UpdateDateTime
+          - unique_name: Lead_Source_KeyHash
+            label: KeyHash
+            dataset: Lead_Source_Dataset
+            key_columns:
+              - KeyHash
+            name_column: KeyHash
+      - unique_name: LeadSourceKey
+level_attributes:
+  - unique_name: Lead_Source_ID
+    label: Lead Source ID
+    dataset: Lead_Source_Dataset
+    key_columns:
+      - Lead Source ID
+    name_column: Lead Source ID
+  - unique_name: LeadSourceKey
+    label: LeadSourceKey
+    dataset: Lead_Source_Dataset
+    key_columns:
+      - LeadSourceKey
+    name_column: LeadSourceKey
+type: standard

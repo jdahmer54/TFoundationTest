@@ -1,0 +1,17 @@
+unique_name: fact_assignment_QuickStartFlag
+object_type: dimension
+label: QuickStartFlag
+hierarchies:
+  - unique_name: fact_assignment_QuickStartFlag_Hierarchy
+    label: QuickStartFlag Hierarchy
+    folder: fact_assignment
+    levels:
+      - unique_name: QuickStartFlag
+is_degenerate: true
+level_attributes:
+  - unique_name: QuickStartFlag
+    label: QuickStartFlag
+    dataset: fact_assignment_Dataset
+    key_columns:
+      - QuickStartFlag
+    name_column: QuickStartFlag

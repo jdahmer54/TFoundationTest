@@ -1,0 +1,20 @@
+unique_name: fact_lead_Title_1
+object_type: dimension
+label: Title
+hierarchies:
+  - unique_name: fact_lead_Title_1_Hierarchy
+    label: Title Hierarchy
+    folder: fact_lead
+    is_hidden: true
+    levels:
+      - unique_name: fact_lead_Title
+        is_hidden: true
+is_degenerate: true
+level_attributes:
+  - unique_name: fact_lead_Title
+    label: fact_lead_Title
+    dataset: fact_lead_Dataset
+    is_hidden: true
+    key_columns:
+      - Title
+    name_column: Title
